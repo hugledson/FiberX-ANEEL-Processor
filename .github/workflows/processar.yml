@@ -1,0 +1,27 @@
+name: Processar postes ANEEL
+
+on:
+  workflow_dispatch:
+
+jobs:
+  analisar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar GDAL e dependencias
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gdal-bin libgdal-dev
+          pip install -r requirements.txt
+
+      - name: Verificar processador
+        run: |
+          python -c "import pyogrio; print('Processador FiberX OK')"
