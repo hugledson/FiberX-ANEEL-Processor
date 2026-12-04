@@ -1,0 +1,929 @@
+{
+  "projeto": "FiberX",
+  "camada": "PONNOT",
+  "crs": "EPSG:4674",
+  "total_postes": 2361036,
+  "total_municipios": 184,
+  "municipios": [
+    {
+      "codigo_ibge": "2300101",
+      "total_postes": 4219,
+      "arquivo": "2300101.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2300150",
+      "total_postes": 3661,
+      "arquivo": "2300150.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2300200",
+      "total_postes": 21827,
+      "arquivo": "2300200.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2300309",
+      "total_postes": 23639,
+      "arquivo": "2300309.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2300408",
+      "total_postes": 14993,
+      "arquivo": "2300408.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2300507",
+      "total_postes": 3203,
+      "arquivo": "2300507.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2300606",
+      "total_postes": 1979,
+      "arquivo": "2300606.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2300705",
+      "total_postes": 10682,
+      "arquivo": "2300705.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2300754",
+      "total_postes": 22588,
+      "arquivo": "2300754.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2300804",
+      "total_postes": 3331,
+      "arquivo": "2300804.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2300903",
+      "total_postes": 7512,
+      "arquivo": "2300903.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2301000",
+      "total_postes": 29871,
+      "arquivo": "2301000.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2301109",
+      "total_postes": 21758,
+      "arquivo": "2301109.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2301208",
+      "total_postes": 9837,
+      "arquivo": "2301208.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2301257",
+      "total_postes": 4766,
+      "arquivo": "2301257.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2301307",
+      "total_postes": 12428,
+      "arquivo": "2301307.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2301406",
+      "total_postes": 3955,
+      "arquivo": "2301406.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2301505",
+      "total_postes": 5754,
+      "arquivo": "2301505.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2301604",
+      "total_postes": 13080,
+      "arquivo": "2301604.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2301703",
+      "total_postes": 12457,
+      "arquivo": "2301703.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2301802",
+      "total_postes": 2744,
+      "arquivo": "2301802.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2301851",
+      "total_postes": 9595,
+      "arquivo": "2301851.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2301901",
+      "total_postes": 19457,
+      "arquivo": "2301901.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2301950",
+      "total_postes": 5931,
+      "arquivo": "2301950.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2302008",
+      "total_postes": 9652,
+      "arquivo": "2302008.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2302057",
+      "total_postes": 5006,
+      "arquivo": "2302057.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2302107",
+      "total_postes": 8934,
+      "arquivo": "2302107.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2302206",
+      "total_postes": 26852,
+      "arquivo": "2302206.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2302305",
+      "total_postes": 13080,
+      "arquivo": "2302305.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2302404",
+      "total_postes": 26015,
+      "arquivo": "2302404.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2302503",
+      "total_postes": 17255,
+      "arquivo": "2302503.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2302602",
+      "total_postes": 18324,
+      "arquivo": "2302602.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2302701",
+      "total_postes": 13904,
+      "arquivo": "2302701.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2302800",
+      "total_postes": 32827,
+      "arquivo": "2302800.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2302909",
+      "total_postes": 6922,
+      "arquivo": "2302909.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2303006",
+      "total_postes": 8226,
+      "arquivo": "2303006.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2303105",
+      "total_postes": 9718,
+      "arquivo": "2303105.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2303204",
+      "total_postes": 11755,
+      "arquivo": "2303204.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2303303",
+      "total_postes": 10837,
+      "arquivo": "2303303.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2303402",
+      "total_postes": 5277,
+      "arquivo": "2303402.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2303501",
+      "total_postes": 23663,
+      "arquivo": "2303501.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2303600",
+      "total_postes": 5283,
+      "arquivo": "2303600.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2303659",
+      "total_postes": 5762,
+      "arquivo": "2303659.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2303709",
+      "total_postes": 48822,
+      "arquivo": "2303709.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2303808",
+      "total_postes": 10567,
+      "arquivo": "2303808.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2303907",
+      "total_postes": 3770,
+      "arquivo": "2303907.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2303931",
+      "total_postes": 7880,
+      "arquivo": "2303931.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2303956",
+      "total_postes": 5332,
+      "arquivo": "2303956.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304004",
+      "total_postes": 9523,
+      "arquivo": "2304004.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304103",
+      "total_postes": 29991,
+      "arquivo": "2304103.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304202",
+      "total_postes": 30181,
+      "arquivo": "2304202.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304236",
+      "total_postes": 5994,
+      "arquivo": "2304236.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304251",
+      "total_postes": 12982,
+      "arquivo": "2304251.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304269",
+      "total_postes": 5839,
+      "arquivo": "2304269.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304277",
+      "total_postes": 4186,
+      "arquivo": "2304277.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304285",
+      "total_postes": 14968,
+      "arquivo": "2304285.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304301",
+      "total_postes": 8964,
+      "arquivo": "2304301.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304350",
+      "total_postes": 5612,
+      "arquivo": "2304350.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304400",
+      "total_postes": 158937,
+      "arquivo": "2304400.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304459",
+      "total_postes": 6368,
+      "arquivo": "2304459.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304509",
+      "total_postes": 4210,
+      "arquivo": "2304509.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304608",
+      "total_postes": 2838,
+      "arquivo": "2304608.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304657",
+      "total_postes": 6096,
+      "arquivo": "2304657.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304707",
+      "total_postes": 29887,
+      "arquivo": "2304707.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304806",
+      "total_postes": 1445,
+      "arquivo": "2304806.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304905",
+      "total_postes": 3422,
+      "arquivo": "2304905.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2304954",
+      "total_postes": 5803,
+      "arquivo": "2304954.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2305001",
+      "total_postes": 12519,
+      "arquivo": "2305001.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2305100",
+      "total_postes": 1954,
+      "arquivo": "2305100.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2305209",
+      "total_postes": 9660,
+      "arquivo": "2305209.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2305233",
+      "total_postes": 12399,
+      "arquivo": "2305233.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2305266",
+      "total_postes": 7146,
+      "arquivo": "2305266.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2305308",
+      "total_postes": 9344,
+      "arquivo": "2305308.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2305332",
+      "total_postes": 5038,
+      "arquivo": "2305332.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2305357",
+      "total_postes": 7971,
+      "arquivo": "2305357.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2305407",
+      "total_postes": 24565,
+      "arquivo": "2305407.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2305506",
+      "total_postes": 27218,
+      "arquivo": "2305506.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2305605",
+      "total_postes": 22214,
+      "arquivo": "2305605.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2305654",
+      "total_postes": 6678,
+      "arquivo": "2305654.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2305704",
+      "total_postes": 5075,
+      "arquivo": "2305704.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2305803",
+      "total_postes": 11629,
+      "arquivo": "2305803.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2305902",
+      "total_postes": 15245,
+      "arquivo": "2305902.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2306009",
+      "total_postes": 7598,
+      "arquivo": "2306009.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2306108",
+      "total_postes": 9834,
+      "arquivo": "2306108.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2306207",
+      "total_postes": 2809,
+      "arquivo": "2306207.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2306256",
+      "total_postes": 9030,
+      "arquivo": "2306256.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2306306",
+      "total_postes": 10335,
+      "arquivo": "2306306.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2306405",
+      "total_postes": 45766,
+      "arquivo": "2306405.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2306504",
+      "total_postes": 8829,
+      "arquivo": "2306504.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2306553",
+      "total_postes": 13816,
+      "arquivo": "2306553.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2306603",
+      "total_postes": 2650,
+      "arquivo": "2306603.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2306702",
+      "total_postes": 14075,
+      "arquivo": "2306702.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2306801",
+      "total_postes": 6053,
+      "arquivo": "2306801.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2306900",
+      "total_postes": 19059,
+      "arquivo": "2306900.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2307007",
+      "total_postes": 13716,
+      "arquivo": "2307007.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2307106",
+      "total_postes": 11908,
+      "arquivo": "2307106.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2307205",
+      "total_postes": 4703,
+      "arquivo": "2307205.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2307254",
+      "total_postes": 7523,
+      "arquivo": "2307254.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2307304",
+      "total_postes": 33258,
+      "arquivo": "2307304.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2307403",
+      "total_postes": 11213,
+      "arquivo": "2307403.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2307502",
+      "total_postes": 15329,
+      "arquivo": "2307502.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2307601",
+      "total_postes": 22275,
+      "arquivo": "2307601.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2307635",
+      "total_postes": 12871,
+      "arquivo": "2307635.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2307650",
+      "total_postes": 23053,
+      "arquivo": "2307650.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2307700",
+      "total_postes": 15804,
+      "arquivo": "2307700.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2307809",
+      "total_postes": 7389,
+      "arquivo": "2307809.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2307908",
+      "total_postes": 3848,
+      "arquivo": "2307908.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2308005",
+      "total_postes": 9768,
+      "arquivo": "2308005.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2308104",
+      "total_postes": 27760,
+      "arquivo": "2308104.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2308203",
+      "total_postes": 4864,
+      "arquivo": "2308203.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2308302",
+      "total_postes": 13637,
+      "arquivo": "2308302.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2308351",
+      "total_postes": 8643,
+      "arquivo": "2308351.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2308377",
+      "total_postes": 6322,
+      "arquivo": "2308377.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2308401",
+      "total_postes": 15598,
+      "arquivo": "2308401.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2308500",
+      "total_postes": 22255,
+      "arquivo": "2308500.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2308609",
+      "total_postes": 8036,
+      "arquivo": "2308609.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2308708",
+      "total_postes": 35316,
+      "arquivo": "2308708.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2308807",
+      "total_postes": 4505,
+      "arquivo": "2308807.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2308906",
+      "total_postes": 7393,
+      "arquivo": "2308906.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2309003",
+      "total_postes": 5083,
+      "arquivo": "2309003.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2309102",
+      "total_postes": 4324,
+      "arquivo": "2309102.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2309201",
+      "total_postes": 6757,
+      "arquivo": "2309201.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2309300",
+      "total_postes": 11309,
+      "arquivo": "2309300.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2309409",
+      "total_postes": 12579,
+      "arquivo": "2309409.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2309458",
+      "total_postes": 11256,
+      "arquivo": "2309458.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2309508",
+      "total_postes": 7249,
+      "arquivo": "2309508.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2309607",
+      "total_postes": 11444,
+      "arquivo": "2309607.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2309706",
+      "total_postes": 10846,
+      "arquivo": "2309706.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2309805",
+      "total_postes": 3136,
+      "arquivo": "2309805.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2309904",
+      "total_postes": 1813,
+      "arquivo": "2309904.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2310001",
+      "total_postes": 6217,
+      "arquivo": "2310001.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2310100",
+      "total_postes": 4077,
+      "arquivo": "2310100.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2310209",
+      "total_postes": 10254,
+      "arquivo": "2310209.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2310258",
+      "total_postes": 10583,
+      "arquivo": "2310258.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2310308",
+      "total_postes": 19132,
+      "arquivo": "2310308.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2310407",
+      "total_postes": 5793,
+      "arquivo": "2310407.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2310506",
+      "total_postes": 18944,
+      "arquivo": "2310506.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2310605",
+      "total_postes": 4121,
+      "arquivo": "2310605.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2310704",
+      "total_postes": 16280,
+      "arquivo": "2310704.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2310803",
+      "total_postes": 6039,
+      "arquivo": "2310803.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2310852",
+      "total_postes": 5770,
+      "arquivo": "2310852.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2310902",
+      "total_postes": 8267,
+      "arquivo": "2310902.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2310951",
+      "total_postes": 3396,
+      "arquivo": "2310951.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2311009",
+      "total_postes": 6423,
+      "arquivo": "2311009.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2311108",
+      "total_postes": 7286,
+      "arquivo": "2311108.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2311207",
+      "total_postes": 4459,
+      "arquivo": "2311207.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2311231",
+      "total_postes": 3354,
+      "arquivo": "2311231.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2311264",
+      "total_postes": 10386,
+      "arquivo": "2311264.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2311306",
+      "total_postes": 28045,
+      "arquivo": "2311306.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2311355",
+      "total_postes": 8386,
+      "arquivo": "2311355.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2311405",
+      "total_postes": 33280,
+      "arquivo": "2311405.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2311504",
+      "total_postes": 9950,
+      "arquivo": "2311504.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2311603",
+      "total_postes": 6490,
+      "arquivo": "2311603.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2311702",
+      "total_postes": 7241,
+      "arquivo": "2311702.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2311801",
+      "total_postes": 26705,
+      "arquivo": "2311801.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2311900",
+      "total_postes": 10261,
+      "arquivo": "2311900.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2311959",
+      "total_postes": 11801,
+      "arquivo": "2311959.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2312007",
+      "total_postes": 13077,
+      "arquivo": "2312007.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2312106",
+      "total_postes": 9799,
+      "arquivo": "2312106.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2312205",
+      "total_postes": 26853,
+      "arquivo": "2312205.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2312304",
+      "total_postes": 11805,
+      "arquivo": "2312304.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2312403",
+      "total_postes": 22385,
+      "arquivo": "2312403.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2312502",
+      "total_postes": 3875,
+      "arquivo": "2312502.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2312601",
+      "total_postes": 3165,
+      "arquivo": "2312601.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2312700",
+      "total_postes": 13504,
+      "arquivo": "2312700.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2312809",
+      "total_postes": 3319,
+      "arquivo": "2312809.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2312908",
+      "total_postes": 37593,
+      "arquivo": "2312908.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2313005",
+      "total_postes": 13984,
+      "arquivo": "2313005.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2313104",
+      "total_postes": 11698,
+      "arquivo": "2313104.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2313203",
+      "total_postes": 14445,
+      "arquivo": "2313203.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2313252",
+      "total_postes": 4475,
+      "arquivo": "2313252.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2313302",
+      "total_postes": 36591,
+      "arquivo": "2313302.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2313351",
+      "total_postes": 7207,
+      "arquivo": "2313351.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2313401",
+      "total_postes": 20447,
+      "arquivo": "2313401.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2313500",
+      "total_postes": 23249,
+      "arquivo": "2313500.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2313559",
+      "total_postes": 4898,
+      "arquivo": "2313559.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2313609",
+      "total_postes": 9919,
+      "arquivo": "2313609.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2313708",
+      "total_postes": 3487,
+      "arquivo": "2313708.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2313757",
+      "total_postes": 6207,
+      "arquivo": "2313757.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2313807",
+      "total_postes": 3197,
+      "arquivo": "2313807.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2313906",
+      "total_postes": 7243,
+      "arquivo": "2313906.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2313955",
+      "total_postes": 5419,
+      "arquivo": "2313955.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2314003",
+      "total_postes": 15809,
+      "arquivo": "2314003.geojson.gz"
+    },
+    {
+      "codigo_ibge": "2314102",
+      "total_postes": 20978,
+      "arquivo": "2314102.geojson.gz"
+    }
+  ]
+}
