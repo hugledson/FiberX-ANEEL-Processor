@@ -1,0 +1,5 @@
+FiberX - Base de Postes ANEEL
+Estado: Ceará
+Formato: GeoJSON compactado (GZIP)
+Classificação: UB = Urbano | NU = Não Urbano
+Origem: Base Enel Ceará
