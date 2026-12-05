@@ -24,8 +24,9 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y gdal-bin libgdal-dev unzip
+          pip install --upgrade pip
           pip install -r requirements.txt
-          pip install gdown
+          pip install gdown geopandas
 
       - name: Baixar base Sulgipe
         run: |
