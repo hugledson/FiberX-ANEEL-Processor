@@ -3,8 +3,11 @@ name: Processar postes ANEEL
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
-  analisar:
+  processar:
     runs-on: ubuntu-latest
 
     steps:
@@ -16,12 +19,31 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Instalar GDAL e dependencias
+      - name: Instalar dependencias
         run: |
           sudo apt-get update
-          sudo apt-get install -y gdal-bin libgdal-dev
+          sudo apt-get install -y gdal-bin libgdal-dev unzip
           pip install -r requirements.txt
+          pip install gdown
 
-      - name: Verificar processador
+      - name: Baixar base Sulgipe
         run: |
-          python -c "import pyogrio; print('Processador FiberX OK')"
+          mkdir -p entrada
+          gdown --fuzzy "https://drive.google.com/file/d/1TqHAExO5s2CL1CKUIsqSDhnFSz8nYPSh/view" -O /tmp/sulgipe.zip
+          unzip -q /tmp/sulgipe.zip -d entrada
+
+      - name: Verificar Geodatabase
+        run: |
+          find entrada -type d -name "*.gdb"
+          python -c "import pyogrio; print(pyogrio.list_layers(__import__('glob').glob('entrada/**/*.gdb', recursive=True)[0]))"
+
+      - name: Processar postes
+        run: |
+          python processar_nacional.py --entrada entrada --uf SE --saida saida --bloco 20000
+
+      - name: Publicar resultado como artefato
+        uses: actions/upload-artifact@v4
+        with:
+          name: fiberx-postes-sulgipe
+          path: saida/
+          retention-days: 30
