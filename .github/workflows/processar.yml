@@ -1,3 +1,4 @@
+
 name: Processar postes ANEEL
 
 on:
@@ -29,13 +30,21 @@ jobs:
       - name: Baixar base Sulgipe
         run: |
           mkdir -p entrada
-          gdown --fuzzy "https://drive.google.com/file/d/1TqHAExO5s2CL1CKUIsqSDhnFSz8nYPSh/view" -O /tmp/sulgipe.zip
+          gdown "1TqHAExO5s2CL1CKUIsqSDhnFSz8nYPSh" -O /tmp/sulgipe.zip
           unzip -q /tmp/sulgipe.zip -d entrada
 
       - name: Verificar Geodatabase
         run: |
-          find entrada -type d -name "*.gdb"
-          python -c "import pyogrio; print(pyogrio.list_layers(__import__('glob').glob('entrada/**/*.gdb', recursive=True)[0]))"
+          GDB=$(find entrada -type d -name "*.gdb" -print -quit)
+
+          if [ -z "$GDB" ]; then
+            echo "ERRO: Nenhuma Geodatabase foi encontrada."
+            exit 1
+          fi
+
+          echo "Geodatabase encontrada: $GDB"
+
+          python -c "import pyogrio; print(pyogrio.list_layers('$GDB'))"
 
       - name: Processar postes
         run: |
