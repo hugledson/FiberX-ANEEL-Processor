@@ -1,0 +1,107 @@
+
+name: Testar base Neoenergia Elektro
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gdal-bin libgdal-dev unzip
+          pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Baixar base Elektro
+        run: |
+          mkdir -p entrada relatorio
+
+          curl -L --fail --show-error \
+            --retry 3 \
+            --retry-delay 5 \
+            "https://www.arcgis.com/sharing/rest/content/items/0fe22aa2b53c4dacba9b106a10d1c452/data" \
+            -o /tmp/elektro.zip
+
+          echo "Download concluido."
+          ls -lh /tmp/elektro.zip
+
+      - name: Validar e descompactar
+        run: |
+          unzip -tq /tmp/elektro.zip
+          unzip -q /tmp/elektro.zip -d entrada
+
+          GDB=$(find entrada -type d -name "*.gdb" -print -quit)
+
+          if [ -z "$GDB" ]; then
+            echo "ERRO: Geodatabase nao encontrada."
+            exit 1
+          fi
+
+          echo "Geodatabase encontrada: $GDB"
+          echo "$GDB" > relatorio/gdb_path.txt
+
+      - name: Identificar camadas e campos
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import pyogrio
+
+          gdb = Path("relatorio/gdb_path.txt").read_text().strip()
+
+          camadas = pyogrio.list_layers(gdb)
+          resultado = []
+
+          print("\n===== CAMADAS ENCONTRADAS =====")
+
+          for item in camadas:
+              nome = str(item[0])
+              print(f"\nCamada: {nome}")
+
+              info = pyogrio.read_info(gdb, layer=nome)
+
+              campos = list(info.get("fields", []))
+
+              print("Registros:", info.get("features"))
+              print("CRS:", info.get("crs"))
+              print("Campos:", campos)
+
+              resultado.append({
+                  "camada": nome,
+                  "registros": info.get("features"),
+                  "crs": str(info.get("crs")),
+                  "campos": campos
+              })
+
+          Path("relatorio/camadas.json").write_text(
+              json.dumps(resultado, indent=2, ensure_ascii=False),
+              encoding="utf-8"
+          )
+
+          print("\n===== TESTE CONCLUIDO =====")
+          PY
+
+      - name: Publicar relatorio
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: relatorio-elektro
+          path: relatorio/
+          if-no-files-found: warn
+          retention-days: 30
