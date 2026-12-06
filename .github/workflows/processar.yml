@@ -57,3 +57,15 @@ jobs:
           name: fiberx-postes-sulgipe
           path: saida/
           retention-days: 30
+
+      - name: Enviar postes para Cloudflare R2
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+        run: |
+          aws s3 sync saida/ "s3://$R2_BUCKET/Sulgipe/" \
+            --endpoint-url "$R2_ENDPOINT" \
+            --region auto
