@@ -1,0 +1,1571 @@
+{
+  "projeto": "FiberX ANEEL",
+  "versao": 1,
+  "uf_processada": "PB",
+  "total_geodatabases": 1,
+  "total_municipios": 223,
+  "total_postes": 1301721,
+  "arquivos": [
+    {
+      "uf": "PB",
+      "municipio": "2513356",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513356/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2854
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513505",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513505/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3850
+    },
+    {
+      "uf": "PB",
+      "municipio": "2504405",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2504405/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 9629
+    },
+    {
+      "uf": "PB",
+      "municipio": "2509008",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2509008/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5881
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512309",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512309/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 7821
+    },
+    {
+      "uf": "PB",
+      "municipio": "2514552",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2514552/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2520
+    },
+    {
+      "uf": "PB",
+      "municipio": "2506608",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2506608/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3879
+    },
+    {
+      "uf": "PB",
+      "municipio": "2503308",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2503308/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3811
+    },
+    {
+      "uf": "PB",
+      "municipio": "2502409",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2502409/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4870
+    },
+    {
+      "uf": "PB",
+      "municipio": "2509602",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2509602/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2681
+    },
+    {
+      "uf": "PB",
+      "municipio": "2514503",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2514503/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 10176
+    },
+    {
+      "uf": "PB",
+      "municipio": "2505303",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2505303/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1946
+    },
+    {
+      "uf": "PB",
+      "municipio": "2505600",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2505600/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3328
+    },
+    {
+      "uf": "PB",
+      "municipio": "2502102",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2502102/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3268
+    },
+    {
+      "uf": "PB",
+      "municipio": "2516607",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2516607/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 6844
+    },
+    {
+      "uf": "PB",
+      "municipio": "2511004",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2511004/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2426
+    },
+    {
+      "uf": "PB",
+      "municipio": "2510204",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2510204/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2372
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513604",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513604/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4545
+    },
+    {
+      "uf": "PB",
+      "municipio": "2508000",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2508000/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 6713
+    },
+    {
+      "uf": "PB",
+      "municipio": "2514305",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2514305/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2818
+    },
+    {
+      "uf": "PB",
+      "municipio": "2515708",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2515708/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1505
+    },
+    {
+      "uf": "PB",
+      "municipio": "2507002",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2507002/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 10670
+    },
+    {
+      "uf": "PB",
+      "municipio": "2502607",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2502607/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3484
+    },
+    {
+      "uf": "PB",
+      "municipio": "2500205",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2500205/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3593
+    },
+    {
+      "uf": "PB",
+      "municipio": "2511301",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2511301/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 9032
+    },
+    {
+      "uf": "PB",
+      "municipio": "2510402",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2510402/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5143
+    },
+    {
+      "uf": "PB",
+      "municipio": "2504801",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2504801/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 7344
+    },
+    {
+      "uf": "PB",
+      "municipio": "2509701",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2509701/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 19579
+    },
+    {
+      "uf": "PB",
+      "municipio": "2515203",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2515203/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3878
+    },
+    {
+      "uf": "PB",
+      "municipio": "2517407",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2517407/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1557
+    },
+    {
+      "uf": "PB",
+      "municipio": "2502151",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2502151/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4861
+    },
+    {
+      "uf": "PB",
+      "municipio": "2514107",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2514107/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5866
+    },
+    {
+      "uf": "PB",
+      "municipio": "2503902",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2503902/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5751
+    },
+    {
+      "uf": "PB",
+      "municipio": "2516706",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2516706/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 6426
+    },
+    {
+      "uf": "PB",
+      "municipio": "2509404",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2509404/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 6084
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512200",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512200/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2731
+    },
+    {
+      "uf": "PB",
+      "municipio": "2516300",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2516300/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 10203
+    },
+    {
+      "uf": "PB",
+      "municipio": "2500106",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2500106/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5675
+    },
+    {
+      "uf": "PB",
+      "municipio": "2506707",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2506707/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 7224
+    },
+    {
+      "uf": "PB",
+      "municipio": "2504207",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2504207/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4707
+    },
+    {
+      "uf": "PB",
+      "municipio": "2505907",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2505907/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2206
+    },
+    {
+      "uf": "PB",
+      "municipio": "2508703",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2508703/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3319
+    },
+    {
+      "uf": "PB",
+      "municipio": "2509396",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2509396/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3417
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513802",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513802/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4698
+    },
+    {
+      "uf": "PB",
+      "municipio": "2510600",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2510600/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1933
+    },
+    {
+      "uf": "PB",
+      "municipio": "2500734",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2500734/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1462
+    },
+    {
+      "uf": "PB",
+      "municipio": "2514800",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2514800/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4331
+    },
+    {
+      "uf": "PB",
+      "municipio": "2515500",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2515500/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 9747
+    },
+    {
+      "uf": "PB",
+      "municipio": "2505402",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2505402/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3568
+    },
+    {
+      "uf": "PB",
+      "municipio": "2514602",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2514602/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2732
+    },
+    {
+      "uf": "PB",
+      "municipio": "2503555",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2503555/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3100
+    },
+    {
+      "uf": "PB",
+      "municipio": "2503407",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2503407/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3163
+    },
+    {
+      "uf": "PB",
+      "municipio": "2508505",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2508505/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4853
+    },
+    {
+      "uf": "PB",
+      "municipio": "2516508",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2516508/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 8942
+    },
+    {
+      "uf": "PB",
+      "municipio": "2510709",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2510709/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1188
+    },
+    {
+      "uf": "PB",
+      "municipio": "2501153",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2501153/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1005
+    },
+    {
+      "uf": "PB",
+      "municipio": "2503704",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2503704/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 20036
+    },
+    {
+      "uf": "PB",
+      "municipio": "2504009",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2504009/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 58783
+    },
+    {
+      "uf": "PB",
+      "municipio": "2500700",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2500700/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 11805
+    },
+    {
+      "uf": "PB",
+      "municipio": "2510006",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2510006/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4109
+    },
+    {
+      "uf": "PB",
+      "municipio": "2502201",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2502201/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1390
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513307",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513307/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3949
+    },
+    {
+      "uf": "PB",
+      "municipio": "2516805",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2516805/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5205
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512077",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512077/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2932
+    },
+    {
+      "uf": "PB",
+      "municipio": "2504108",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2504108/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 958
+    },
+    {
+      "uf": "PB",
+      "municipio": "2503001",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2503001/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4153
+    },
+    {
+      "uf": "PB",
+      "municipio": "2516201",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2516201/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 23821
+    },
+    {
+      "uf": "PB",
+      "municipio": "2514206",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2514206/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4406
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512101",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512101/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 14935
+    },
+    {
+      "uf": "PB",
+      "municipio": "2503753",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2503753/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3103
+    },
+    {
+      "uf": "PB",
+      "municipio": "2509156",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2509156/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2525
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513984",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513984/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1903
+    },
+    {
+      "uf": "PB",
+      "municipio": "2501104",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2501104/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 10561
+    },
+    {
+      "uf": "PB",
+      "municipio": "2517209",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2517209/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3004
+    },
+    {
+      "uf": "PB",
+      "municipio": "2508406",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2508406/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1575
+    },
+    {
+      "uf": "PB",
+      "municipio": "2500775",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2500775/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5136
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513968",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513968/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2383
+    },
+    {
+      "uf": "PB",
+      "municipio": "2508109",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2508109/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3310
+    },
+    {
+      "uf": "PB",
+      "municipio": "2502052",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2502052/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1328
+    },
+    {
+      "uf": "PB",
+      "municipio": "2516904",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2516904/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5995
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513653",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513653/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1201
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512036",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512036/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1322
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513208",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513208/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3720
+    },
+    {
+      "uf": "PB",
+      "municipio": "2502300",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2502300/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4369
+    },
+    {
+      "uf": "PB",
+      "municipio": "2502904",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2502904/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2810
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513927",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513927/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2785
+    },
+    {
+      "uf": "PB",
+      "municipio": "2504504",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2504504/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4715
+    },
+    {
+      "uf": "PB",
+      "municipio": "2510808",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2510808/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 22710
+    },
+    {
+      "uf": "PB",
+      "municipio": "2508802",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2508802/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2315
+    },
+    {
+      "uf": "PB",
+      "municipio": "2514404",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2514404/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5676
+    },
+    {
+      "uf": "PB",
+      "municipio": "2510907",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2510907/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 8553
+    },
+    {
+      "uf": "PB",
+      "municipio": "2505501",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2505501/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1487
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512606",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512606/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1531
+    },
+    {
+      "uf": "PB",
+      "municipio": "2514909",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2514909/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5576
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513000",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513000/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2697
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513406",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513406/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5773
+    },
+    {
+      "uf": "PB",
+      "municipio": "2517100",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2517100/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2348
+    },
+    {
+      "uf": "PB",
+      "municipio": "2514701",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2514701/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3356
+    },
+    {
+      "uf": "PB",
+      "municipio": "2507408",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2507408/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3617
+    },
+    {
+      "uf": "PB",
+      "municipio": "2509370",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2509370/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1528
+    },
+    {
+      "uf": "PB",
+      "municipio": "2507507",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2507507/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 86873
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512804",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512804/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5113
+    },
+    {
+      "uf": "PB",
+      "municipio": "2504306",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2504306/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 12065
+    },
+    {
+      "uf": "PB",
+      "municipio": "2506004",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2506004/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 9605
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513901",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513901/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 9170
+    },
+    {
+      "uf": "PB",
+      "municipio": "2502805",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2502805/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 6186
+    },
+    {
+      "uf": "PB",
+      "municipio": "2502003",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2502003/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4393
+    },
+    {
+      "uf": "PB",
+      "municipio": "2514651",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2514651/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1618
+    },
+    {
+      "uf": "PB",
+      "municipio": "2504702",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2504702/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4012
+    },
+    {
+      "uf": "PB",
+      "municipio": "2504074",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2504074/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3910
+    },
+    {
+      "uf": "PB",
+      "municipio": "2501708",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2501708/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5129
+    },
+    {
+      "uf": "PB",
+      "municipio": "2500536",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2500536/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4012
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512788",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512788/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 904
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513158",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513158/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3785
+    },
+    {
+      "uf": "PB",
+      "municipio": "2506905",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2506905/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 6683
+    },
+    {
+      "uf": "PB",
+      "municipio": "2504850",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2504850/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1393
+    },
+    {
+      "uf": "PB",
+      "municipio": "2514008",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2514008/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5307
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513943",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513943/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2245
+    },
+    {
+      "uf": "PB",
+      "municipio": "2503100",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2503100/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3946
+    },
+    {
+      "uf": "PB",
+      "municipio": "2510659",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2510659/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1538
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513851",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513851/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3253
+    },
+    {
+      "uf": "PB",
+      "municipio": "2506509",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2506509/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2909
+    },
+    {
+      "uf": "PB",
+      "municipio": "2507705",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2507705/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 9808
+    },
+    {
+      "uf": "PB",
+      "municipio": "2516102",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2516102/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 8988
+    },
+    {
+      "uf": "PB",
+      "municipio": "2502508",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2502508/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 7567
+    },
+    {
+      "uf": "PB",
+      "municipio": "2501575",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2501575/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 7116
+    },
+    {
+      "uf": "PB",
+      "municipio": "2504355",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2504355/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3097
+    },
+    {
+      "uf": "PB",
+      "municipio": "2517001",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2517001/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3897
+    },
+    {
+      "uf": "PB",
+      "municipio": "2506251",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2506251/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5377
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512507",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512507/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 15948
+    },
+    {
+      "uf": "PB",
+      "municipio": "2501302",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2501302/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 9496
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512002",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512002/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 12046
+    },
+    {
+      "uf": "PB",
+      "municipio": "2506103",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2506103/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4940
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512408",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512408/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5661
+    },
+    {
+      "uf": "PB",
+      "municipio": "2509206",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2509206/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 7328
+    },
+    {
+      "uf": "PB",
+      "municipio": "2508307",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2508307/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 10699
+    },
+    {
+      "uf": "PB",
+      "municipio": "2509909",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2509909/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3461
+    },
+    {
+      "uf": "PB",
+      "municipio": "2507200",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2507200/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3764
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513109",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513109/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5046
+    },
+    {
+      "uf": "PB",
+      "municipio": "2506806",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2506806/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 6851
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512754",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512754/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1560
+    },
+    {
+      "uf": "PB",
+      "municipio": "2515807",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2515807/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2894
+    },
+    {
+      "uf": "PB",
+      "municipio": "2507606",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2507606/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2192
+    },
+    {
+      "uf": "PB",
+      "municipio": "2506400",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2506400/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4530
+    },
+    {
+      "uf": "PB",
+      "municipio": "2514453",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2514453/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2483
+    },
+    {
+      "uf": "PB",
+      "municipio": "2511509",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2511509/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4488
+    },
+    {
+      "uf": "PB",
+      "municipio": "2503803",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2503803/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1578
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512762",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512762/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2168
+    },
+    {
+      "uf": "PB",
+      "municipio": "2515971",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2515971/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3927
+    },
+    {
+      "uf": "PB",
+      "municipio": "2507903",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2507903/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2739
+    },
+    {
+      "uf": "PB",
+      "municipio": "2511202",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2511202/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 8145
+    },
+    {
+      "uf": "PB",
+      "municipio": "2511905",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2511905/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 7652
+    },
+    {
+      "uf": "PB",
+      "municipio": "2500601",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2500601/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 6274
+    },
+    {
+      "uf": "PB",
+      "municipio": "2515005",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2515005/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4631
+    },
+    {
+      "uf": "PB",
+      "municipio": "2504900",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2504900/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5784
+    },
+    {
+      "uf": "PB",
+      "municipio": "2515302",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2515302/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 12320
+    },
+    {
+      "uf": "PB",
+      "municipio": "2513703",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2513703/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 19971
+    },
+    {
+      "uf": "PB",
+      "municipio": "2501807",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2501807/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 9569
+    },
+    {
+      "uf": "PB",
+      "municipio": "2504603",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2504603/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 14834
+    },
+    {
+      "uf": "PB",
+      "municipio": "2506301",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2506301/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 11303
+    },
+    {
+      "uf": "PB",
+      "municipio": "2501351",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2501351/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2015
+    },
+    {
+      "uf": "PB",
+      "municipio": "2507804",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2507804/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3509
+    },
+    {
+      "uf": "PB",
+      "municipio": "2516755",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2516755/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1972
+    },
+    {
+      "uf": "PB",
+      "municipio": "2515401",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2515401/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 6487
+    },
+    {
+      "uf": "PB",
+      "municipio": "2505006",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2505006/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3355
+    },
+    {
+      "uf": "PB",
+      "municipio": "2511103",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2511103/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 6641
+    },
+    {
+      "uf": "PB",
+      "municipio": "2510303",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2510303/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4063
+    },
+    {
+      "uf": "PB",
+      "municipio": "2511400",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2511400/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 13464
+    },
+    {
+      "uf": "PB",
+      "municipio": "2510501",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2510501/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4017
+    },
+    {
+      "uf": "PB",
+      "municipio": "2501609",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2501609/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 10221
+    },
+    {
+      "uf": "PB",
+      "municipio": "2500577",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2500577/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2754
+    },
+    {
+      "uf": "PB",
+      "municipio": "2509503",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2509503/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2017
+    },
+    {
+      "uf": "PB",
+      "municipio": "2501203",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2501203/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2575
+    },
+    {
+      "uf": "PB",
+      "municipio": "2515104",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2515104/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4770
+    },
+    {
+      "uf": "PB",
+      "municipio": "2500403",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2500403/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 7592
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512705",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512705/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5777
+    },
+    {
+      "uf": "PB",
+      "municipio": "2516151",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2516151/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2604
+    },
+    {
+      "uf": "PB",
+      "municipio": "2501534",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2501534/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2467
+    },
+    {
+      "uf": "PB",
+      "municipio": "2505105",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2505105/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 13175
+    },
+    {
+      "uf": "PB",
+      "municipio": "2504157",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2504157/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5132
+    },
+    {
+      "uf": "PB",
+      "municipio": "2505352",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2505352/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3096
+    },
+    {
+      "uf": "PB",
+      "municipio": "2503506",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2503506/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 6496
+    },
+    {
+      "uf": "PB",
+      "municipio": "2506202",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2506202/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1956
+    },
+    {
+      "uf": "PB",
+      "municipio": "2510105",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2510105/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3470
+    },
+    {
+      "uf": "PB",
+      "municipio": "2501005",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2501005/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 7221
+    },
+    {
+      "uf": "PB",
+      "municipio": "2509339",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2509339/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2640
+    },
+    {
+      "uf": "PB",
+      "municipio": "2500304",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2500304/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 9334
+    },
+    {
+      "uf": "PB",
+      "municipio": "2500908",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2500908/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4893
+    },
+    {
+      "uf": "PB",
+      "municipio": "2500502",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2500502/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3350
+    },
+    {
+      "uf": "PB",
+      "municipio": "2511608",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2511608/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3046
+    },
+    {
+      "uf": "PB",
+      "municipio": "2509800",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2509800/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4576
+    },
+    {
+      "uf": "PB",
+      "municipio": "2509107",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2509107/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 6131
+    },
+    {
+      "uf": "PB",
+      "municipio": "2505204",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2505204/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1751
+    },
+    {
+      "uf": "PB",
+      "municipio": "2500809",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2500809/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 7826
+    },
+    {
+      "uf": "PB",
+      "municipio": "2516003",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2516003/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 9158
+    },
+    {
+      "uf": "PB",
+      "municipio": "2515906",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2515906/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3166
+    },
+    {
+      "uf": "PB",
+      "municipio": "2511707",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2511707/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2199
+    },
+    {
+      "uf": "PB",
+      "municipio": "2511806",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2511806/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3107
+    },
+    {
+      "uf": "PB",
+      "municipio": "2502706",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2502706/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1606
+    },
+    {
+      "uf": "PB",
+      "municipio": "2501500",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2501500/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 14253
+    },
+    {
+      "uf": "PB",
+      "municipio": "2505709",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2505709/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5577
+    },
+    {
+      "uf": "PB",
+      "municipio": "2501906",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2501906/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 4213
+    },
+    {
+      "uf": "PB",
+      "municipio": "2515930",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2515930/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1967
+    },
+    {
+      "uf": "PB",
+      "municipio": "2505238",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2505238/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2474
+    },
+    {
+      "uf": "PB",
+      "municipio": "2507101",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2507101/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5485
+    },
+    {
+      "uf": "PB",
+      "municipio": "2505808",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2505808/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1360
+    },
+    {
+      "uf": "PB",
+      "municipio": "2505279",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2505279/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2952
+    },
+    {
+      "uf": "PB",
+      "municipio": "2515609",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2515609/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1144
+    },
+    {
+      "uf": "PB",
+      "municipio": "2516409",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2516409/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3885
+    },
+    {
+      "uf": "PB",
+      "municipio": "2503605",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2503605/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3056
+    },
+    {
+      "uf": "PB",
+      "municipio": "2508554",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2508554/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1601
+    },
+    {
+      "uf": "PB",
+      "municipio": "2508208",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2508208/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3285
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512721",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512721/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 3081
+    },
+    {
+      "uf": "PB",
+      "municipio": "2507309",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2507309/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 6781
+    },
+    {
+      "uf": "PB",
+      "municipio": "2504033",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2504033/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1377
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512903",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512903/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 7789
+    },
+    {
+      "uf": "PB",
+      "municipio": "2508901",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2508901/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 10519
+    },
+    {
+      "uf": "PB",
+      "municipio": "2503209",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2503209/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 10067
+    },
+    {
+      "uf": "PB",
+      "municipio": "2508604",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2508604/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 5621
+    },
+    {
+      "uf": "PB",
+      "municipio": "2509057",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2509057/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2210
+    },
+    {
+      "uf": "PB",
+      "municipio": "2509305",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2509305/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2914
+    },
+    {
+      "uf": "PB",
+      "municipio": "2501401",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2501401/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 2411
+    },
+    {
+      "uf": "PB",
+      "municipio": "2512747",
+      "fonte": "Energisa_PB_6600_2025-12-31_V11_20260827-0225",
+      "arquivo": "PB/2512747/Energisa_PB_6600_2025-12-31_V11_20260827-0225.geojson.gz",
+      "postes": 1286
+    }
+  ]
+}
