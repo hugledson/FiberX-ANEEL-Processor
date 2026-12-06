@@ -1,0 +1,84 @@
+
+name: Processar postes Piaui - Equatorial
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  processar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gdal-bin libgdal-dev unzip
+          pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install gdown geopandas
+
+      - name: Baixar base Piaui
+        run: |
+          mkdir -p entrada
+          gdown "https://drive.google.com/uc?id=1FAosqhnBrNzKLyB5ATp-kndH7ICAd6PD" -O /tmp/piaui.zip
+          unzip -q /tmp/piaui.zip -d entrada
+
+      - name: Verificar Geodatabase
+        run: |
+          GDB=$(find entrada -type d -name "*.gdb" -print -quit)
+
+          if [ -z "$GDB" ]; then
+            echo "ERRO: Nenhuma Geodatabase foi encontrada."
+            exit 1
+          fi
+
+          echo "Geodatabase encontrada: $GDB"
+          python -c "import pyogrio; print(pyogrio.list_layers('$GDB'))"
+
+      - name: Processar postes
+        run: |
+          python processar_nacional.py --entrada entrada --uf PI --saida saida --bloco 20000
+
+      - name: Conferir arquivos gerados
+        run: |
+          find saida -maxdepth 4 -type f
+          echo "Total de arquivos GeoJSON:"
+          find saida -type f -name "*.geojson.gz" | wc -l
+
+      - name: Publicar artefato
+        uses: actions/upload-artifact@v4
+        with:
+          name: fiberx-postes-piaui
+          path: saida/
+          retention-days: 30
+
+      - name: Salvar dados no GitHub
+        run: |
+          mkdir -p dados/PI
+          cp saida/municipios.json dados/PI/municipios.json
+
+          if [ -d "saida/PI" ]; then
+            cp -a saida/PI/. dados/PI/
+          else
+            echo "ERRO: Pasta saida/PI nao encontrada."
+            exit 1
+          fi
+
+          find dados/PI -type f
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/PI/
+          git commit -m "Adicionar postes ANEEL Piaui - Equatorial" || echo "Sem alteracoes"
+          git push
