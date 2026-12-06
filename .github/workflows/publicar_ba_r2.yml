@@ -20,6 +20,14 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y awscli
 
+      - name: Verificar arquivos da Bahia
+        run: |
+          echo "Conferindo indice:"
+          ls -lh dados/BA/municipios.json
+
+          echo "Conferindo GeoJSON:"
+          find dados/BA -type f -name "*.geojson.gz" | head -20
+
       - name: Publicar indice da Bahia
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
@@ -41,10 +49,11 @@ jobs:
           R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
           R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
         run: |
-          aws s3 sync dados/BA/BA/ "s3://$R2_BUCKET/BA/" \
+          aws s3 sync dados/BA/ "s3://$R2_BUCKET/BA/" \
+            --exclude "municipios.json" \
             --endpoint-url "$R2_ENDPOINT" \
             --region auto
 
       - name: Conferir publicacao
         run: |
-          echo "Publicacao da Bahia concluida."
+          echo "Publicacao da Bahia finalizada."
