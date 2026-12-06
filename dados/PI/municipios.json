@@ -1,0 +1,1578 @@
+{
+  "projeto": "FiberX ANEEL",
+  "versao": 1,
+  "uf_processada": "PI",
+  "total_geodatabases": 1,
+  "total_municipios": 224,
+  "total_postes": 1406842,
+  "arquivos": [
+    {
+      "uf": "PI",
+      "municipio": "2203008",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203008/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5440
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202901",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202901/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 12310
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201309",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201309/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1557
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209757",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209757/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2648
+    },
+    {
+      "uf": "PI",
+      "municipio": "2204402",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2204402/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 6638
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210623",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210623/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1923
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207603",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207603/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 7078
+    },
+    {
+      "uf": "PI",
+      "municipio": "2208858",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2208858/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1194
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203206",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203206/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 8576
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206605",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206605/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 6628
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209203",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209203/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5269
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201150",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201150/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 11712
+    },
+    {
+      "uf": "PI",
+      "municipio": "2208700",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2208700/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3875
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201903",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201903/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 10007
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203230",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203230/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3136
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205524",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205524/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4386
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201101",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201101/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5240
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206654",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206654/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4043
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209302",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209302/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2884
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203107",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203107/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5148
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202505",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202505/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4786
+    },
+    {
+      "uf": "PI",
+      "municipio": "2204550",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2204550/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1584
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205532",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205532/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3502
+    },
+    {
+      "uf": "PI",
+      "municipio": "2208908",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2208908/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5227
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207405",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207405/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3563
+    },
+    {
+      "uf": "PI",
+      "municipio": "2211209",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2211209/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 18867
+    },
+    {
+      "uf": "PI",
+      "municipio": "2200459",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2200459/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4801
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210631",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210631/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 7044
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205904",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205904/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2901
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201705",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201705/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3504
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202752",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202752/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3472
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203602",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203602/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2620
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202307",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202307/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 9655
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207850",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207850/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3018
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202251",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202251/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2838
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205607",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205607/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3646
+    },
+    {
+      "uf": "PI",
+      "municipio": "2200806",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2200806/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2421
+    },
+    {
+      "uf": "PI",
+      "municipio": "2208551",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2208551/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2829
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206001",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206001/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3185
+    },
+    {
+      "uf": "PI",
+      "municipio": "2204501",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2204501/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4563
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209005",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209005/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3270
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205102",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205102/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 6259
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205300",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205300/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5101
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203909",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203909/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 21333
+    },
+    {
+      "uf": "PI",
+      "municipio": "2211357",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2211357/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3621
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203750",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203750/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4488
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203354",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203354/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 6514
+    },
+    {
+      "uf": "PI",
+      "municipio": "2200707",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2200707/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4127
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201929",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201929/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3264
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210607",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210607/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 19052
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209559",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209559/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2914
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210359",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210359/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 6198
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202851",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202851/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5500
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203453",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203453/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 16773
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210953",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210953/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2292
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201988",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201988/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3784
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205359",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205359/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2221
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203800",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203800/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3466
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207355",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207355/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2903
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210003",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210003/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 8483
+    },
+    {
+      "uf": "PI",
+      "municipio": "2208874",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2208874/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3072
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210904",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210904/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2917
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202455",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202455/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 6353
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202117",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202117/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3980
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207934",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207934/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2784
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207959",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207959/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4359
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207306",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207306/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2932
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210805",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210805/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 8644
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209658",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209658/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 7158
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201556",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201556/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3814
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210102",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210102/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3434
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210391",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210391/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2590
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209708",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209708/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5267
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206704",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206704/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4721
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207009",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207009/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 21249
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202075",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202075/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2642
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209500",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209500/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3009
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202778",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202778/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4008
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202109",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202109/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5252
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203859",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203859/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1579
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209104",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209104/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3313
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209377",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209377/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2699
+    },
+    {
+      "uf": "PI",
+      "municipio": "2211704",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2211704/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2746
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209955",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209955/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2280
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207553",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207553/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2230
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203404",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203404/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2615
+    },
+    {
+      "uf": "PI",
+      "municipio": "2204808",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2204808/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3851
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205565",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205565/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 7233
+    },
+    {
+      "uf": "PI",
+      "municipio": "2208650",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2208650/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 9949
+    },
+    {
+      "uf": "PI",
+      "municipio": "2200053",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2200053/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 10467
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207801",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207801/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 17837
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202802",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202802/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4615
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205151",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205151/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 10107
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201739",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201739/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 6476
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203271",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203271/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5203
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210706",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210706/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 10286
+    },
+    {
+      "uf": "PI",
+      "municipio": "2204907",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2204907/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 6900
+    },
+    {
+      "uf": "PI",
+      "municipio": "2211506",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2211506/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3223
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207777",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207777/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5250
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205003",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205003/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 8261
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202554",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202554/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4113
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206050",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206050/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 6041
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205201",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205201/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 13947
+    },
+    {
+      "uf": "PI",
+      "municipio": "2200954",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2200954/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2237
+    },
+    {
+      "uf": "PI",
+      "municipio": "2208007",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2208007/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 21864
+    },
+    {
+      "uf": "PI",
+      "municipio": "2204352",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2204352/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4418
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209351",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209351/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1186
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210938",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210938/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3255
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210201",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210201/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4205
+    },
+    {
+      "uf": "PI",
+      "municipio": "2204204",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2204204/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4331
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202133",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202133/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3774
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209401",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209401/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2928
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206506",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206506/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5357
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201804",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201804/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3087
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209856",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209856/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3062
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201572",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201572/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2360
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207207",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207207/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3991
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205953",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205953/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3056
+    },
+    {
+      "uf": "PI",
+      "municipio": "2204154",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2204154/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2174
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202091",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202091/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5057
+    },
+    {
+      "uf": "PI",
+      "municipio": "2211605",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2211605/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3287
+    },
+    {
+      "uf": "PI",
+      "municipio": "2200251",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2200251/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 6481
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210300",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210300/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4161
+    },
+    {
+      "uf": "PI",
+      "municipio": "2200277",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2200277/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2721
+    },
+    {
+      "uf": "PI",
+      "municipio": "2204303",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2204303/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 7023
+    },
+    {
+      "uf": "PI",
+      "municipio": "2208205",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2208205/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 13107
+    },
+    {
+      "uf": "PI",
+      "municipio": "2204105",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2204105/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3035
+    },
+    {
+      "uf": "PI",
+      "municipio": "2200509",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2200509/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 7306
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201002",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201002/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2785
+    },
+    {
+      "uf": "PI",
+      "municipio": "2208809",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2208809/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5921
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207504",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207504/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 7977
+    },
+    {
+      "uf": "PI",
+      "municipio": "2200608",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2200608/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3293
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205250",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205250/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2369
+    },
+    {
+      "uf": "PI",
+      "municipio": "2204600",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2204600/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1607
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209450",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209450/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 472
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210508",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210508/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5234
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209807",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209807/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1789
+    },
+    {
+      "uf": "PI",
+      "municipio": "2200202",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2200202/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3845
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205540",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205540/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1107
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207108",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207108/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1381
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207751",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207751/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2393
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201408",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201408/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1929
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210979",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210979/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1850
+    },
+    {
+      "uf": "PI",
+      "municipio": "2211407",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2211407/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2927
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201176",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201176/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2314
+    },
+    {
+      "uf": "PI",
+      "municipio": "2204006",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2204006/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2098
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203503",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203503/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 8242
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206902",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206902/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4405
+    },
+    {
+      "uf": "PI",
+      "municipio": "2204709",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2204709/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 7573
+    },
+    {
+      "uf": "PI",
+      "municipio": "2211308",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2211308/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 11040
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210383",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210383/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1760
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209609",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209609/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3240
+    },
+    {
+      "uf": "PI",
+      "municipio": "2200905",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2200905/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3677
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209153",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209153/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2460
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203255",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203255/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2584
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206308",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206308/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 580
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206720",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206720/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 6567
+    },
+    {
+      "uf": "PI",
+      "municipio": "2211001",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2211001/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 135545
+    },
+    {
+      "uf": "PI",
+      "municipio": "2200103",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2200103/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1486
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206407",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206407/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5006
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201606",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201606/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 7357
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205581",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205581/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3541
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203305",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203305/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5863
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207793",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207793/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4003
+    },
+    {
+      "uf": "PI",
+      "municipio": "2211100",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2211100/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 15573
+    },
+    {
+      "uf": "PI",
+      "municipio": "2200400",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2200400/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 17964
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205508",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205508/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 16019
+    },
+    {
+      "uf": "PI",
+      "municipio": "2208601",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2208601/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1725
+    },
+    {
+      "uf": "PI",
+      "municipio": "2200301",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2200301/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 11854
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210409",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210409/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 11608
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209906",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209906/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3945
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206951",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206951/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3480
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202604",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202604/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 11333
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202737",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202737/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3527
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202208",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202208/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 18420
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210656",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210656/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 6505
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205276",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205276/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3735
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205599",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205599/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3410
+    },
+    {
+      "uf": "PI",
+      "municipio": "2208106",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2208106/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 8747
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210375",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210375/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1794
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201051",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201051/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4433
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202026",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202026/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4317
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205516",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205516/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3459
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206209",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206209/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 11601
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205557",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205557/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4222
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202059",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202059/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5583
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201200",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201200/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 16658
+    },
+    {
+      "uf": "PI",
+      "municipio": "2208502",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2208502/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3259
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206803",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206803/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3210
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202174",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202174/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3485
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209971",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209971/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3380
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206753",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206753/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3514
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201945",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201945/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2193
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201770",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201770/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2913
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202711",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202711/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2461
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202406",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202406/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4671
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206357",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206357/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5424
+    },
+    {
+      "uf": "PI",
+      "municipio": "2208403",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2208403/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 20590
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201507",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201507/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 14929
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203701",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203701/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 14101
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206670",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206670/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3255
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201960",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201960/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 5506
+    },
+    {
+      "uf": "PI",
+      "municipio": "2208304",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2208304/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 16734
+    },
+    {
+      "uf": "PI",
+      "municipio": "2210052",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2210052/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3276
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206100",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206100/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3494
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205805",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205805/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 8834
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205854",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205854/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2155
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205458",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205458/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2194
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205409",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205409/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 6039
+    },
+    {
+      "uf": "PI",
+      "municipio": "2206696",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2206696/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3875
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202539",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202539/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3718
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202653",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202653/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3245
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202000",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202000/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 7321
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207702",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207702/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 27969
+    },
+    {
+      "uf": "PI",
+      "municipio": "2201919",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2201919/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3150
+    },
+    {
+      "uf": "PI",
+      "municipio": "2204659",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2204659/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 1561
+    },
+    {
+      "uf": "PI",
+      "municipio": "2207900",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2207900/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 14617
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205573",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205573/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2154
+    },
+    {
+      "uf": "PI",
+      "municipio": "2203420",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2203420/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3575
+    },
+    {
+      "uf": "PI",
+      "municipio": "2209872",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2209872/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 4064
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202703",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202703/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 11582
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202729",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202729/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 2809
+    },
+    {
+      "uf": "PI",
+      "municipio": "2205706",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2205706/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 14085
+    },
+    {
+      "uf": "PI",
+      "municipio": "2202083",
+      "fonte": "Equatorial_PI_38_2025-12-31_V11_20260821-0952",
+      "arquivo": "PI/2202083/Equatorial_PI_38_2025-12-31_V11_20260821-0952.geojson.gz",
+      "postes": 3218
+    }
+  ]
+}
