@@ -1,0 +1,724 @@
+{
+  "projeto": "FiberX ANEEL",
+  "versao": 1,
+  "uf_processada": "AL",
+  "total_geodatabases": 1,
+  "total_municipios": 102,
+  "total_postes": 738213,
+  "arquivos": [
+    {
+      "uf": "AL",
+      "municipio": "2704302",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2704302/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 79381
+    },
+    {
+      "uf": "AL",
+      "municipio": "2704708",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2704708/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 14639
+    },
+    {
+      "uf": "AL",
+      "municipio": "2705101",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2705101/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 4418
+    },
+    {
+      "uf": "AL",
+      "municipio": "2707404",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2707404/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 5863
+    },
+    {
+      "uf": "AL",
+      "municipio": "2707305",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2707305/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 5495
+    },
+    {
+      "uf": "AL",
+      "municipio": "2706505",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2706505/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 4074
+    },
+    {
+      "uf": "AL",
+      "municipio": "2708808",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2708808/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 8540
+    },
+    {
+      "uf": "AL",
+      "municipio": "2708501",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2708501/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 9108
+    },
+    {
+      "uf": "AL",
+      "municipio": "2707909",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2707909/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 944
+    },
+    {
+      "uf": "AL",
+      "municipio": "2702207",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2702207/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 1037
+    },
+    {
+      "uf": "AL",
+      "municipio": "2709301",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2709301/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 15286
+    },
+    {
+      "uf": "AL",
+      "municipio": "2701100",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2701100/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 4189
+    },
+    {
+      "uf": "AL",
+      "municipio": "2705507",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2705507/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 5507
+    },
+    {
+      "uf": "AL",
+      "municipio": "2705200",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2705200/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3703
+    },
+    {
+      "uf": "AL",
+      "municipio": "2707701",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2707701/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 12443
+    },
+    {
+      "uf": "AL",
+      "municipio": "2708907",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2708907/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3057
+    },
+    {
+      "uf": "AL",
+      "municipio": "2700409",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2700409/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 8439
+    },
+    {
+      "uf": "AL",
+      "municipio": "2701704",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2701704/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 4826
+    },
+    {
+      "uf": "AL",
+      "municipio": "2709400",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2709400/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 7991
+    },
+    {
+      "uf": "AL",
+      "municipio": "2707008",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2707008/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 1748
+    },
+    {
+      "uf": "AL",
+      "municipio": "2704807",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2704807/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3757
+    },
+    {
+      "uf": "AL",
+      "municipio": "2701308",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2701308/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 2780
+    },
+    {
+      "uf": "AL",
+      "municipio": "2702801",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2702801/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 4777
+    },
+    {
+      "uf": "AL",
+      "municipio": "2703809",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2703809/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 6762
+    },
+    {
+      "uf": "AL",
+      "municipio": "2708600",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2708600/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 7061
+    },
+    {
+      "uf": "AL",
+      "municipio": "2704500",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2704500/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 11135
+    },
+    {
+      "uf": "AL",
+      "municipio": "2705705",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2705705/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 7058
+    },
+    {
+      "uf": "AL",
+      "municipio": "2705408",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2705408/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 2734
+    },
+    {
+      "uf": "AL",
+      "municipio": "2703403",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2703403/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 2748
+    },
+    {
+      "uf": "AL",
+      "municipio": "2706000",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2706000/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 5863
+    },
+    {
+      "uf": "AL",
+      "municipio": "2708006",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2708006/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 16938
+    },
+    {
+      "uf": "AL",
+      "municipio": "2707503",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2707503/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 4808
+    },
+    {
+      "uf": "AL",
+      "municipio": "2701506",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2701506/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 2960
+    },
+    {
+      "uf": "AL",
+      "municipio": "2705903",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2705903/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 1769
+    },
+    {
+      "uf": "AL",
+      "municipio": "2708204",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2708204/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 2320
+    },
+    {
+      "uf": "AL",
+      "municipio": "2701001",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2701001/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 4342
+    },
+    {
+      "uf": "AL",
+      "municipio": "2706307",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2706307/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 19106
+    },
+    {
+      "uf": "AL",
+      "municipio": "2703106",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2703106/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 11275
+    },
+    {
+      "uf": "AL",
+      "municipio": "2700300",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2700300/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 38470
+    },
+    {
+      "uf": "AL",
+      "municipio": "2706406",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2706406/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 10976
+    },
+    {
+      "uf": "AL",
+      "municipio": "2706703",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2706703/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 13911
+    },
+    {
+      "uf": "AL",
+      "municipio": "2703205",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2703205/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 6656
+    },
+    {
+      "uf": "AL",
+      "municipio": "2702603",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2702603/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 6573
+    },
+    {
+      "uf": "AL",
+      "municipio": "2702405",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2702405/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 15604
+    },
+    {
+      "uf": "AL",
+      "municipio": "2708105",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2708105/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 6388
+    },
+    {
+      "uf": "AL",
+      "municipio": "2706448",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2706448/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3636
+    },
+    {
+      "uf": "AL",
+      "municipio": "2700508",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2700508/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3227
+    },
+    {
+      "uf": "AL",
+      "municipio": "2700102",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2700102/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 10232
+    },
+    {
+      "uf": "AL",
+      "municipio": "2705804",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2705804/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 5587
+    },
+    {
+      "uf": "AL",
+      "municipio": "2707107",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2707107/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 10873
+    },
+    {
+      "uf": "AL",
+      "municipio": "2708402",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2708402/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 16132
+    },
+    {
+      "uf": "AL",
+      "municipio": "2701803",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2701803/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 4326
+    },
+    {
+      "uf": "AL",
+      "municipio": "2709152",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2709152/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 7238
+    },
+    {
+      "uf": "AL",
+      "municipio": "2702306",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2702306/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 12471
+    },
+    {
+      "uf": "AL",
+      "municipio": "2703759",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2703759/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3111
+    },
+    {
+      "uf": "AL",
+      "municipio": "2701407",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2701407/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 4568
+    },
+    {
+      "uf": "AL",
+      "municipio": "2707206",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2707206/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 7869
+    },
+    {
+      "uf": "AL",
+      "municipio": "2706109",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2706109/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 7000
+    },
+    {
+      "uf": "AL",
+      "municipio": "2701357",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2701357/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 1747
+    },
+    {
+      "uf": "AL",
+      "municipio": "2703304",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2703304/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 10403
+    },
+    {
+      "uf": "AL",
+      "municipio": "2701605",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2701605/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 12299
+    },
+    {
+      "uf": "AL",
+      "municipio": "2704609",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2704609/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 7267
+    },
+    {
+      "uf": "AL",
+      "municipio": "2706604",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2706604/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 2122
+    },
+    {
+      "uf": "AL",
+      "municipio": "2706901",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2706901/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 6193
+    },
+    {
+      "uf": "AL",
+      "municipio": "2701902",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2701902/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3326
+    },
+    {
+      "uf": "AL",
+      "municipio": "2704104",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2704104/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3900
+    },
+    {
+      "uf": "AL",
+      "municipio": "2702900",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2702900/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 11518
+    },
+    {
+      "uf": "AL",
+      "municipio": "2700607",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2700607/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3701
+    },
+    {
+      "uf": "AL",
+      "municipio": "2702355",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2702355/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 9052
+    },
+    {
+      "uf": "AL",
+      "municipio": "2708709",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2708709/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3319
+    },
+    {
+      "uf": "AL",
+      "municipio": "2703908",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2703908/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 1715
+    },
+    {
+      "uf": "AL",
+      "municipio": "2700201",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2700201/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 4167
+    },
+    {
+      "uf": "AL",
+      "municipio": "2707800",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2707800/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 1081
+    },
+    {
+      "uf": "AL",
+      "municipio": "2703601",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2703601/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3522
+    },
+    {
+      "uf": "AL",
+      "municipio": "2703502",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2703502/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 2426
+    },
+    {
+      "uf": "AL",
+      "municipio": "2704203",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2704203/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 7580
+    },
+    {
+      "uf": "AL",
+      "municipio": "2705002",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2705002/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 14160
+    },
+    {
+      "uf": "AL",
+      "municipio": "2705606",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2705606/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3786
+    },
+    {
+      "uf": "AL",
+      "municipio": "2704005",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2704005/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 6978
+    },
+    {
+      "uf": "AL",
+      "municipio": "2706422",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2706422/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3764
+    },
+    {
+      "uf": "AL",
+      "municipio": "2702702",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2702702/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 1352
+    },
+    {
+      "uf": "AL",
+      "municipio": "2706802",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2706802/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3509
+    },
+    {
+      "uf": "AL",
+      "municipio": "2706208",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2706208/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 854
+    },
+    {
+      "uf": "AL",
+      "municipio": "2709202",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2709202/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 9779
+    },
+    {
+      "uf": "AL",
+      "municipio": "2702108",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2702108/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 4205
+    },
+    {
+      "uf": "AL",
+      "municipio": "2700904",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2700904/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3735
+    },
+    {
+      "uf": "AL",
+      "municipio": "2700706",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2700706/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 5114
+    },
+    {
+      "uf": "AL",
+      "municipio": "2703700",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2703700/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 1642
+    },
+    {
+      "uf": "AL",
+      "municipio": "2704401",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2704401/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 9115
+    },
+    {
+      "uf": "AL",
+      "municipio": "2708303",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2708303/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 4948
+    },
+    {
+      "uf": "AL",
+      "municipio": "2702504",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2702504/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 5334
+    },
+    {
+      "uf": "AL",
+      "municipio": "2701209",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2701209/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 5352
+    },
+    {
+      "uf": "AL",
+      "municipio": "2708956",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2708956/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 9256
+    },
+    {
+      "uf": "AL",
+      "municipio": "2707602",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2707602/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 4828
+    },
+    {
+      "uf": "AL",
+      "municipio": "2703007",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2703007/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3759
+    },
+    {
+      "uf": "AL",
+      "municipio": "2705309",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2705309/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 2996
+    },
+    {
+      "uf": "AL",
+      "municipio": "2702553",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2702553/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 8103
+    },
+    {
+      "uf": "AL",
+      "municipio": "2700805",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2700805/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 1553
+    },
+    {
+      "uf": "AL",
+      "municipio": "2709004",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2709004/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3005
+    },
+    {
+      "uf": "AL",
+      "municipio": "2709103",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2709103/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 5931
+    },
+    {
+      "uf": "AL",
+      "municipio": "2702009",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2702009/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 3754
+    },
+    {
+      "uf": "AL",
+      "municipio": "2704906",
+      "fonte": "Equatorial_AL_44_2025-12-31_V11_20260826-0037",
+      "arquivo": "AL/2704906/Equatorial_AL_44_2025-12-31_V11_20260826-0037.geojson.gz",
+      "postes": 2334
+    }
+  ]
+}
