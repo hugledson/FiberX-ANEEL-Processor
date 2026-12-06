@@ -50,6 +50,13 @@ jobs:
         run: |
           python processar_nacional.py --entrada entrada --uf BA --saida saida --bloco 20000
 
+      - name: Conferir arquivos gerados
+        run: |
+          echo "Estrutura da pasta saida:"
+          find saida -maxdepth 4 -type f
+          echo "Total de arquivos GeoJSON compactados:"
+          find saida -type f -name "*.geojson.gz" | wc -l
+
       - name: Publicar artefato
         uses: actions/upload-artifact@v4
         with:
@@ -61,7 +68,16 @@ jobs:
         run: |
           mkdir -p dados/BA
           cp saida/municipios.json dados/BA/municipios.json
-          cp saida/BA/*.geojson.gz dados/BA/
+
+          if [ -d "saida/BA" ]; then
+            cp -a saida/BA/. dados/BA/
+          else
+            echo "ERRO: Pasta saida/BA nao encontrada."
+            exit 1
+          fi
+
+          echo "Arquivos salvos:"
+          find dados/BA -type f
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
