@@ -1,4 +1,3 @@
-
 import argparse
 import gzip
 import json
@@ -47,20 +46,30 @@ def valor_json(valor):
 
 
 def codigo_municipio(valor):
-    if valor is None or pd.isna(valor):
-        raise ValueError("Encontrado registro sem código de município.")
+    if valor is None:
+        return None
 
-    if isinstance(valor, float):
-        if not valor.is_integer():
-            raise ValueError(f"Código MUN inválido: {valor}")
-        valor = int(valor)
+    try:
+        if pd.isna(valor):
+            return None
+    except (TypeError, ValueError):
+        return None
 
-    codigo = re.sub(r"\D", "", str(valor))
+    texto = str(valor).strip()
+
+    if not texto:
+        return None
+
+    if texto.endswith(".0"):
+        texto = texto[:-2]
+
+    codigo = re.sub(r"\D", "", texto)
 
     if len(codigo) != 7:
-        raise ValueError(
-            f"Código MUN fora do padrão IBGE de 7 dígitos: {valor}"
-        )
+        return None
+
+    if codigo[:2] not in UF_IBGE:
+        return None
 
     return codigo
 
@@ -69,12 +78,7 @@ def localizar_geodatabases(entrada):
     return sorted(Path(entrada).rglob("*.gdb"))
 
 
-def processar_geodatabase(
-    gdb,
-    saida,
-    distribuidora,
-    bloco
-):
+def processar_geodatabase(gdb, saida, distribuidora, bloco):
     print(f"\nProcessando: {gdb}")
 
     camadas = pyogrio.list_layers(gdb)
@@ -93,13 +97,15 @@ def processar_geodatabase(
         )
 
     total = info.get("features", 0)
-    crs = info.get("crs")
 
-    if not crs:
+    if total is None or total < 0:
+        raise ValueError("Não foi possível identificar o total de registros.")
+
+    if not info.get("crs"):
         raise ValueError(f"CRS não identificado em {gdb}")
 
     print(f"Registros informados pela base: {total}")
-    print(f"CRS original: {crs}")
+    print(f"CRS original: {info.get('crs')}")
 
     nome_fonte = re.sub(
         r"[^A-Za-z0-9_-]+",
@@ -114,13 +120,14 @@ def processar_geodatabase(
     arquivos_temp = {}
 
     processados = 0
+    ignorados = 0
 
     try:
         for inicio in range(0, total, bloco):
             quantidade = min(bloco, total - inicio)
 
             print(
-                f"Lendo registros {inicio + 1} "
+                f"\nLendo registros {inicio + 1} "
                 f"até {inicio + quantidade} de {total}"
             )
 
@@ -136,17 +143,18 @@ def processar_geodatabase(
 
             dados = dados.to_crs("EPSG:4326")
 
-            for indice, linha in dados.iterrows():
+            grupos = defaultdict(list)
+
+            for _, linha in dados.iterrows():
                 codigo = codigo_municipio(
                     linha[CAMPO_MUNICIPIO]
                 )
 
-                uf = UF_IBGE.get(codigo[:2])
+                if codigo is None:
+                    ignorados += 1
+                    continue
 
-                if not uf:
-                    raise ValueError(
-                        f"Prefixo IBGE não reconhecido: {codigo}"
-                    )
+                uf = UF_IBGE[codigo[:2]]
 
                 geometria = linha.geometry
 
@@ -164,27 +172,35 @@ def processar_geodatabase(
                     }
                 }
 
+                grupos[(uf, codigo)].append(
+                    json.dumps(
+                        feature,
+                        ensure_ascii=False,
+                        allow_nan=False
+                    )
+                )
+
+            # Grava cada município uma vez por bloco.
+            for chave, features in grupos.items():
+                uf, codigo = chave
+
                 if codigo not in arquivos_temp:
-                    caminho = temporarios / f"{codigo}.jsonl"
-                    arquivos_temp[codigo] = caminho
+                    arquivos_temp[codigo] = (
+                        temporarios / f"{codigo}.jsonl"
+                    )
 
                 with open(
                     arquivos_temp[codigo],
                     "a",
                     encoding="utf-8"
                 ) as arquivo:
-                    arquivo.write(
-                        json.dumps(
-                            feature,
-                            ensure_ascii=False,
-                            allow_nan=False
-                        ) + "\n"
-                    )
+                    arquivo.write("\n".join(features) + "\n")
 
-                contagens[(uf, codigo)] += 1
-                processados += 1
+                contagens[chave] += len(features)
+                processados += len(features)
 
-            print(f"Registros processados: {processados}")
+            print(f"Postes válidos processados: {processados}")
+            print(f"Registros ignorados: {ignorados}")
 
         manifestos = []
 
@@ -212,10 +228,15 @@ def processar_geodatabase(
                     encoding="utf-8"
                 ) as arquivo_entrada:
                     for linha in arquivo_entrada:
+                        linha = linha.strip()
+
+                        if not linha:
+                            continue
+
                         if not primeiro:
                             arquivo_saida.write(",\n")
 
-                        arquivo_saida.write(linha.strip())
+                        arquivo_saida.write(linha)
                         primeiro = False
 
                 arquivo_saida.write("\n]}")
@@ -228,8 +249,11 @@ def processar_geodatabase(
                 "postes": quantidade
             })
 
-        print(f"\nConcluído: {distribuidora}")
-        print(f"Total processado: {processados}")
+        print("\nRESUMO DA DISTRIBUIDORA")
+        print(f"Distribuidora: {distribuidora}")
+        print(f"Total informado: {total}")
+        print(f"Postes processados: {processados}")
+        print(f"Registros ignorados: {ignorados}")
         print(f"Municípios encontrados: {len(contagens)}")
 
         return manifestos
@@ -273,7 +297,8 @@ def atualizar_indice(saida, novos_registros):
             indent=2
         )
 
-    print(f"Índice atualizado: {indice}")
+    print(f"\nÍndice atualizado: {indice}")
+    print(f"Entradas no índice: {len(existentes)}")
 
 
 def main():
@@ -319,7 +344,7 @@ def main():
 
     atualizar_indice(saida, todos_registros)
 
-    print("\nPROCESSAMENTO FINALIZADO!")
+    print("\nPROCESSAMENTO FINALIZADO COM SUCESSO!")
 
 
 if __name__ == "__main__":
