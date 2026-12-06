@@ -1,0 +1,1186 @@
+{
+  "projeto": "FiberX ANEEL",
+  "versao": 1,
+  "uf_processada": "RN",
+  "total_geodatabases": 1,
+  "total_municipios": 168,
+  "total_postes": 948403,
+  "arquivos": [
+    {
+      "uf": "RN",
+      "municipio": "2408607",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2408607/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1867
+    },
+    {
+      "uf": "RN",
+      "municipio": "2407252",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2407252/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1162
+    },
+    {
+      "uf": "RN",
+      "municipio": "2407005",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2407005/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3536
+    },
+    {
+      "uf": "RN",
+      "municipio": "2414100",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2414100/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3765
+    },
+    {
+      "uf": "RN",
+      "municipio": "2400505",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2400505/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 6471
+    },
+    {
+      "uf": "RN",
+      "municipio": "2409407",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2409407/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 8087
+    },
+    {
+      "uf": "RN",
+      "municipio": "2412500",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2412500/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 8897
+    },
+    {
+      "uf": "RN",
+      "municipio": "2414753",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2414753/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1613
+    },
+    {
+      "uf": "RN",
+      "municipio": "2400109",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2400109/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 6408
+    },
+    {
+      "uf": "RN",
+      "municipio": "2402907",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2402907/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1992
+    },
+    {
+      "uf": "RN",
+      "municipio": "2410801",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2410801/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2424
+    },
+    {
+      "uf": "RN",
+      "municipio": "2403202",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2403202/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2269
+    },
+    {
+      "uf": "RN",
+      "municipio": "2400406",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2400406/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1208
+    },
+    {
+      "uf": "RN",
+      "municipio": "2411809",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2411809/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3860
+    },
+    {
+      "uf": "RN",
+      "municipio": "2406007",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2406007/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2740
+    },
+    {
+      "uf": "RN",
+      "municipio": "2407302",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2407302/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 4401
+    },
+    {
+      "uf": "RN",
+      "municipio": "2403301",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2403301/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2714
+    },
+    {
+      "uf": "RN",
+      "municipio": "2410504",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2410504/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2598
+    },
+    {
+      "uf": "RN",
+      "municipio": "2410009",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2410009/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1453
+    },
+    {
+      "uf": "RN",
+      "municipio": "2400901",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2400901/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 4022
+    },
+    {
+      "uf": "RN",
+      "municipio": "2413557",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2413557/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2172
+    },
+    {
+      "uf": "RN",
+      "municipio": "2403905",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2403905/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2361
+    },
+    {
+      "uf": "RN",
+      "municipio": "2411908",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2411908/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1802
+    },
+    {
+      "uf": "RN",
+      "municipio": "2410207",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2410207/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3359
+    },
+    {
+      "uf": "RN",
+      "municipio": "2407401",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2407401/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3528
+    },
+    {
+      "uf": "RN",
+      "municipio": "2413805",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2413805/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1534
+    },
+    {
+      "uf": "RN",
+      "municipio": "2411007",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2411007/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2283
+    },
+    {
+      "uf": "RN",
+      "municipio": "2410702",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2410702/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1842
+    },
+    {
+      "uf": "RN",
+      "municipio": "2414902",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2414902/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 659
+    },
+    {
+      "uf": "RN",
+      "municipio": "2414506",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2414506/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 4457
+    },
+    {
+      "uf": "RN",
+      "municipio": "2401008",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2401008/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 21943
+    },
+    {
+      "uf": "RN",
+      "municipio": "2413409",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2413409/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 5220
+    },
+    {
+      "uf": "RN",
+      "municipio": "2412104",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2412104/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3881
+    },
+    {
+      "uf": "RN",
+      "municipio": "2404804",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2404804/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1502
+    },
+    {
+      "uf": "RN",
+      "municipio": "2402006",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2402006/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 18947
+    },
+    {
+      "uf": "RN",
+      "municipio": "2408508",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2408508/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3174
+    },
+    {
+      "uf": "RN",
+      "municipio": "2414308",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2414308/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2015
+    },
+    {
+      "uf": "RN",
+      "municipio": "2405603",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2405603/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 6668
+    },
+    {
+      "uf": "RN",
+      "municipio": "2405702",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2405702/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 5585
+    },
+    {
+      "uf": "RN",
+      "municipio": "2412401",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2412401/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2791
+    },
+    {
+      "uf": "RN",
+      "municipio": "2405900",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2405900/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1317
+    },
+    {
+      "uf": "RN",
+      "municipio": "2400604",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2400604/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3273
+    },
+    {
+      "uf": "RN",
+      "municipio": "2404002",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2404002/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1781
+    },
+    {
+      "uf": "RN",
+      "municipio": "2409308",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2409308/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 5314
+    },
+    {
+      "uf": "RN",
+      "municipio": "2410603",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2410603/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2049
+    },
+    {
+      "uf": "RN",
+      "municipio": "2406908",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2406908/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1215
+    },
+    {
+      "uf": "RN",
+      "municipio": "2408409",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2408409/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2652
+    },
+    {
+      "uf": "RN",
+      "municipio": "2402303",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2402303/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 11206
+    },
+    {
+      "uf": "RN",
+      "municipio": "2407609",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2407609/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2071
+    },
+    {
+      "uf": "RN",
+      "municipio": "2401305",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2401305/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 7194
+    },
+    {
+      "uf": "RN",
+      "municipio": "2405207",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2405207/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2957
+    },
+    {
+      "uf": "RN",
+      "municipio": "2406106",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2406106/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 9910
+    },
+    {
+      "uf": "RN",
+      "municipio": "2414456",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2414456/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2076
+    },
+    {
+      "uf": "RN",
+      "municipio": "2403806",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2403806/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 5491
+    },
+    {
+      "uf": "RN",
+      "municipio": "2412807",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2412807/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 4296
+    },
+    {
+      "uf": "RN",
+      "municipio": "2413607",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2413607/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2924
+    },
+    {
+      "uf": "RN",
+      "municipio": "2404903",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2404903/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1975
+    },
+    {
+      "uf": "RN",
+      "municipio": "2414605",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2414605/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 8618
+    },
+    {
+      "uf": "RN",
+      "municipio": "2408003",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2408003/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 55901
+    },
+    {
+      "uf": "RN",
+      "municipio": "2403707",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2403707/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2770
+    },
+    {
+      "uf": "RN",
+      "municipio": "2404309",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2404309/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 9022
+    },
+    {
+      "uf": "RN",
+      "municipio": "2408706",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2408706/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2294
+    },
+    {
+      "uf": "RN",
+      "municipio": "2400208",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2400208/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 19356
+    },
+    {
+      "uf": "RN",
+      "municipio": "2401453",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2401453/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 13239
+    },
+    {
+      "uf": "RN",
+      "municipio": "2411056",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2411056/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 4892
+    },
+    {
+      "uf": "RN",
+      "municipio": "2413359",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2413359/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 6264
+    },
+    {
+      "uf": "RN",
+      "municipio": "2402501",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2402501/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 4863
+    },
+    {
+      "uf": "RN",
+      "municipio": "2410256",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2410256/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2199
+    },
+    {
+      "uf": "RN",
+      "municipio": "2404408",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2404408/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2819
+    },
+    {
+      "uf": "RN",
+      "municipio": "",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 10
+    },
+    {
+      "uf": "RN",
+      "municipio": "2401107",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2401107/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 5997
+    },
+    {
+      "uf": "RN",
+      "municipio": "2403400",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2403400/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3146
+    },
+    {
+      "uf": "RN",
+      "municipio": "2408904",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2408904/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 8344
+    },
+    {
+      "uf": "RN",
+      "municipio": "2411429",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2411429/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1920
+    },
+    {
+      "uf": "RN",
+      "municipio": "2403004",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2403004/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3595
+    },
+    {
+      "uf": "RN",
+      "municipio": "2402402",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2402402/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3581
+    },
+    {
+      "uf": "RN",
+      "municipio": "2405405",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2405405/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3906
+    },
+    {
+      "uf": "RN",
+      "municipio": "2411205",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2411205/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 14214
+    },
+    {
+      "uf": "RN",
+      "municipio": "2411700",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2411700/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3117
+    },
+    {
+      "uf": "RN",
+      "municipio": "2413003",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2413003/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3709
+    },
+    {
+      "uf": "RN",
+      "municipio": "2414159",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2414159/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2933
+    },
+    {
+      "uf": "RN",
+      "municipio": "2403103",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2403103/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 13963
+    },
+    {
+      "uf": "RN",
+      "municipio": "2407104",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2407104/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 21451
+    },
+    {
+      "uf": "RN",
+      "municipio": "2411403",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2411403/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 11016
+    },
+    {
+      "uf": "RN",
+      "municipio": "2406502",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2406502/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 9021
+    },
+    {
+      "uf": "RN",
+      "municipio": "2401651",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2401651/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2248
+    },
+    {
+      "uf": "RN",
+      "municipio": "2402709",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2402709/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 7224
+    },
+    {
+      "uf": "RN",
+      "municipio": "2405009",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2405009/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3357
+    },
+    {
+      "uf": "RN",
+      "municipio": "2402808",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2402808/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 4034
+    },
+    {
+      "uf": "RN",
+      "municipio": "2403756",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2403756/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1400
+    },
+    {
+      "uf": "RN",
+      "municipio": "2402105",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2402105/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 4879
+    },
+    {
+      "uf": "RN",
+      "municipio": "2406809",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2406809/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2842
+    },
+    {
+      "uf": "RN",
+      "municipio": "2412906",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2412906/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 7202
+    },
+    {
+      "uf": "RN",
+      "municipio": "2413706",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2413706/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3362
+    },
+    {
+      "uf": "RN",
+      "municipio": "2401503",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2401503/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1974
+    },
+    {
+      "uf": "RN",
+      "municipio": "2407906",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2407906/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1612
+    },
+    {
+      "uf": "RN",
+      "municipio": "2413300",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2413300/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2854
+    },
+    {
+      "uf": "RN",
+      "municipio": "2409100",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2409100/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2910
+    },
+    {
+      "uf": "RN",
+      "municipio": "2406205",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2406205/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2437
+    },
+    {
+      "uf": "RN",
+      "municipio": "2408300",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2408300/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 9492
+    },
+    {
+      "uf": "RN",
+      "municipio": "2407708",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2407708/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2493
+    },
+    {
+      "uf": "RN",
+      "municipio": "2404200",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2404200/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 5000
+    },
+    {
+      "uf": "RN",
+      "municipio": "2403509",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2403509/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2735
+    },
+    {
+      "uf": "RN",
+      "municipio": "2409803",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2409803/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3790
+    },
+    {
+      "uf": "RN",
+      "municipio": "2402204",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2402204/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 5635
+    },
+    {
+      "uf": "RN",
+      "municipio": "2401404",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2401404/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2315
+    },
+    {
+      "uf": "RN",
+      "municipio": "2412302",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2412302/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3931
+    },
+    {
+      "uf": "RN",
+      "municipio": "2414001",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2414001/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 4993
+    },
+    {
+      "uf": "RN",
+      "municipio": "2405306",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2405306/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3901
+    },
+    {
+      "uf": "RN",
+      "municipio": "2411502",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2411502/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 7946
+    },
+    {
+      "uf": "RN",
+      "municipio": "2413508",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2413508/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3240
+    },
+    {
+      "uf": "RN",
+      "municipio": "2406304",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2406304/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3167
+    },
+    {
+      "uf": "RN",
+      "municipio": "2406601",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2406601/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2689
+    },
+    {
+      "uf": "RN",
+      "municipio": "2406403",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2406403/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1100
+    },
+    {
+      "uf": "RN",
+      "municipio": "2410306",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2410306/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3633
+    },
+    {
+      "uf": "RN",
+      "municipio": "2413102",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2413102/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3490
+    },
+    {
+      "uf": "RN",
+      "municipio": "2411106",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2411106/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1924
+    },
+    {
+      "uf": "RN",
+      "municipio": "2412609",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2412609/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 5413
+    },
+    {
+      "uf": "RN",
+      "municipio": "2410900",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2410900/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2641
+    },
+    {
+      "uf": "RN",
+      "municipio": "2401701",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2401701/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3614
+    },
+    {
+      "uf": "RN",
+      "municipio": "2407807",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2407807/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 6509
+    },
+    {
+      "uf": "RN",
+      "municipio": "2414803",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2414803/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3308
+    },
+    {
+      "uf": "RN",
+      "municipio": "2412708",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2412708/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2561
+    },
+    {
+      "uf": "RN",
+      "municipio": "2408102",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2408102/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 72540
+    },
+    {
+      "uf": "RN",
+      "municipio": "2414704",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2414704/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1625
+    },
+    {
+      "uf": "RN",
+      "municipio": "2409209",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2409209/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1028
+    },
+    {
+      "uf": "RN",
+      "municipio": "2406155",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2406155/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1302
+    },
+    {
+      "uf": "RN",
+      "municipio": "2401800",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2401800/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3205
+    },
+    {
+      "uf": "RN",
+      "municipio": "2412203",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2412203/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 14132
+    },
+    {
+      "uf": "RN",
+      "municipio": "2401206",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2401206/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3545
+    },
+    {
+      "uf": "RN",
+      "municipio": "2415008",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2415008/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 686
+    },
+    {
+      "uf": "RN",
+      "municipio": "2414209",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2414209/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 4987
+    },
+    {
+      "uf": "RN",
+      "municipio": "2403251",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2403251/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 29623
+    },
+    {
+      "uf": "RN",
+      "municipio": "2413201",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2413201/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 843
+    },
+    {
+      "uf": "RN",
+      "municipio": "2400307",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2400307/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 6146
+    },
+    {
+      "uf": "RN",
+      "municipio": "2408201",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2408201/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 13388
+    },
+    {
+      "uf": "RN",
+      "municipio": "2407203",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2407203/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 7900
+    },
+    {
+      "uf": "RN",
+      "municipio": "2412005",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2412005/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 18723
+    },
+    {
+      "uf": "RN",
+      "municipio": "2404853",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2404853/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2987
+    },
+    {
+      "uf": "RN",
+      "municipio": "2404705",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2404705/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 6055
+    },
+    {
+      "uf": "RN",
+      "municipio": "2400802",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2400802/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 5288
+    },
+    {
+      "uf": "RN",
+      "municipio": "2400703",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2400703/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 4674
+    },
+    {
+      "uf": "RN",
+      "municipio": "2409704",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2409704/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 5300
+    },
+    {
+      "uf": "RN",
+      "municipio": "2409902",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2409902/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3931
+    },
+    {
+      "uf": "RN",
+      "municipio": "2406700",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2406700/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 4842
+    },
+    {
+      "uf": "RN",
+      "municipio": "2401909",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2401909/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1588
+    },
+    {
+      "uf": "RN",
+      "municipio": "2405504",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2405504/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1516
+    },
+    {
+      "uf": "RN",
+      "municipio": "2409605",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2409605/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1732
+    },
+    {
+      "uf": "RN",
+      "municipio": "2405108",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2405108/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3432
+    },
+    {
+      "uf": "RN",
+      "municipio": "2405801",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2405801/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 10199
+    },
+    {
+      "uf": "RN",
+      "municipio": "2408805",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2408805/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2139
+    },
+    {
+      "uf": "RN",
+      "municipio": "2404507",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2404507/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3986
+    },
+    {
+      "uf": "RN",
+      "municipio": "2404101",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2404101/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2195
+    },
+    {
+      "uf": "RN",
+      "municipio": "2401859",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2401859/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1215
+    },
+    {
+      "uf": "RN",
+      "municipio": "2411601",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2411601/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1975
+    },
+    {
+      "uf": "RN",
+      "municipio": "2409332",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2409332/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 1953
+    },
+    {
+      "uf": "RN",
+      "municipio": "2404606",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2404606/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3736
+    },
+    {
+      "uf": "RN",
+      "municipio": "2401602",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2401602/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2218
+    },
+    {
+      "uf": "RN",
+      "municipio": "2410108",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2410108/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3469
+    },
+    {
+      "uf": "RN",
+      "municipio": "2413904",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2413904/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 4487
+    },
+    {
+      "uf": "RN",
+      "municipio": "2402600",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2402600/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 20021
+    },
+    {
+      "uf": "RN",
+      "municipio": "2403608",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2403608/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 14486
+    },
+    {
+      "uf": "RN",
+      "municipio": "2410405",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2410405/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 5515
+    },
+    {
+      "uf": "RN",
+      "municipio": "2414407",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2414407/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 16201
+    },
+    {
+      "uf": "RN",
+      "municipio": "2407500",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2407500/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3651
+    },
+    {
+      "uf": "RN",
+      "municipio": "2408953",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2408953/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3339
+    },
+    {
+      "uf": "RN",
+      "municipio": "2412559",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2412559/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 3541
+    },
+    {
+      "uf": "RN",
+      "municipio": "2409506",
+      "fonte": "Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857",
+      "arquivo": "RN/2409506/Neoenergia_Cosern_40_2025-12-31_V11_20260823-1857.geojson.gz",
+      "postes": 2133
+    }
+  ]
+}
