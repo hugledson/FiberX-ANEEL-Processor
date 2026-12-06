@@ -1,0 +1,46 @@
+
+name: Publicar índices municipais no Cloudflare R2
+
+on:
+  workflow_dispatch:
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar AWS CLI
+        run: |
+          pip install awscli
+
+      - name: Enviar municipios.json para o R2
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: |
+          shopt -s nullglob
+          arquivos=(dados/*/municipios.json)
+
+          if [ ${#arquivos[@]} -eq 0 ]; then
+            echo "Nenhum municipios.json encontrado."
+            exit 1
+          fi
+
+          for arquivo in "${arquivos[@]}"; do
+            estado=$(basename "$(dirname "$arquivo")")
+
+            echo "Enviando índice do estado: $estado"
+
+            aws s3 cp "$arquivo" \
+              "s3://$R2_BUCKET_NAME/$estado/municipios.json" \
+              --endpoint-url "$R2_ENDPOINT" \
+              --content-type "application/json"
+          done
+
+          echo "Publicação dos índices concluída!"
