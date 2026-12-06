@@ -1,0 +1,1312 @@
+{
+  "projeto": "FiberX ANEEL",
+  "versao": 1,
+  "uf_processada": "PE",
+  "total_geodatabases": 1,
+  "total_municipios": 186,
+  "total_postes": 2456243,
+  "arquivos": [
+    {
+      "uf": "PE",
+      "municipio": "2600203",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2600203/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 24530
+    },
+    {
+      "uf": "PE",
+      "municipio": "2611101",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2611101/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 105834
+    },
+    {
+      "uf": "PE",
+      "municipio": "2603108",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2603108/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 7196
+    },
+    {
+      "uf": "PE",
+      "municipio": "2608750",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2608750/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 13967
+    },
+    {
+      "uf": "PE",
+      "municipio": "2605152",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2605152/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 23400
+    },
+    {
+      "uf": "PE",
+      "municipio": "2612455",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2612455/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 15952
+    },
+    {
+      "uf": "PE",
+      "municipio": "2612554",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2612554/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 16168
+    },
+    {
+      "uf": "PE",
+      "municipio": "2609907",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2609907/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 51777
+    },
+    {
+      "uf": "PE",
+      "municipio": "2612604",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2612604/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 21793
+    },
+    {
+      "uf": "PE",
+      "municipio": "2610400",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2610400/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 20019
+    },
+    {
+      "uf": "PE",
+      "municipio": "2609808",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2609808/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6413
+    },
+    {
+      "uf": "PE",
+      "municipio": "2603009",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2603009/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 16803
+    },
+    {
+      "uf": "PE",
+      "municipio": "2601607",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2601607/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 13567
+    },
+    {
+      "uf": "PE",
+      "municipio": "2615201",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2615201/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 3728
+    },
+    {
+      "uf": "PE",
+      "municipio": "2612208",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2612208/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 23481
+    },
+    {
+      "uf": "PE",
+      "municipio": "2601102",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2601102/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 51431
+    },
+    {
+      "uf": "PE",
+      "municipio": "2602001",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2602001/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 27889
+    },
+    {
+      "uf": "PE",
+      "municipio": "2615607",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2615607/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 11094
+    },
+    {
+      "uf": "PE",
+      "municipio": "2607307",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2607307/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 12149
+    },
+    {
+      "uf": "PE",
+      "municipio": "2606309",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2606309/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6653
+    },
+    {
+      "uf": "PE",
+      "municipio": "2605301",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2605301/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 22447
+    },
+    {
+      "uf": "PE",
+      "municipio": "2614006",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2614006/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 16388
+    },
+    {
+      "uf": "PE",
+      "municipio": "2614303",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2614303/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 8701
+    },
+    {
+      "uf": "PE",
+      "municipio": "2604304",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2604304/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 4312
+    },
+    {
+      "uf": "PE",
+      "municipio": "2600054",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2600054/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 10347
+    },
+    {
+      "uf": "PE",
+      "municipio": "2605707",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2605707/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 19868
+    },
+    {
+      "uf": "PE",
+      "municipio": "2607406",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2607406/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 3003
+    },
+    {
+      "uf": "PE",
+      "municipio": "2608057",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2608057/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 5861
+    },
+    {
+      "uf": "PE",
+      "municipio": "2611002",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2611002/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 11120
+    },
+    {
+      "uf": "PE",
+      "municipio": "2614808",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2614808/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 12661
+    },
+    {
+      "uf": "PE",
+      "municipio": "2607000",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2607000/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 18361
+    },
+    {
+      "uf": "PE",
+      "municipio": "2603926",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2603926/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 10940
+    },
+    {
+      "uf": "PE",
+      "municipio": "2616100",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2616100/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6822
+    },
+    {
+      "uf": "PE",
+      "municipio": "2609303",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2609303/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 10099
+    },
+    {
+      "uf": "PE",
+      "municipio": "2613909",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2613909/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 42723
+    },
+    {
+      "uf": "PE",
+      "municipio": "2613503",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2613503/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 23435
+    },
+    {
+      "uf": "PE",
+      "municipio": "2601805",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2601805/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 10057
+    },
+    {
+      "uf": "PE",
+      "municipio": "2603405",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2603405/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 3360
+    },
+    {
+      "uf": "PE",
+      "municipio": "2605608",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2605608/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 17831
+    },
+    {
+      "uf": "PE",
+      "municipio": "2606606",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2606606/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 19743
+    },
+    {
+      "uf": "PE",
+      "municipio": "2606002",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2606002/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 32976
+    },
+    {
+      "uf": "PE",
+      "municipio": "2603207",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2603207/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 18340
+    },
+    {
+      "uf": "PE",
+      "municipio": "2609154",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2609154/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 12903
+    },
+    {
+      "uf": "PE",
+      "municipio": "2608404",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2608404/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 7208
+    },
+    {
+      "uf": "PE",
+      "municipio": "2607505",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2607505/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 27179
+    },
+    {
+      "uf": "PE",
+      "municipio": "2615805",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2615805/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 15708
+    },
+    {
+      "uf": "PE",
+      "municipio": "2600500",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2600500/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 23587
+    },
+    {
+      "uf": "PE",
+      "municipio": "2606507",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2606507/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 11528
+    },
+    {
+      "uf": "PE",
+      "municipio": "2602803",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2602803/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 33696
+    },
+    {
+      "uf": "PE",
+      "municipio": "2601300",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2601300/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 2622
+    },
+    {
+      "uf": "PE",
+      "municipio": "2602407",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2602407/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 5803
+    },
+    {
+      "uf": "PE",
+      "municipio": "2611507",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2611507/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 7122
+    },
+    {
+      "uf": "PE",
+      "municipio": "2608800",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2608800/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 12583
+    },
+    {
+      "uf": "PE",
+      "municipio": "2614105",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2614105/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 26624
+    },
+    {
+      "uf": "PE",
+      "municipio": "2610806",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2610806/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 15476
+    },
+    {
+      "uf": "PE",
+      "municipio": "2605103",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2605103/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 19652
+    },
+    {
+      "uf": "PE",
+      "municipio": "2616001",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2616001/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 8829
+    },
+    {
+      "uf": "PE",
+      "municipio": "2601201",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2601201/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 15411
+    },
+    {
+      "uf": "PE",
+      "municipio": "2610905",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2610905/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 24775
+    },
+    {
+      "uf": "PE",
+      "municipio": "2612471",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2612471/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6238
+    },
+    {
+      "uf": "PE",
+      "municipio": "2615706",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2615706/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 9458
+    },
+    {
+      "uf": "PE",
+      "municipio": "2603900",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2603900/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 12544
+    },
+    {
+      "uf": "PE",
+      "municipio": "2611533",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2611533/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 5628
+    },
+    {
+      "uf": "PE",
+      "municipio": "2600104",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2600104/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 15736
+    },
+    {
+      "uf": "PE",
+      "municipio": "2606903",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2606903/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 10694
+    },
+    {
+      "uf": "PE",
+      "municipio": "2614600",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2614600/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 11439
+    },
+    {
+      "uf": "PE",
+      "municipio": "2607109",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2607109/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 3736
+    },
+    {
+      "uf": "PE",
+      "municipio": "2605509",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2605509/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 3246
+    },
+    {
+      "uf": "PE",
+      "municipio": "2614402",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2614402/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 4256
+    },
+    {
+      "uf": "PE",
+      "municipio": "2613602",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2613602/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 19721
+    },
+    {
+      "uf": "PE",
+      "municipio": "2612802",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2612802/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6420
+    },
+    {
+      "uf": "PE",
+      "municipio": "2615904",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2615904/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 3157
+    },
+    {
+      "uf": "PE",
+      "municipio": "2602506",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2602506/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 4644
+    },
+    {
+      "uf": "PE",
+      "municipio": "2607703",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2607703/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 11332
+    },
+    {
+      "uf": "PE",
+      "municipio": "2602100",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2602100/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 21956
+    },
+    {
+      "uf": "PE",
+      "municipio": "2603702",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2603702/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 12137
+    },
+    {
+      "uf": "PE",
+      "municipio": "2615102",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2615102/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 4611
+    },
+    {
+      "uf": "PE",
+      "municipio": "2608602",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2608602/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 7336
+    },
+    {
+      "uf": "PE",
+      "municipio": "2604700",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2604700/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 8148
+    },
+    {
+      "uf": "PE",
+      "municipio": "2612307",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2612307/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 7576
+    },
+    {
+      "uf": "PE",
+      "municipio": "2610301",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2610301/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 8786
+    },
+    {
+      "uf": "PE",
+      "municipio": "2610103",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2610103/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 4004
+    },
+    {
+      "uf": "PE",
+      "municipio": "2613206",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2613206/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 13301
+    },
+    {
+      "uf": "PE",
+      "municipio": "2603801",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2603801/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 14435
+    },
+    {
+      "uf": "PE",
+      "municipio": "2608255",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2608255/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 7147
+    },
+    {
+      "uf": "PE",
+      "municipio": "2608305",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2608305/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6684
+    },
+    {
+      "uf": "PE",
+      "municipio": "2601003",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2601003/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 5561
+    },
+    {
+      "uf": "PE",
+      "municipio": "2603306",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2603306/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6991
+    },
+    {
+      "uf": "PE",
+      "municipio": "2612901",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2612901/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 4302
+    },
+    {
+      "uf": "PE",
+      "municipio": "2610202",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2610202/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 12009
+    },
+    {
+      "uf": "PE",
+      "municipio": "2609204",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2609204/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 3418
+    },
+    {
+      "uf": "PE",
+      "municipio": "2607950",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2607950/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 2573
+    },
+    {
+      "uf": "PE",
+      "municipio": "2600609",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2600609/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 7019
+    },
+    {
+      "uf": "PE",
+      "municipio": "2601052",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2601052/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 2552
+    },
+    {
+      "uf": "PE",
+      "municipio": "2613008",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2613008/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 25054
+    },
+    {
+      "uf": "PE",
+      "municipio": "2612406",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2612406/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6945
+    },
+    {
+      "uf": "PE",
+      "municipio": "2611705",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2611705/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 11667
+    },
+    {
+      "uf": "PE",
+      "municipio": "2611200",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2611200/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6052
+    },
+    {
+      "uf": "PE",
+      "municipio": "2608008",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2608008/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 10640
+    },
+    {
+      "uf": "PE",
+      "municipio": "2601706",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2601706/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 22164
+    },
+    {
+      "uf": "PE",
+      "municipio": "2604106",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2604106/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 60772
+    },
+    {
+      "uf": "PE",
+      "municipio": "2614709",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2614709/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 8095
+    },
+    {
+      "uf": "PE",
+      "municipio": "2602605",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2602605/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 16178
+    },
+    {
+      "uf": "PE",
+      "municipio": "2606705",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2606705/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 5162
+    },
+    {
+      "uf": "PE",
+      "municipio": "2600807",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2600807/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 13419
+    },
+    {
+      "uf": "PE",
+      "municipio": "2613107",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2613107/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 13517
+    },
+    {
+      "uf": "PE",
+      "municipio": "2608701",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2608701/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6166
+    },
+    {
+      "uf": "PE",
+      "municipio": "2605004",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2605004/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 5079
+    },
+    {
+      "uf": "PE",
+      "municipio": "2604205",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2604205/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6531
+    },
+    {
+      "uf": "PE",
+      "municipio": "2601508",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2601508/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 2997
+    },
+    {
+      "uf": "PE",
+      "municipio": "2600302",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2600302/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 8438
+    },
+    {
+      "uf": "PE",
+      "municipio": "2613305",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2613305/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 7780
+    },
+    {
+      "uf": "PE",
+      "municipio": "2602308",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2602308/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 12714
+    },
+    {
+      "uf": "PE",
+      "municipio": "2601904",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2601904/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 19206
+    },
+    {
+      "uf": "PE",
+      "municipio": "2603504",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2603504/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 4450
+    },
+    {
+      "uf": "PE",
+      "municipio": "2604908",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2604908/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 9102
+    },
+    {
+      "uf": "PE",
+      "municipio": "2616506",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2616506/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 2043
+    },
+    {
+      "uf": "PE",
+      "municipio": "2610004",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2610004/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 10821
+    },
+    {
+      "uf": "PE",
+      "municipio": "2600401",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2600401/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 8072
+    },
+    {
+      "uf": "PE",
+      "municipio": "2601409",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2601409/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 7804
+    },
+    {
+      "uf": "PE",
+      "municipio": "2614857",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2614857/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 7213
+    },
+    {
+      "uf": "PE",
+      "municipio": "2613404",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2613404/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 3740
+    },
+    {
+      "uf": "PE",
+      "municipio": "2600906",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2600906/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6631
+    },
+    {
+      "uf": "PE",
+      "municipio": "2616407",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2616407/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 23052
+    },
+    {
+      "uf": "PE",
+      "municipio": "2608206",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2608206/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 2498
+    },
+    {
+      "uf": "PE",
+      "municipio": "2605905",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2605905/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 4071
+    },
+    {
+      "uf": "PE",
+      "municipio": "2611804",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2611804/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 8448
+    },
+    {
+      "uf": "PE",
+      "municipio": "2604809",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2604809/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 2664
+    },
+    {
+      "uf": "PE",
+      "municipio": "2611903",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2611903/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 5036
+    },
+    {
+      "uf": "PE",
+      "municipio": "2614204",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2614204/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 5946
+    },
+    {
+      "uf": "PE",
+      "municipio": "2611408",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2611408/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 4067
+    },
+    {
+      "uf": "PE",
+      "municipio": "2605202",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2605202/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 9157
+    },
+    {
+      "uf": "PE",
+      "municipio": "2607208",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2607208/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 19112
+    },
+    {
+      "uf": "PE",
+      "municipio": "2612000",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2612000/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 7905
+    },
+    {
+      "uf": "PE",
+      "municipio": "2606408",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2606408/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 29311
+    },
+    {
+      "uf": "PE",
+      "municipio": "2604502",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2604502/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6498
+    },
+    {
+      "uf": "PE",
+      "municipio": "2610509",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2610509/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 12120
+    },
+    {
+      "uf": "PE",
+      "municipio": "2611309",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2611309/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 10913
+    },
+    {
+      "uf": "PE",
+      "municipio": "2602902",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2602902/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 31533
+    },
+    {
+      "uf": "PE",
+      "municipio": "2606101",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2606101/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 12300
+    },
+    {
+      "uf": "PE",
+      "municipio": "2609402",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2609402/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 11333
+    },
+    {
+      "uf": "PE",
+      "municipio": "2607901",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2607901/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 55630
+    },
+    {
+      "uf": "PE",
+      "municipio": "2613701",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2613701/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 16270
+    },
+    {
+      "uf": "PE",
+      "municipio": "2611606",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2611606/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 120030
+    },
+    {
+      "uf": "PE",
+      "municipio": "2612505",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2612505/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 13120
+    },
+    {
+      "uf": "PE",
+      "municipio": "2615003",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2615003/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 12656
+    },
+    {
+      "uf": "PE",
+      "municipio": "2615409",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2615409/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 4446
+    },
+    {
+      "uf": "PE",
+      "municipio": "2616209",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2616209/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 7791
+    },
+    {
+      "uf": "PE",
+      "municipio": "2610608",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2610608/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 14667
+    },
+    {
+      "uf": "PE",
+      "municipio": "2608453",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2608453/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 5016
+    },
+    {
+      "uf": "PE",
+      "municipio": "2605806",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2605806/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6547
+    },
+    {
+      "uf": "PE",
+      "municipio": "2614501",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2614501/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 15382
+    },
+    {
+      "uf": "PE",
+      "municipio": "2612703",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2612703/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6458
+    },
+    {
+      "uf": "PE",
+      "municipio": "2602209",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2602209/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 16058
+    },
+    {
+      "uf": "PE",
+      "municipio": "2616183",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2616183/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 3291
+    },
+    {
+      "uf": "PE",
+      "municipio": "2604155",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2604155/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 5760
+    },
+    {
+      "uf": "PE",
+      "municipio": "2608107",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2608107/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 10830
+    },
+    {
+      "uf": "PE",
+      "municipio": "2612109",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2612109/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 2986
+    },
+    {
+      "uf": "PE",
+      "municipio": "2608909",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2608909/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 14636
+    },
+    {
+      "uf": "PE",
+      "municipio": "2609709",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2609709/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 9337
+    },
+    {
+      "uf": "PE",
+      "municipio": "2609105",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2609105/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 3431
+    },
+    {
+      "uf": "PE",
+      "municipio": "2605400",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2605400/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6316
+    },
+    {
+      "uf": "PE",
+      "municipio": "2608503",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2608503/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 3633
+    },
+    {
+      "uf": "PE",
+      "municipio": "2604403",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2604403/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 2966
+    },
+    {
+      "uf": "PE",
+      "municipio": "2604007",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2604007/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 12190
+    },
+    {
+      "uf": "PE",
+      "municipio": "2602704",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2602704/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 3604
+    },
+    {
+      "uf": "PE",
+      "municipio": "2616308",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2616308/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 8347
+    },
+    {
+      "uf": "PE",
+      "municipio": "2615508",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2615508/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 2910
+    },
+    {
+      "uf": "PE",
+      "municipio": "2609501",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2609501/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 5880
+    },
+    {
+      "uf": "PE",
+      "municipio": "2613800",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2613800/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6488
+    },
+    {
+      "uf": "PE",
+      "municipio": "2609006",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2609006/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6243
+    },
+    {
+      "uf": "PE",
+      "municipio": "2615300",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2615300/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 11051
+    },
+    {
+      "uf": "PE",
+      "municipio": "2600708",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2600708/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 7550
+    },
+    {
+      "uf": "PE",
+      "municipio": "2603603",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2603603/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 2073
+    },
+    {
+      "uf": "PE",
+      "municipio": "2607653",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2607653/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 7226
+    },
+    {
+      "uf": "PE",
+      "municipio": "2603454",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2603454/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 14844
+    },
+    {
+      "uf": "PE",
+      "municipio": "2610707",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2610707/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 30867
+    },
+    {
+      "uf": "PE",
+      "municipio": "2606804",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2606804/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 17418
+    },
+    {
+      "uf": "PE",
+      "municipio": "2607802",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2607802/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 2869
+    },
+    {
+      "uf": "PE",
+      "municipio": "2607752",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2607752/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 3117
+    },
+    {
+      "uf": "PE",
+      "municipio": "2609600",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2609600/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 30259
+    },
+    {
+      "uf": "PE",
+      "municipio": "2607604",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2607604/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 6426
+    },
+    {
+      "uf": "PE",
+      "municipio": "2604601",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2604601/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 3470
+    },
+    {
+      "uf": "PE",
+      "municipio": "2606200",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2606200/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 15484
+    },
+    {
+      "uf": "PE",
+      "municipio": "2511202",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2511202/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 2565
+    },
+    {
+      "uf": "PE",
+      "municipio": "2605459",
+      "fonte": "Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915",
+      "arquivo": "PE/2605459/Neoenergia_Pernambuco_43_2025-12-31_V11_20260825-0915.geojson.gz",
+      "postes": 949
+    }
+  ]
+}
