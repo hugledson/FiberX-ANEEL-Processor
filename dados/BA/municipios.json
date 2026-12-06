@@ -1,0 +1,2915 @@
+{
+  "projeto": "FiberX ANEEL",
+  "versao": 1,
+  "uf_processada": "BA",
+  "total_geodatabases": 1,
+  "total_municipios": 415,
+  "total_postes": 5167746,
+  "arquivos": [
+    {
+      "uf": "BA",
+      "municipio": "2917359",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2917359/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 14970
+    },
+    {
+      "uf": "BA",
+      "municipio": "2908101",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2908101/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 15177
+    },
+    {
+      "uf": "BA",
+      "municipio": "2909307",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2909307/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 26372
+    },
+    {
+      "uf": "BA",
+      "municipio": "2909109",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2909109/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 14602
+    },
+    {
+      "uf": "BA",
+      "municipio": "2920205",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2920205/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10110
+    },
+    {
+      "uf": "BA",
+      "municipio": "2917334",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2917334/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9781
+    },
+    {
+      "uf": "BA",
+      "municipio": "2930006",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2930006/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10021
+    },
+    {
+      "uf": "BA",
+      "municipio": "2932606",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2932606/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10890
+    },
+    {
+      "uf": "BA",
+      "municipio": "2924504",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2924504/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 12056
+    },
+    {
+      "uf": "BA",
+      "municipio": "2921807",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2921807/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8043
+    },
+    {
+      "uf": "BA",
+      "municipio": "2917409",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2917409/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 12880
+    },
+    {
+      "uf": "BA",
+      "municipio": "2908705",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2908705/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11424
+    },
+    {
+      "uf": "BA",
+      "municipio": "2919405",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2919405/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9539
+    },
+    {
+      "uf": "BA",
+      "municipio": "2910776",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2910776/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6691
+    },
+    {
+      "uf": "BA",
+      "municipio": "2907103",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2907103/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 20815
+    },
+    {
+      "uf": "BA",
+      "municipio": "2923407",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2923407/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 23493
+    },
+    {
+      "uf": "BA",
+      "municipio": "2929057",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2929057/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9773
+    },
+    {
+      "uf": "BA",
+      "municipio": "2928109",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2928109/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 18027
+    },
+    {
+      "uf": "BA",
+      "municipio": "2930154",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2930154/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 20489
+    },
+    {
+      "uf": "BA",
+      "municipio": "2926400",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2926400/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 23625
+    },
+    {
+      "uf": "BA",
+      "municipio": "2903904",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2903904/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 32876
+    },
+    {
+      "uf": "BA",
+      "municipio": "2906600",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2906600/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10861
+    },
+    {
+      "uf": "BA",
+      "municipio": "2911709",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2911709/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 41279
+    },
+    {
+      "uf": "BA",
+      "municipio": "2905206",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2905206/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 33864
+    },
+    {
+      "uf": "BA",
+      "municipio": "2905008",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2905008/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11283
+    },
+    {
+      "uf": "BA",
+      "municipio": "2912004",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2912004/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8121
+    },
+    {
+      "uf": "BA",
+      "municipio": "2911659",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2911659/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8350
+    },
+    {
+      "uf": "BA",
+      "municipio": "2926806",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2926806/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11854
+    },
+    {
+      "uf": "BA",
+      "municipio": "2918753",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2918753/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9983
+    },
+    {
+      "uf": "BA",
+      "municipio": "2921054",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2921054/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10200
+    },
+    {
+      "uf": "BA",
+      "municipio": "2913408",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2913408/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10664
+    },
+    {
+      "uf": "BA",
+      "municipio": "2919504",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2919504/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 23394
+    },
+    {
+      "uf": "BA",
+      "municipio": "2931053",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2931053/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11492
+    },
+    {
+      "uf": "BA",
+      "municipio": "2919801",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2919801/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 26188
+    },
+    {
+      "uf": "BA",
+      "municipio": "2904209",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2904209/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8313
+    },
+    {
+      "uf": "BA",
+      "municipio": "2923605",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2923605/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 12013
+    },
+    {
+      "uf": "BA",
+      "municipio": "2900504",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2900504/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5031
+    },
+    {
+      "uf": "BA",
+      "municipio": "2922003",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2922003/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 15162
+    },
+    {
+      "uf": "BA",
+      "municipio": "2912806",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2912806/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7680
+    },
+    {
+      "uf": "BA",
+      "municipio": "2918902",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2918902/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4541
+    },
+    {
+      "uf": "BA",
+      "municipio": "2923001",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2923001/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13983
+    },
+    {
+      "uf": "BA",
+      "municipio": "2906907",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2906907/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13246
+    },
+    {
+      "uf": "BA",
+      "municipio": "2921104",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2921104/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 12863
+    },
+    {
+      "uf": "BA",
+      "municipio": "2916005",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2916005/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13979
+    },
+    {
+      "uf": "BA",
+      "municipio": "2931350",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2931350/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 28400
+    },
+    {
+      "uf": "BA",
+      "municipio": "2933257",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2933257/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5667
+    },
+    {
+      "uf": "BA",
+      "municipio": "2915601",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2915601/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 23416
+    },
+    {
+      "uf": "BA",
+      "municipio": "2918456",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2918456/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11445
+    },
+    {
+      "uf": "BA",
+      "municipio": "2911808",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2911808/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 14977
+    },
+    {
+      "uf": "BA",
+      "municipio": "2915304",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2915304/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3194
+    },
+    {
+      "uf": "BA",
+      "municipio": "2910727",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2910727/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 26761
+    },
+    {
+      "uf": "BA",
+      "municipio": "2916302",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2916302/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4941
+    },
+    {
+      "uf": "BA",
+      "municipio": "2916807",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2916807/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9256
+    },
+    {
+      "uf": "BA",
+      "municipio": "2925402",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2925402/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4439
+    },
+    {
+      "uf": "BA",
+      "municipio": "2900801",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2900801/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 16164
+    },
+    {
+      "uf": "BA",
+      "municipio": "2925501",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2925501/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 20541
+    },
+    {
+      "uf": "BA",
+      "municipio": "2914653",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2914653/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10306
+    },
+    {
+      "uf": "BA",
+      "municipio": "2925303",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2925303/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 38176
+    },
+    {
+      "uf": "BA",
+      "municipio": "2927705",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2927705/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13431
+    },
+    {
+      "uf": "BA",
+      "municipio": "2903409",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2903409/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9883
+    },
+    {
+      "uf": "BA",
+      "municipio": "2910404",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2910404/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 15812
+    },
+    {
+      "uf": "BA",
+      "municipio": "2906709",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2906709/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9565
+    },
+    {
+      "uf": "BA",
+      "municipio": "2931806",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2931806/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 20023
+    },
+    {
+      "uf": "BA",
+      "municipio": "2933307",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2933307/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 83125
+    },
+    {
+      "uf": "BA",
+      "municipio": "2909000",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2909000/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5726
+    },
+    {
+      "uf": "BA",
+      "municipio": "2924702",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2924702/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6883
+    },
+    {
+      "uf": "BA",
+      "municipio": "2925709",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2925709/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 14828
+    },
+    {
+      "uf": "BA",
+      "municipio": "2919959",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2919959/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7616
+    },
+    {
+      "uf": "BA",
+      "municipio": "2903508",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2903508/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10025
+    },
+    {
+      "uf": "BA",
+      "municipio": "2906899",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2906899/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 12260
+    },
+    {
+      "uf": "BA",
+      "municipio": "2901205",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2901205/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 17781
+    },
+    {
+      "uf": "BA",
+      "municipio": "2919702",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2919702/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7465
+    },
+    {
+      "uf": "BA",
+      "municipio": "2926657",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2926657/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9710
+    },
+    {
+      "uf": "BA",
+      "municipio": "2915809",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2915809/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9573
+    },
+    {
+      "uf": "BA",
+      "municipio": "2920007",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2920007/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4975
+    },
+    {
+      "uf": "BA",
+      "municipio": "2916401",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2916401/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 12724
+    },
+    {
+      "uf": "BA",
+      "municipio": "2915403",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2915403/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4456
+    },
+    {
+      "uf": "BA",
+      "municipio": "2902906",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2902906/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 16465
+    },
+    {
+      "uf": "BA",
+      "municipio": "2904803",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2904803/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3521
+    },
+    {
+      "uf": "BA",
+      "municipio": "2925006",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2925006/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 12482
+    },
+    {
+      "uf": "BA",
+      "municipio": "2922706",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2922706/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10286
+    },
+    {
+      "uf": "BA",
+      "municipio": "2917102",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2917102/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4493
+    },
+    {
+      "uf": "BA",
+      "municipio": "2912301",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2912301/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7561
+    },
+    {
+      "uf": "BA",
+      "municipio": "2910909",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2910909/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 1955
+    },
+    {
+      "uf": "BA",
+      "municipio": "2927804",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2927804/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 2353
+    },
+    {
+      "uf": "BA",
+      "municipio": "2925105",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2925105/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 19019
+    },
+    {
+      "uf": "BA",
+      "municipio": "2913507",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2913507/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10642
+    },
+    {
+      "uf": "BA",
+      "municipio": "2920304",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2920304/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7727
+    },
+    {
+      "uf": "BA",
+      "municipio": "2904605",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2904605/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 32735
+    },
+    {
+      "uf": "BA",
+      "municipio": "2902005",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2902005/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 16204
+    },
+    {
+      "uf": "BA",
+      "municipio": "2905156",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2905156/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10084
+    },
+    {
+      "uf": "BA",
+      "municipio": "2931004",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2931004/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 14782
+    },
+    {
+      "uf": "BA",
+      "municipio": "2917201",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2917201/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 12147
+    },
+    {
+      "uf": "BA",
+      "municipio": "2921450",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2921450/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10117
+    },
+    {
+      "uf": "BA",
+      "municipio": "2908804",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2908804/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4211
+    },
+    {
+      "uf": "BA",
+      "municipio": "2910107",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2910107/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7883
+    },
+    {
+      "uf": "BA",
+      "municipio": "2926707",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2926707/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8782
+    },
+    {
+      "uf": "BA",
+      "municipio": "2918605",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2918605/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4308
+    },
+    {
+      "uf": "BA",
+      "municipio": "2900108",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2900108/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5434
+    },
+    {
+      "uf": "BA",
+      "municipio": "2921906",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2921906/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9189
+    },
+    {
+      "uf": "BA",
+      "municipio": "2902807",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2902807/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 17249
+    },
+    {
+      "uf": "BA",
+      "municipio": "2912202",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2912202/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8607
+    },
+    {
+      "uf": "BA",
+      "municipio": "2914307",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2914307/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9022
+    },
+    {
+      "uf": "BA",
+      "municipio": "2903953",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2903953/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7514
+    },
+    {
+      "uf": "BA",
+      "municipio": "2903706",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2903706/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9516
+    },
+    {
+      "uf": "BA",
+      "municipio": "2920403",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2920403/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 14681
+    },
+    {
+      "uf": "BA",
+      "municipio": "2910008",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2910008/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5281
+    },
+    {
+      "uf": "BA",
+      "municipio": "2915205",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2915205/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7333
+    },
+    {
+      "uf": "BA",
+      "municipio": "2918001",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2918001/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 38371
+    },
+    {
+      "uf": "BA",
+      "municipio": "2915106",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2915106/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5203
+    },
+    {
+      "uf": "BA",
+      "municipio": "2900603",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2900603/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 2336
+    },
+    {
+      "uf": "BA",
+      "municipio": "2920502",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2920502/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 19502
+    },
+    {
+      "uf": "BA",
+      "municipio": "2918704",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2918704/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4735
+    },
+    {
+      "uf": "BA",
+      "municipio": "2919058",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2919058/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5303
+    },
+    {
+      "uf": "BA",
+      "municipio": "2918308",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2918308/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5873
+    },
+    {
+      "uf": "BA",
+      "municipio": "2901957",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2901957/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3743
+    },
+    {
+      "uf": "BA",
+      "municipio": "2916906",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2916906/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4352
+    },
+    {
+      "uf": "BA",
+      "municipio": "2917607",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2917607/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 15741
+    },
+    {
+      "uf": "BA",
+      "municipio": "2916708",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2916708/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4220
+    },
+    {
+      "uf": "BA",
+      "municipio": "2909505",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2909505/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 2642
+    },
+    {
+      "uf": "BA",
+      "municipio": "2920908",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2920908/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5366
+    },
+    {
+      "uf": "BA",
+      "municipio": "2923902",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2923902/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4776
+    },
+    {
+      "uf": "BA",
+      "municipio": "2905602",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2905602/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7517
+    },
+    {
+      "uf": "BA",
+      "municipio": "2906303",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2906303/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 14760
+    },
+    {
+      "uf": "BA",
+      "municipio": "2928059",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2928059/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9232
+    },
+    {
+      "uf": "BA",
+      "municipio": "2918555",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2918555/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 2297
+    },
+    {
+      "uf": "BA",
+      "municipio": "2902252",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2902252/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4783
+    },
+    {
+      "uf": "BA",
+      "municipio": "2932507",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2932507/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 12002
+    },
+    {
+      "uf": "BA",
+      "municipio": "2911006",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2911006/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3735
+    },
+    {
+      "uf": "BA",
+      "municipio": "2916203",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2916203/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3376
+    },
+    {
+      "uf": "BA",
+      "municipio": "2929354",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2929354/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 1718
+    },
+    {
+      "uf": "BA",
+      "municipio": "2914802",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2914802/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 22309
+    },
+    {
+      "uf": "BA",
+      "municipio": "2904704",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2904704/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5000
+    },
+    {
+      "uf": "BA",
+      "municipio": "2912103",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2912103/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4998
+    },
+    {
+      "uf": "BA",
+      "municipio": "2900900",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2900900/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 1915
+    },
+    {
+      "uf": "BA",
+      "municipio": "2908002",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2908002/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4033
+    },
+    {
+      "uf": "BA",
+      "municipio": "2903300",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2903300/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 2308
+    },
+    {
+      "uf": "BA",
+      "municipio": "2915502",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2915502/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4721
+    },
+    {
+      "uf": "BA",
+      "municipio": "2913606",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2913606/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 39575
+    },
+    {
+      "uf": "BA",
+      "municipio": "2919009",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2919009/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5813
+    },
+    {
+      "uf": "BA",
+      "municipio": "2916609",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2916609/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3265
+    },
+    {
+      "uf": "BA",
+      "municipio": "2902401",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2902401/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4358
+    },
+    {
+      "uf": "BA",
+      "municipio": "2932705",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2932705/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8368
+    },
+    {
+      "uf": "BA",
+      "municipio": "2911501",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2911501/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 2145
+    },
+    {
+      "uf": "BA",
+      "municipio": "2914901",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2914901/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11086
+    },
+    {
+      "uf": "BA",
+      "municipio": "2903102",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2903102/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3264
+    },
+    {
+      "uf": "BA",
+      "municipio": "2932200",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2932200/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3452
+    },
+    {
+      "uf": "BA",
+      "municipio": "2932309",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2932309/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4117
+    },
+    {
+      "uf": "BA",
+      "municipio": "2913903",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2913903/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9031
+    },
+    {
+      "uf": "BA",
+      "municipio": "2912905",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2912905/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6934
+    },
+    {
+      "uf": "BA",
+      "municipio": "2912707",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2912707/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8602
+    },
+    {
+      "uf": "BA",
+      "municipio": "2920700",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2920700/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13314
+    },
+    {
+      "uf": "BA",
+      "municipio": "2905800",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2905800/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 14291
+    },
+    {
+      "uf": "BA",
+      "municipio": "2913457",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2913457/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8614
+    },
+    {
+      "uf": "BA",
+      "municipio": "2922755",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2922755/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4695
+    },
+    {
+      "uf": "BA",
+      "municipio": "2915700",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2915700/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3273
+    },
+    {
+      "uf": "BA",
+      "municipio": "2933505",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2933505/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13960
+    },
+    {
+      "uf": "BA",
+      "municipio": "2911204",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2911204/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7067
+    },
+    {
+      "uf": "BA",
+      "municipio": "2924678",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2924678/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5202
+    },
+    {
+      "uf": "BA",
+      "municipio": "2917300",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2917300/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7734
+    },
+    {
+      "uf": "BA",
+      "municipio": "2922607",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2922607/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6664
+    },
+    {
+      "uf": "BA",
+      "municipio": "2932101",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2932101/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10948
+    },
+    {
+      "uf": "BA",
+      "municipio": "2931608",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2931608/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8133
+    },
+    {
+      "uf": "BA",
+      "municipio": "2918209",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2918209/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6983
+    },
+    {
+      "uf": "BA",
+      "municipio": "2925758",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2925758/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 15327
+    },
+    {
+      "uf": "BA",
+      "municipio": "2922409",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2922409/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10433
+    },
+    {
+      "uf": "BA",
+      "municipio": "2931202",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2931202/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11399
+    },
+    {
+      "uf": "BA",
+      "municipio": "2932903",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2932903/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 31363
+    },
+    {
+      "uf": "BA",
+      "municipio": "2905404",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2905404/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4294
+    },
+    {
+      "uf": "BA",
+      "municipio": "2928901",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2928901/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 31467
+    },
+    {
+      "uf": "BA",
+      "municipio": "2919553",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2919553/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 27124
+    },
+    {
+      "uf": "BA",
+      "municipio": "2903201",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2903201/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 44984
+    },
+    {
+      "uf": "BA",
+      "municipio": "2902500",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2902500/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9121
+    },
+    {
+      "uf": "BA",
+      "municipio": "2907400",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2907400/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 2698
+    },
+    {
+      "uf": "BA",
+      "municipio": "2909703",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2909703/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7982
+    },
+    {
+      "uf": "BA",
+      "municipio": "2911105",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2911105/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 18847
+    },
+    {
+      "uf": "BA",
+      "municipio": "2926202",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2926202/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 16873
+    },
+    {
+      "uf": "BA",
+      "municipio": "2901403",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2901403/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11925
+    },
+    {
+      "uf": "BA",
+      "municipio": "2909406",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2909406/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 12448
+    },
+    {
+      "uf": "BA",
+      "municipio": "2928406",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2928406/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 19416
+    },
+    {
+      "uf": "BA",
+      "municipio": "2906105",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2906105/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6183
+    },
+    {
+      "uf": "BA",
+      "municipio": "2928208",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2928208/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 15839
+    },
+    {
+      "uf": "BA",
+      "municipio": "2930303",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2930303/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 12127
+    },
+    {
+      "uf": "BA",
+      "municipio": "2900702",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2900702/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 26138
+    },
+    {
+      "uf": "BA",
+      "municipio": "2930758",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2930758/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8200
+    },
+    {
+      "uf": "BA",
+      "municipio": "2930907",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2930907/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7386
+    },
+    {
+      "uf": "BA",
+      "municipio": "2904407",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2904407/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8075
+    },
+    {
+      "uf": "BA",
+      "municipio": "2922250",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2922250/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9593
+    },
+    {
+      "uf": "BA",
+      "municipio": "2933455",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2933455/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11164
+    },
+    {
+      "uf": "BA",
+      "municipio": "2923704",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2923704/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 16877
+    },
+    {
+      "uf": "BA",
+      "municipio": "2904100",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2904100/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 15632
+    },
+    {
+      "uf": "BA",
+      "municipio": "2907558",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2907558/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8886
+    },
+    {
+      "uf": "BA",
+      "municipio": "2926905",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2926905/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6321
+    },
+    {
+      "uf": "BA",
+      "municipio": "2912509",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2912509/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13284
+    },
+    {
+      "uf": "BA",
+      "municipio": "2923035",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2923035/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5867
+    },
+    {
+      "uf": "BA",
+      "municipio": "2923209",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2923209/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 17801
+    },
+    {
+      "uf": "BA",
+      "municipio": "2913200",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2913200/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8578
+    },
+    {
+      "uf": "BA",
+      "municipio": "2913002",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2913002/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13954
+    },
+    {
+      "uf": "BA",
+      "municipio": "2904506",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2904506/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9877
+    },
+    {
+      "uf": "BA",
+      "municipio": "2929909",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2929909/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 19075
+    },
+    {
+      "uf": "BA",
+      "municipio": "2902708",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2902708/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 19065
+    },
+    {
+      "uf": "BA",
+      "municipio": "2920452",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2920452/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5540
+    },
+    {
+      "uf": "BA",
+      "municipio": "2921609",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2921609/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5745
+    },
+    {
+      "uf": "BA",
+      "municipio": "2914109",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2914109/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5976
+    },
+    {
+      "uf": "BA",
+      "municipio": "2911303",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2911303/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6874
+    },
+    {
+      "uf": "BA",
+      "municipio": "2903003",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2903003/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7913
+    },
+    {
+      "uf": "BA",
+      "municipio": "2912400",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2912400/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10989
+    },
+    {
+      "uf": "BA",
+      "municipio": "2933604",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2933604/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 14981
+    },
+    {
+      "uf": "BA",
+      "municipio": "2915353",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2915353/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 12213
+    },
+    {
+      "uf": "BA",
+      "municipio": "2932408",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2932408/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6874
+    },
+    {
+      "uf": "BA",
+      "municipio": "2907608",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2907608/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9571
+    },
+    {
+      "uf": "BA",
+      "municipio": "2904753",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2904753/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10787
+    },
+    {
+      "uf": "BA",
+      "municipio": "2924405",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2924405/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 17068
+    },
+    {
+      "uf": "BA",
+      "municipio": "2930204",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2930204/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 17328
+    },
+    {
+      "uf": "BA",
+      "municipio": "2926004",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2926004/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 26177
+    },
+    {
+      "uf": "BA",
+      "municipio": "2905909",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2905909/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 19780
+    },
+    {
+      "uf": "BA",
+      "municipio": "2901809",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2901809/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3872
+    },
+    {
+      "uf": "BA",
+      "municipio": "2924306",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2924306/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 14719
+    },
+    {
+      "uf": "BA",
+      "municipio": "2904001",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2904001/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6588
+    },
+    {
+      "uf": "BA",
+      "municipio": "2915007",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2915007/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7035
+    },
+    {
+      "uf": "BA",
+      "municipio": "2901304",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2901304/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7733
+    },
+    {
+      "uf": "BA",
+      "municipio": "2922854",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2922854/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5112
+    },
+    {
+      "uf": "BA",
+      "municipio": "2903805",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2903805/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 21159
+    },
+    {
+      "uf": "BA",
+      "municipio": "2923506",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2923506/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5574
+    },
+    {
+      "uf": "BA",
+      "municipio": "2914406",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2914406/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10037
+    },
+    {
+      "uf": "BA",
+      "municipio": "2919306",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2919306/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4747
+    },
+    {
+      "uf": "BA",
+      "municipio": "2912608",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2912608/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4876
+    },
+    {
+      "uf": "BA",
+      "municipio": "2933406",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2933406/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5364
+    },
+    {
+      "uf": "BA",
+      "municipio": "2927200",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2927200/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 20928
+    },
+    {
+      "uf": "BA",
+      "municipio": "2920809",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2920809/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8380
+    },
+    {
+      "uf": "BA",
+      "municipio": "2924900",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2924900/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8086
+    },
+    {
+      "uf": "BA",
+      "municipio": "2911907",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2911907/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 16618
+    },
+    {
+      "uf": "BA",
+      "municipio": "2914208",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2914208/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3751
+    },
+    {
+      "uf": "BA",
+      "municipio": "2927903",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2927903/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3487
+    },
+    {
+      "uf": "BA",
+      "municipio": "2922805",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2922805/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4300
+    },
+    {
+      "uf": "BA",
+      "municipio": "2904308",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2904308/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7152
+    },
+    {
+      "uf": "BA",
+      "municipio": "2921302",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2921302/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5128
+    },
+    {
+      "uf": "BA",
+      "municipio": "2914703",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2914703/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 34006
+    },
+    {
+      "uf": "BA",
+      "municipio": "2916856",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2916856/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8094
+    },
+    {
+      "uf": "BA",
+      "municipio": "2914000",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2914000/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 46056
+    },
+    {
+      "uf": "BA",
+      "municipio": "2925956",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2925956/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 14929
+    },
+    {
+      "uf": "BA",
+      "municipio": "2919603",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2919603/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9341
+    },
+    {
+      "uf": "BA",
+      "municipio": "2930808",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2930808/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7659
+    },
+    {
+      "uf": "BA",
+      "municipio": "2903235",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2903235/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7251
+    },
+    {
+      "uf": "BA",
+      "municipio": "2922052",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2922052/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6944
+    },
+    {
+      "uf": "BA",
+      "municipio": "2906204",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2906204/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10278
+    },
+    {
+      "uf": "BA",
+      "municipio": "2913101",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2913101/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11011
+    },
+    {
+      "uf": "BA",
+      "municipio": "2905305",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2905305/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8142
+    },
+    {
+      "uf": "BA",
+      "municipio": "2919157",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2919157/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 12703
+    },
+    {
+      "uf": "BA",
+      "municipio": "2901155",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2901155/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10800
+    },
+    {
+      "uf": "BA",
+      "municipio": "2904050",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2904050/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8299
+    },
+    {
+      "uf": "BA",
+      "municipio": "2932804",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2932804/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7350
+    },
+    {
+      "uf": "BA",
+      "municipio": "2921708",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2921708/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 28936
+    },
+    {
+      "uf": "BA",
+      "municipio": "2925600",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2925600/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6225
+    },
+    {
+      "uf": "BA",
+      "municipio": "2914604",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2914604/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 14525
+    },
+    {
+      "uf": "BA",
+      "municipio": "2918357",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2918357/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11079
+    },
+    {
+      "uf": "BA",
+      "municipio": "2929255",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2929255/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13635
+    },
+    {
+      "uf": "BA",
+      "municipio": "2918506",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2918506/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13094
+    },
+    {
+      "uf": "BA",
+      "municipio": "2933158",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2933158/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8259
+    },
+    {
+      "uf": "BA",
+      "municipio": "2923357",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2923357/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11791
+    },
+    {
+      "uf": "BA",
+      "municipio": "2922102",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2922102/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 14552
+    },
+    {
+      "uf": "BA",
+      "municipio": "2931301",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2931301/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8319
+    },
+    {
+      "uf": "BA",
+      "municipio": "2924801",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2924801/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13101
+    },
+    {
+      "uf": "BA",
+      "municipio": "2921203",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2921203/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 17372
+    },
+    {
+      "uf": "BA",
+      "municipio": "2902609",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2902609/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 14277
+    },
+    {
+      "uf": "BA",
+      "municipio": "2924652",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2924652/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9837
+    },
+    {
+      "uf": "BA",
+      "municipio": "2920106",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2920106/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 16337
+    },
+    {
+      "uf": "BA",
+      "municipio": "2933109",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2933109/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6084
+    },
+    {
+      "uf": "BA",
+      "municipio": "2933059",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2933059/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11036
+    },
+    {
+      "uf": "BA",
+      "municipio": "2906857",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2906857/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9959
+    },
+    {
+      "uf": "BA",
+      "municipio": "2911253",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2911253/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5676
+    },
+    {
+      "uf": "BA",
+      "municipio": "2917508",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2917508/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 30167
+    },
+    {
+      "uf": "BA",
+      "municipio": "2905107",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2905107/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7184
+    },
+    {
+      "uf": "BA",
+      "municipio": "2921401",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2921401/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9969
+    },
+    {
+      "uf": "BA",
+      "municipio": "2929800",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2929800/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6344
+    },
+    {
+      "uf": "BA",
+      "municipio": "2930600",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2930600/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8381
+    },
+    {
+      "uf": "BA",
+      "municipio": "2925931",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2925931/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8025
+    },
+    {
+      "uf": "BA",
+      "municipio": "2929370",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2929370/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8078
+    },
+    {
+      "uf": "BA",
+      "municipio": "2906873",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2906873/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13712
+    },
+    {
+      "uf": "BA",
+      "municipio": "2928000",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2928000/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 18096
+    },
+    {
+      "uf": "BA",
+      "municipio": "2925808",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2925808/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 16830
+    },
+    {
+      "uf": "BA",
+      "municipio": "2905503",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2905503/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8021
+    },
+    {
+      "uf": "BA",
+      "municipio": "2925253",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2925253/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9193
+    },
+    {
+      "uf": "BA",
+      "municipio": "2901007",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2901007/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 12774
+    },
+    {
+      "uf": "BA",
+      "municipio": "2918803",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2918803/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11438
+    },
+    {
+      "uf": "BA",
+      "municipio": "2929404",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2929404/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6373
+    },
+    {
+      "uf": "BA",
+      "municipio": "2917805",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2917805/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10128
+    },
+    {
+      "uf": "BA",
+      "municipio": "2910305",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2910305/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4004
+    },
+    {
+      "uf": "BA",
+      "municipio": "2928505",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2928505/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9202
+    },
+    {
+      "uf": "BA",
+      "municipio": "2933174",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2933174/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5409
+    },
+    {
+      "uf": "BA",
+      "municipio": "2928703",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2928703/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 16812
+    },
+    {
+      "uf": "BA",
+      "municipio": "2908309",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2908309/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6771
+    },
+    {
+      "uf": "BA",
+      "municipio": "2907301",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2907301/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9288
+    },
+    {
+      "uf": "BA",
+      "municipio": "2902302",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2902302/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4029
+    },
+    {
+      "uf": "BA",
+      "municipio": "2933208",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2933208/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11804
+    },
+    {
+      "uf": "BA",
+      "municipio": "2922201",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2922201/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 2862
+    },
+    {
+      "uf": "BA",
+      "municipio": "2929107",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2929107/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8540
+    },
+    {
+      "uf": "BA",
+      "municipio": "2910206",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2910206/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 2224
+    },
+    {
+      "uf": "BA",
+      "municipio": "2922508",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2922508/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6776
+    },
+    {
+      "uf": "BA",
+      "municipio": "2920601",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2920601/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11015
+    },
+    {
+      "uf": "BA",
+      "municipio": "2916104",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2916104/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4678
+    },
+    {
+      "uf": "BA",
+      "municipio": "2904902",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2904902/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7806
+    },
+    {
+      "uf": "BA",
+      "municipio": "2929750",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2929750/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 2658
+    },
+    {
+      "uf": "BA",
+      "municipio": "2927309",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2927309/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 2802
+    },
+    {
+      "uf": "BA",
+      "municipio": "2929602",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2929602/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5504
+    },
+    {
+      "uf": "BA",
+      "municipio": "2904852",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2904852/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5774
+    },
+    {
+      "uf": "BA",
+      "municipio": "2928802",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2928802/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 15299
+    },
+    {
+      "uf": "BA",
+      "municipio": "2913804",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2913804/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7925
+    },
+    {
+      "uf": "BA",
+      "municipio": "2930402",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2930402/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10620
+    },
+    {
+      "uf": "BA",
+      "municipio": "2910800",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2910800/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 90670
+    },
+    {
+      "uf": "BA",
+      "municipio": "2901502",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2901502/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4776
+    },
+    {
+      "uf": "BA",
+      "municipio": "2909802",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2909802/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10416
+    },
+    {
+      "uf": "BA",
+      "municipio": "2929008",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2929008/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3118
+    },
+    {
+      "uf": "BA",
+      "municipio": "2922300",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2922300/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5559
+    },
+    {
+      "uf": "BA",
+      "municipio": "2911600",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2911600/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6342
+    },
+    {
+      "uf": "BA",
+      "municipio": "2908200",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2908200/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5739
+    },
+    {
+      "uf": "BA",
+      "municipio": "2928604",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2928604/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10772
+    },
+    {
+      "uf": "BA",
+      "municipio": "2929305",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2929305/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 12153
+    },
+    {
+      "uf": "BA",
+      "municipio": "2929206",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2929206/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5863
+    },
+    {
+      "uf": "BA",
+      "municipio": "2901700",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2901700/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5435
+    },
+    {
+      "uf": "BA",
+      "municipio": "2908507",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2908507/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6319
+    },
+    {
+      "uf": "BA",
+      "municipio": "2901106",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2901106/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5181
+    },
+    {
+      "uf": "BA",
+      "municipio": "2908903",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2908903/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9394
+    },
+    {
+      "uf": "BA",
+      "municipio": "2931400",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2931400/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 2826
+    },
+    {
+      "uf": "BA",
+      "municipio": "2927408",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2927408/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 181993
+    },
+    {
+      "uf": "BA",
+      "municipio": "2930709",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2930709/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 19827
+    },
+    {
+      "uf": "BA",
+      "municipio": "2919207",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2919207/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 21028
+    },
+    {
+      "uf": "BA",
+      "municipio": "2905701",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2905701/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 58863
+    },
+    {
+      "uf": "BA",
+      "municipio": "2919926",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2919926/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 1320
+    },
+    {
+      "uf": "BA",
+      "municipio": "2906501",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2906501/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11342
+    },
+    {
+      "uf": "BA",
+      "municipio": "2929503",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2929503/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10058
+    },
+    {
+      "uf": "BA",
+      "municipio": "2910057",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2910057/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11299
+    },
+    {
+      "uf": "BA",
+      "municipio": "2921005",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2921005/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 18924
+    },
+    {
+      "uf": "BA",
+      "municipio": "2931707",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2931707/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3108
+    },
+    {
+      "uf": "BA",
+      "municipio": "2907509",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2907509/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11739
+    },
+    {
+      "uf": "BA",
+      "municipio": "2925204",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2925204/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7951
+    },
+    {
+      "uf": "BA",
+      "municipio": "2915908",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2915908/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4547
+    },
+    {
+      "uf": "BA",
+      "municipio": "2902054",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2902054/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5976
+    },
+    {
+      "uf": "BA",
+      "municipio": "2910503",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2910503/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13794
+    },
+    {
+      "uf": "BA",
+      "municipio": "2910602",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2910602/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11343
+    },
+    {
+      "uf": "BA",
+      "municipio": "2924058",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2924058/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11205
+    },
+    {
+      "uf": "BA",
+      "municipio": "2926301",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2926301/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 20160
+    },
+    {
+      "uf": "BA",
+      "municipio": "2906402",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2906402/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6153
+    },
+    {
+      "uf": "BA",
+      "municipio": "2922730",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2922730/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6089
+    },
+    {
+      "uf": "BA",
+      "municipio": "2926103",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2926103/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5117
+    },
+    {
+      "uf": "BA",
+      "municipio": "2908408",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2908408/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 24317
+    },
+    {
+      "uf": "BA",
+      "municipio": "2931103",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2931103/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3425
+    },
+    {
+      "uf": "BA",
+      "municipio": "2927507",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2927507/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9388
+    },
+    {
+      "uf": "BA",
+      "municipio": "2914505",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2914505/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11702
+    },
+    {
+      "uf": "BA",
+      "municipio": "2928307",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2928307/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4521
+    },
+    {
+      "uf": "BA",
+      "municipio": "2924108",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2924108/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3187
+    },
+    {
+      "uf": "BA",
+      "municipio": "2923308",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2923308/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3318
+    },
+    {
+      "uf": "BA",
+      "municipio": "2919108",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2919108/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4727
+    },
+    {
+      "uf": "BA",
+      "municipio": "2900405",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2900405/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8128
+    },
+    {
+      "uf": "BA",
+      "municipio": "2913309",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2913309/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 2584
+    },
+    {
+      "uf": "BA",
+      "municipio": "2930501",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2930501/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 21813
+    },
+    {
+      "uf": "BA",
+      "municipio": "2903276",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2903276/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4875
+    },
+    {
+      "uf": "BA",
+      "municipio": "2903607",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2903607/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9621
+    },
+    {
+      "uf": "BA",
+      "municipio": "2929701",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2929701/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11738
+    },
+    {
+      "uf": "BA",
+      "municipio": "2928950",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2928950/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 5370
+    },
+    {
+      "uf": "BA",
+      "municipio": "2933000",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2933000/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9421
+    },
+    {
+      "uf": "BA",
+      "municipio": "2922656",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2922656/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7470
+    },
+    {
+      "uf": "BA",
+      "municipio": "2902104",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2902104/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 26034
+    },
+    {
+      "uf": "BA",
+      "municipio": "2906808",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2906808/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 17195
+    },
+    {
+      "uf": "BA",
+      "municipio": "2931509",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2931509/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9635
+    },
+    {
+      "uf": "BA",
+      "municipio": "2931905",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2931905/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 32341
+    },
+    {
+      "uf": "BA",
+      "municipio": "2922904",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2922904/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13047
+    },
+    {
+      "uf": "BA",
+      "municipio": "2925907",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2925907/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 17100
+    },
+    {
+      "uf": "BA",
+      "municipio": "2902203",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2902203/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4580
+    },
+    {
+      "uf": "BA",
+      "municipio": "2913705",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2913705/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 12858
+    },
+    {
+      "uf": "BA",
+      "municipio": "2901908",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2901908/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6170
+    },
+    {
+      "uf": "BA",
+      "municipio": "2923100",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2923100/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9930
+    },
+    {
+      "uf": "BA",
+      "municipio": "2909604",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2909604/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10548
+    },
+    {
+      "uf": "BA",
+      "municipio": "2907004",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2907004/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3023
+    },
+    {
+      "uf": "BA",
+      "municipio": "2908606",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2908606/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10414
+    },
+    {
+      "uf": "BA",
+      "municipio": "2900306",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2900306/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 3540
+    },
+    {
+      "uf": "BA",
+      "municipio": "2916500",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2916500/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 20093
+    },
+    {
+      "uf": "BA",
+      "municipio": "2907905",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2907905/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4874
+    },
+    {
+      "uf": "BA",
+      "municipio": "2926608",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2926608/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 25774
+    },
+    {
+      "uf": "BA",
+      "municipio": "2926509",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2926509/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8033
+    },
+    {
+      "uf": "BA",
+      "municipio": "2932457",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2932457/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8413
+    },
+    {
+      "uf": "BA",
+      "municipio": "2906006",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2906006/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 30295
+    },
+    {
+      "uf": "BA",
+      "municipio": "2924603",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2924603/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6460
+    },
+    {
+      "uf": "BA",
+      "municipio": "2910859",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2910859/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7857
+    },
+    {
+      "uf": "BA",
+      "municipio": "2917003",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2917003/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 22940
+    },
+    {
+      "uf": "BA",
+      "municipio": "2930105",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2930105/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 19914
+    },
+    {
+      "uf": "BA",
+      "municipio": "2917706",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2917706/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 15943
+    },
+    {
+      "uf": "BA",
+      "municipio": "2901353",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2901353/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13342
+    },
+    {
+      "uf": "BA",
+      "municipio": "2930774",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2930774/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8705
+    },
+    {
+      "uf": "BA",
+      "municipio": "2918407",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2918407/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 66731
+    },
+    {
+      "uf": "BA",
+      "municipio": "2907202",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2907202/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 56693
+    },
+    {
+      "uf": "BA",
+      "municipio": "2909901",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2909901/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 29218
+    },
+    {
+      "uf": "BA",
+      "municipio": "2921500",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2921500/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 35970
+    },
+    {
+      "uf": "BA",
+      "municipio": "2910701",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2910701/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 27961
+    },
+    {
+      "uf": "BA",
+      "municipio": "2902658",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2902658/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6261
+    },
+    {
+      "uf": "BA",
+      "municipio": "2906824",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2906824/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13085
+    },
+    {
+      "uf": "BA",
+      "municipio": "2932002",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2932002/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 23235
+    },
+    {
+      "uf": "BA",
+      "municipio": "2918100",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2918100/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 19442
+    },
+    {
+      "uf": "BA",
+      "municipio": "2907806",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2907806/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 16737
+    },
+    {
+      "uf": "BA",
+      "municipio": "2911857",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2911857/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 7078
+    },
+    {
+      "uf": "BA",
+      "municipio": "2910750",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2910750/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8325
+    },
+    {
+      "uf": "BA",
+      "municipio": "2900355",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2900355/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8289
+    },
+    {
+      "uf": "BA",
+      "municipio": "2923050",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2923050/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 4414
+    },
+    {
+      "uf": "BA",
+      "municipio": "2901601",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2901601/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6018
+    },
+    {
+      "uf": "BA",
+      "municipio": "2930766",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2930766/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9408
+    },
+    {
+      "uf": "BA",
+      "municipio": "2923803",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2923803/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11083
+    },
+    {
+      "uf": "BA",
+      "municipio": "2909208",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2909208/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11081
+    },
+    {
+      "uf": "BA",
+      "municipio": "2924207",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2924207/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10044
+    },
+    {
+      "uf": "BA",
+      "municipio": "2927606",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2927606/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 11213
+    },
+    {
+      "uf": "BA",
+      "municipio": "2907707",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2907707/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 13139
+    },
+    {
+      "uf": "BA",
+      "municipio": "2900207",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2900207/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 10058
+    },
+    {
+      "uf": "BA",
+      "municipio": "2919900",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2919900/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 8812
+    },
+    {
+      "uf": "BA",
+      "municipio": "2927101",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2927101/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 6195
+    },
+    {
+      "uf": "BA",
+      "municipio": "2924009",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2924009/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 25903
+    },
+    {
+      "uf": "BA",
+      "municipio": "2911402",
+      "fonte": "Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935",
+      "arquivo": "BA/2911402/Neoenergia_Coelba_47_2025-12-31_V11_20260824-0935.geojson.gz",
+      "postes": 9854
+    }
+  ]
+}
