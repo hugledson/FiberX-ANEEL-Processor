@@ -28,14 +28,17 @@ jobs:
           arquivos=(dados/*/municipios.json)
 
           if [ ${#arquivos[@]} -eq 0 ]; then
-            echo "Nenhum municipios.json encontrado."
+            echo "ERRO: Nenhum municipios.json encontrado em dados/."
             exit 1
           fi
 
           for arquivo in "${arquivos[@]}"; do
-            estado=$(basename "$(dirname "$arquivo")")
+            estado=$(basename "$(dirname "$arquivo")" | tr '[:lower:]' '[:upper:]')
 
-            echo "Enviando índice do estado: $estado"
+            echo "=================================="
+            echo "Estado: $estado"
+            echo "Arquivo: $arquivo"
+            echo "=================================="
 
             aws s3 cp "$arquivo" \
               "s3://$R2_BUCKET_NAME/$estado/municipios.json" \
@@ -43,4 +46,6 @@ jobs:
               --content-type "application/json"
           done
 
-          echo "Publicação dos índices concluída!"
+          echo "=================================="
+          echo "TODOS OS ÍNDICES FORAM PUBLICADOS!"
+          echo "=================================="
