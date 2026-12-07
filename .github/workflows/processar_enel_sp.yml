@@ -1,0 +1,146 @@
+
+name: Processar postes ANEEL - Enel SP
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  processar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gdal-bin libgdal-dev unzip
+          pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install gdown pyogrio geopandas shapely pandas awscli
+
+      - name: Baixar base Enel SP
+        run: |
+          mkdir -p entrada
+          gdown "1jAvcjb6MRvENHJwEDcxSIx2jN0m2VA6G" -O /tmp/enel_sp.zip
+          unzip -q /tmp/enel_sp.zip -d entrada
+
+      - name: Verificar Geodatabase
+        run: |
+          GDB=$(find entrada -type d -name "*.gdb" -print -quit)
+
+          if [ -z "$GDB" ]; then
+            echo "ERRO: Nenhuma Geodatabase foi encontrada."
+            exit 1
+          fi
+
+          echo "Geodatabase encontrada: $GDB"
+
+          python - "$GDB" <<'PY'
+          import sys
+          import pyogrio
+
+          gdb = sys.argv[1]
+          camadas = pyogrio.list_layers(gdb)
+          nomes = [str(item[0]).upper() for item in camadas]
+
+          print("Camadas encontradas:", nomes)
+
+          if "PONNOT" not in nomes:
+              raise SystemExit("ERRO: Camada PONNOT não encontrada.")
+
+          info = pyogrio.read_info(gdb, layer="PONNOT")
+          campos = [str(c).upper() for c in info["fields"]]
+
+          if "MUN" not in campos:
+              raise SystemExit("ERRO: Campo MUN não encontrado.")
+
+          print("Total de registros:", info["features"])
+          print("Campos validados: PONNOT e MUN")
+          PY
+
+      - name: Processar postes
+        run: |
+          python processar_nacional.py \
+            --entrada entrada \
+            --uf SP \
+            --saida saida_bruta \
+            --bloco 20000
+
+      - name: Ajustar estrutura para o Cloudflare
+        run: |
+          python - <<'PY'
+          import json
+          import shutil
+          from pathlib import Path
+
+          origem = Path("saida_bruta")
+          pasta_sp = origem / "SP"
+          destino = Path("saida")
+
+          indice_origem = origem / "municipios.json"
+
+          if not indice_origem.exists():
+              raise SystemExit("ERRO: municipios.json não foi gerado.")
+
+          if not pasta_sp.exists():
+              raise SystemExit("ERRO: Pasta SP não foi gerada.")
+
+          dados = json.loads(indice_origem.read_text(encoding="utf-8"))
+
+          if not dados.get("total_postes") or not dados.get("total_municipios"):
+              raise SystemExit("ERRO: Processamento sem postes ou municípios.")
+
+          destino.mkdir(parents=True, exist_ok=True)
+
+          for item in pasta_sp.iterdir():
+              alvo = destino / item.name
+
+              if item.is_dir():
+                  shutil.copytree(item, alvo, dirs_exist_ok=True)
+              else:
+                  shutil.copy2(item, alvo)
+
+          for registro in dados["arquivos"]:
+              caminho = registro["arquivo"].replace("\\", "/")
+              if caminho.startswith("SP/"):
+                  registro["arquivo"] = caminho[3:]
+
+          (destino / "municipios.json").write_text(
+              json.dumps(dados, indent=2, ensure_ascii=False),
+              encoding="utf-8"
+          )
+
+          print("Municípios:", dados["total_municipios"])
+          print("Postes:", dados["total_postes"])
+          print("Estrutura preparada: SP/<IBGE>/")
+          PY
+
+      - name: Publicar resultado como artefato
+        uses: actions/upload-artifact@v4
+        with:
+          name: fiberx-postes-enel-sp
+          path: saida/
+          retention-days: 30
+
+      - name: Enviar postes para Cloudflare R2
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+        run: |
+          aws s3 sync saida/ "s3://$R2_BUCKET/SP/" \
+            --endpoint-url "$R2_ENDPOINT" \
+            --region auto \
+            --only-show-errors
