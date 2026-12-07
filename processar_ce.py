@@ -1,9 +1,9 @@
 
 import argparse
+import gzip
 import json
 from pathlib import Path
 
-import geopandas as gpd
 import pyogrio
 
 
@@ -19,13 +19,7 @@ def localizar_geodatabases(pasta):
 
 
 def processar(gdb, saida, bloco):
-    print(f"\nBase: {gdb.name}")
-
-    camadas = pyogrio.list_layers(str(gdb))
-    nomes = [str(item[0]) for item in camadas]
-
-    if CAMADA_POSTES not in nomes:
-        raise RuntimeError("Camada PONNOT não encontrada.")
+    print(f"Base: {gdb.name}")
 
     info = pyogrio.read_info(
         str(gdb),
@@ -37,20 +31,24 @@ def processar(gdb, saida, bloco):
     if CAMPO_MUNICIPIO not in campos:
         raise RuntimeError("Campo MUN não encontrado.")
 
+    total_registros = info["features"]
     pasta_estado = saida / "CE"
     pasta_estado.mkdir(parents=True, exist_ok=True)
 
     arquivos = {}
     total = 0
 
-    for gdf in pyogrio.read_dataframe(
-        str(gdb),
-        layer=CAMADA_POSTES,
-        columns=campos,
-        read_geometry=True,
-        use_arrow=True,
-        max_features=-1,
-    ).pipe(lambda df: [df.iloc[i:i + bloco] for i in range(0, len(df), bloco)]):
+    for inicio in range(0, total_registros, bloco):
+        print(f"Lendo registros {inicio} até {inicio + bloco}")
+
+        gdf = pyogrio.read_dataframe(
+            str(gdb),
+            layer=CAMADA_POSTES,
+            columns=campos,
+            skip_features=inicio,
+            max_features=bloco,
+            use_arrow=True
+        )
 
         if gdf.crs is None:
             raise RuntimeError("Base sem sistema de coordenadas.")
@@ -67,27 +65,41 @@ def processar(gdb, saida, bloco):
             if not codigo.isdigit():
                 continue
 
-            pasta_municipio = pasta_estado / codigo
-            pasta_municipio.mkdir(parents=True, exist_ok=True)
+            pasta = pasta_estado / codigo
+            pasta.mkdir(parents=True, exist_ok=True)
 
-            arquivo = pasta_municipio / f"{gdb.stem}.geojson.gz"
+            caminho = pasta / f"{gdb.stem}.geojson.gz"
 
-            modo = "at" if codigo in arquivos else "wt"
+            primeiro = codigo not in arquivos
 
-            with arquivo.open(modo, encoding="utf-8") as f:
-                grupo.to_json(
-                    f,
-                    orient="records",
-                    force_ascii=False
-                )
+            if primeiro:
+                with gzip.open(caminho, "wt", encoding="utf-8") as f:
+                    f.write('{"type":"FeatureCollection","features":[')
 
-            arquivos.setdefault(codigo, {
-                "arquivo": f"CE/{codigo}/{gdb.stem}.geojson.gz",
-                "quantidade": 0
-            })
+                arquivos[codigo] = {
+                    "arquivo": f"CE/{codigo}/{gdb.stem}.geojson.gz",
+                    "quantidade": 0
+                }
 
-            arquivos[codigo]["quantidade"] += len(grupo)
-            total += len(grupo)
+            with gzip.open(caminho, "at", encoding="utf-8") as f:
+                for feature in grupo.iterfeatures():
+                    if arquivos[codigo]["quantidade"] > 0:
+                        f.write(",")
+
+                    f.write(json.dumps(
+                        feature,
+                        ensure_ascii=False,
+                        default=str
+                    ))
+
+                    arquivos[codigo]["quantidade"] += 1
+                    total += 1
+
+    for codigo, dados in arquivos.items():
+        caminho = pasta_estado / codigo / f"{gdb.stem}.geojson.gz"
+
+        with gzip.open(caminho, "at", encoding="utf-8") as f:
+            f.write("]}")
 
     indice = {
         "uf": "CE",
@@ -102,8 +114,10 @@ def processar(gdb, saida, bloco):
         encoding="utf-8"
     )
 
+    print("================================")
     print(f"Municípios: {len(arquivos)}")
     print(f"Postes processados: {total}")
+    print("Processamento concluído.")
 
 
 def main():
