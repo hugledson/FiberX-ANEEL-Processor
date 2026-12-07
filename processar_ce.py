@@ -32,13 +32,16 @@ def processar(gdb, saida, bloco):
         raise RuntimeError("Campo MUN não encontrado.")
 
     total_registros = info["features"]
+
     pasta_estado = saida / "CE"
     pasta_estado.mkdir(parents=True, exist_ok=True)
 
     arquivos = {}
     total = 0
 
+    # Processamento em blocos
     for inicio in range(0, total_registros, bloco):
+
         print(f"Lendo registros {inicio} até {inicio + bloco}")
 
         gdf = pyogrio.read_dataframe(
@@ -56,6 +59,7 @@ def processar(gdb, saida, bloco):
         gdf = gdf.dropna(subset=[CAMPO_MUNICIPIO])
 
         for municipio, grupo in gdf.groupby(CAMPO_MUNICIPIO):
+
             codigo = str(municipio).strip()
 
             if codigo.endswith(".0"):
@@ -64,25 +68,38 @@ def processar(gdb, saida, bloco):
             if not codigo.isdigit():
                 continue
 
-            pasta = pasta_estado / codigo
-            pasta.mkdir(parents=True, exist_ok=True)
+            pasta_municipio = pasta_estado / codigo
+            pasta_municipio.mkdir(parents=True, exist_ok=True)
 
-            caminho = pasta / f"{gdb.stem}.geojson.gz"
+            nome_arquivo = f"{gdb.stem}.geojson.gz"
+            caminho = pasta_municipio / nome_arquivo
 
-            primeiro = codigo not in arquivos
+            if codigo not in arquivos:
 
-            if primeiro:
-                with gzip.open(caminho, "wt", encoding="utf-8") as f:
-                    f.write('{"type":"FeatureCollection","features":[')
+                with gzip.open(
+                    caminho,
+                    "wt",
+                    encoding="utf-8"
+                ) as f:
+                    f.write(
+                        '{"type":"FeatureCollection","features":['
+                    )
 
                 arquivos[codigo] = {
-                    "arquivo": f"CE/{codigo}/{gdb.stem}.geojson.gz",
-                    "quantidade": 0
+                    "codigo_ibge": codigo,
+                    "arquivo": nome_arquivo,
+                    "total_postes": 0
                 }
 
-            with gzip.open(caminho, "at", encoding="utf-8") as f:
+            with gzip.open(
+                caminho,
+                "at",
+                encoding="utf-8"
+            ) as f:
+
                 for feature in grupo.iterfeatures():
-                    if arquivos[codigo]["quantidade"] > 0:
+
+                    if arquivos[codigo]["total_postes"] > 0:
                         f.write(",")
 
                     f.write(json.dumps(
@@ -91,39 +108,62 @@ def processar(gdb, saida, bloco):
                         default=str
                     ))
 
-                    arquivos[codigo]["quantidade"] += 1
+                    arquivos[codigo]["total_postes"] += 1
                     total += 1
 
+    # Finalizar os GeoJSON
     for codigo in arquivos:
-        caminho = pasta_estado / codigo / f"{gdb.stem}.geojson.gz"
 
-        with gzip.open(caminho, "at", encoding="utf-8") as f:
+        nome_arquivo = arquivos[codigo]["arquivo"]
+
+        caminho = (
+            pasta_estado /
+            codigo /
+            nome_arquivo
+        )
+
+        with gzip.open(
+            caminho,
+            "at",
+            encoding="utf-8"
+        ) as f:
             f.write("]}")
 
+    # Índice no mesmo formato utilizado pelo Piauí
     indice = {
-        "uf": "CE",
-        "fonte": gdb.stem,
-        "total_postes": total,
-        "total_municipios": len(arquivos),
-        "arquivos": arquivos
+        "municipios": sorted(
+            arquivos.values(),
+            key=lambda item: item["codigo_ibge"]
+        )
     }
 
-    (pasta_estado / "municipios.json").write_text(
-        json.dumps(indice, ensure_ascii=False, indent=2),
+    caminho_indice = pasta_estado / "municipios.json"
+
+    caminho_indice.write_text(
+        json.dumps(
+            indice,
+            ensure_ascii=False,
+            indent=2
+        ),
         encoding="utf-8"
     )
 
-    print("================================")
-    print(f"Municípios: {len(arquivos)}")
-    print(f"Postes processados: {total}")
-    print("Processamento concluído.")
+    print("======================================")
+    print("PROCESSAMENTO CONCLUÍDO")
+    print(f"Total de postes: {total}")
+    print(f"Total de municípios: {len(arquivos)}")
+    print(f"Índice: {caminho_indice}")
+    print("======================================")
 
 
 def main():
+
     parser = argparse.ArgumentParser()
+
     parser.add_argument("--entrada", required=True)
     parser.add_argument("--saida", required=True)
     parser.add_argument("--bloco", type=int, default=20000)
+
     args = parser.parse_args()
 
     bases = localizar_geodatabases(args.entrada)
@@ -133,7 +173,11 @@ def main():
             f"Esperada uma GDB, encontradas: {len(bases)}"
         )
 
-    processar(bases[0], Path(args.saida), args.bloco)
+    processar(
+        bases[0],
+        Path(args.saida),
+        args.bloco
+    )
 
 
 if __name__ == "__main__":
