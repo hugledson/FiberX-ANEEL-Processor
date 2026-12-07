@@ -1,0 +1,70 @@
+
+name: Processar postes ANEEL - Maranhão
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  processar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gdal-bin libgdal-dev unzip
+          pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install gdown geopandas awscli
+
+      - name: Baixar base Equatorial Maranhao
+        run: |
+          mkdir -p entrada
+          gdown "14SJzHMWGVCpLgcp2P1qljfG7xycqndTu" -O /tmp/equatorial_ma.zip
+          unzip -q /tmp/equatorial_ma.zip -d entrada
+
+      - name: Verificar Geodatabase
+        run: |
+          GDB=$(find entrada -type d -name "*.gdb" -print -quit)
+
+          if [ -z "$GDB" ]; then
+            echo "ERRO: Nenhuma Geodatabase encontrada."
+            exit 1
+          fi
+
+          echo "Geodatabase encontrada: $GDB"
+          python -c "import pyogrio; print(pyogrio.list_layers('$GDB'))"
+
+      - name: Processar postes do Maranhao
+        run: |
+          python processar_nacional.py --entrada entrada --uf MA --saida saida --bloco 20000
+
+      - name: Publicar resultado como artefato
+        uses: actions/upload-artifact@v4
+        with:
+          name: fiberx-postes-maranhao
+          path: saida/
+          retention-days: 30
+
+      - name: Enviar postes para Cloudflare R2
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+        run: |
+          aws s3 sync saida/ "s3://$R2_BUCKET/MA/" \
+            --endpoint-url "$R2_ENDPOINT" \
+            --region auto
