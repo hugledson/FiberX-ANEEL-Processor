@@ -1,0 +1,74 @@
+
+name: Processar postes ANEEL - Mato Grosso
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  processar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gdal-bin libgdal-dev unzip
+          pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install gdown geopandas awscli
+
+      - name: Baixar base Energisa Mato Grosso
+        run: |
+          mkdir -p entrada
+          gdown "1GFbr1Fq1sAWSdFYQMsJ4R1lS1bnHX628" -O /tmp/mato_grosso.zip
+          unzip -q /tmp/mato_grosso.zip -d entrada
+
+      - name: Verificar Geodatabase
+        run: |
+          GDB=$(find entrada -type d -name "*.gdb" -print -quit)
+
+          if [ -z "$GDB" ]; then
+            echo "ERRO: Nenhuma Geodatabase encontrada."
+            exit 1
+          fi
+
+          echo "Geodatabase encontrada: $GDB"
+          python -c "import pyogrio; print(pyogrio.list_layers('$GDB'))"
+
+      - name: Processar postes de Mato Grosso
+        run: |
+          python processar_nacional.py --entrada entrada --uf MT --saida saida --bloco 20000
+
+      - name: Publicar resultado como artefato
+        uses: actions/upload-artifact@v4
+        with:
+          name: fiberx-postes-mato-grosso
+          path: saida/
+          retention-days: 30
+
+      - name: Enviar postes para Cloudflare R2
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+        run: |
+          aws s3 sync saida/MT/ "s3://$R2_BUCKET/MT/" \
+            --endpoint-url "$R2_ENDPOINT" \
+            --region auto
+
+          aws s3 cp saida/municipios.json "s3://$R2_BUCKET/MT/municipios.json" \
+            --endpoint-url "$R2_ENDPOINT" \
+            --region auto
