@@ -1,0 +1,77 @@
+
+name: Processar postes ANEEL - Paraná COPEL
+
+on:
+  workflow_dispatch:
+
+jobs:
+  processar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependências do sistema
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gdal-bin libgdal-dev unzip
+
+      - name: Instalar dependências Python
+        run: |
+          pip install -r requirements.txt
+          pip install gdown geopandas awscli
+
+      - name: Baixar base COPEL diretamente da ANEEL
+        run: |
+          mkdir -p entrada
+          curl -fL --retry 3 \
+            "https://www.arcgis.com/sharing/rest/content/items/5b9890585186452c8e78dfac89bf9519/data" \
+            -o /tmp/Copel-Dis_2866_2025-12-31_V11_20260824-0942.gdb.zip
+
+          unzip -q /tmp/Copel-Dis_2866_2025-12-31_V11_20260824-0942.gdb.zip -d entrada
+
+      - name: Verificar Geodatabase
+        run: |
+          GDB=$(find entrada -type d -name "*.gdb" -print -quit)
+
+          if [ -z "$GDB" ]; then
+            echo "ERRO: Nenhuma Geodatabase encontrada."
+            exit 1
+          fi
+
+          echo "Geodatabase encontrada: $GDB"
+
+          python -c "import pyogrio; print(pyogrio.list_layers('$GDB'))"
+
+      - name: Processar postes do Paraná
+        run: |
+          python processar_nacional.py --entrada entrada --uf PR --saida saida --bloco 20000
+
+      - name: Enviar postes para Cloudflare R2
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+        run: |
+          aws s3 sync saida/PR/ "s3://$R2_BUCKET/PR/" \
+            --endpoint-url "$R2_ENDPOINT" \
+            --region auto
+
+          aws s3 cp saida/municipios.json "s3://$R2_BUCKET/PR/municipios.json" \
+            --endpoint-url "$R2_ENDPOINT" \
+            --region auto
+
+      - name: Salvar resultado do processamento
+        uses: actions/upload-artifact@v4
+        with:
+          name: fiberx-postes-pr
+          path: saida/
+          retention-days: 30
