@@ -65,6 +65,10 @@ jobs:
           R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
           R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
         run: |
-          aws s3 sync saida/ "s3://$R2_BUCKET/MA/" \
+          aws s3 sync saida/MA/ "s3://$R2_BUCKET/MA/" \
+            --endpoint-url "$R2_ENDPOINT" \
+            --region auto
+
+          aws s3 cp saida/municipios.json "s3://$R2_BUCKET/MA/municipios.json" \
             --endpoint-url "$R2_ENDPOINT" \
             --region auto
