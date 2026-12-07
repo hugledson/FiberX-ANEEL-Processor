@@ -46,8 +46,7 @@ def processar(gdb, saida, bloco):
             layer=CAMADA_POSTES,
             columns=campos,
             skip_features=inicio,
-            max_features=bloco,
-            use_arrow=True
+            max_features=bloco
         )
 
         if gdf.crs is None:
@@ -95,7 +94,7 @@ def processar(gdb, saida, bloco):
                     arquivos[codigo]["quantidade"] += 1
                     total += 1
 
-    for codigo, dados in arquivos.items():
+    for codigo in arquivos:
         caminho = pasta_estado / codigo / f"{gdb.stem}.geojson.gz"
 
         with gzip.open(caminho, "at", encoding="utf-8") as f:
