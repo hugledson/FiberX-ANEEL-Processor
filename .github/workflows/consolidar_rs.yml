@@ -1,0 +1,143 @@
+
+name: Consolidar índice ANEEL - Rio Grande do Sul
+
+on:
+  workflow_dispatch:
+
+jobs:
+  consolidar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependências
+        run: |
+          pip install boto3 ijson
+
+      - name: Reconstruir índice do Rio Grande do Sul
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import gzip
+          import tempfile
+          import boto3
+          import ijson
+
+          s3 = boto3.client(
+              "s3",
+              endpoint_url=os.environ["R2_ENDPOINT"],
+              aws_access_key_id=os.environ["AWS_ACCESS_KEY_ID"],
+              aws_secret_access_key=os.environ["AWS_SECRET_ACCESS_KEY"],
+              region_name="auto"
+          )
+
+          bucket = os.environ["R2_BUCKET"]
+          prefix = "RS/"
+          arquivos = []
+          fontes = set()
+          municipios = set()
+          total_postes = 0
+
+          paginador = s3.get_paginator("list_objects_v2")
+
+          for pagina in paginador.paginate(
+              Bucket=bucket,
+              Prefix=prefix
+          ):
+              for objeto in pagina.get("Contents", []):
+                  chave = objeto["Key"]
+
+                  if not chave.endswith(".geojson.gz"):
+                      continue
+
+                  partes = chave.split("/")
+
+                  if len(partes) != 3:
+                      continue
+
+                  municipio = partes[1]
+                  nome_arquivo = partes[2]
+                  fonte = nome_arquivo.replace(".geojson.gz", "")
+
+                  print(f"Conferindo: {chave}")
+
+                  with tempfile.NamedTemporaryFile() as temporario:
+                      s3.download_file(
+                          bucket,
+                          chave,
+                          temporario.name
+                      )
+
+                      with gzip.open(
+                          temporario.name,
+                          "rb"
+                      ) as entrada:
+                          quantidade = sum(
+                              1 for _ in ijson.items(
+                                  entrada,
+                                  "features.item"
+                              )
+                          )
+
+                  arquivos.append({
+                      "uf": "RS",
+                      "municipio": municipio,
+                      "fonte": fonte,
+                      "arquivo": chave,
+                      "postes": quantidade
+                  })
+
+                  fontes.add(fonte)
+                  municipios.add(municipio)
+                  total_postes += quantidade
+
+          arquivos.sort(
+              key=lambda item: (
+                  item["municipio"],
+                  item["fonte"]
+              )
+          )
+
+          indice = {
+              "projeto": "FiberX ANEEL",
+              "versao": 1,
+              "uf_processada": "RS",
+              "total_geodatabases": len(fontes),
+              "total_municipios": len(municipios),
+              "total_postes": total_postes,
+              "arquivos": arquivos
+          }
+
+          resultado = json.dumps(
+              indice,
+              indent=2,
+              ensure_ascii=False
+          ).encode("utf-8")
+
+          s3.put_object(
+              Bucket=bucket,
+              Key="RS/municipios.json",
+              Body=resultado,
+              ContentType="application/json"
+          )
+
+          print("ÍNDICE CONSOLIDADO COM SUCESSO")
+          print(f"Fontes: {len(fontes)}")
+          print(f"Municípios: {len(municipios)}")
+          print(f"Postes: {total_postes}")
+          print(f"Arquivos: {len(arquivos)}")
+          PY
