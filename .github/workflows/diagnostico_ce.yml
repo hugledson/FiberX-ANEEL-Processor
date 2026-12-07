@@ -1,0 +1,46 @@
+
+name: Diagnostico da base ANEEL - Ceara
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnosticar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gdal-bin libgdal-dev
+          pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install gdown geopandas
+
+      - name: Baixar base Enel Ceara
+        run: |
+          mkdir -p entrada
+          gdown "1iv0xvWapgQ_FXav8YBQV09Z4M3NS_AnV" -O /tmp/enel_ce.zip
+          unzip -q /tmp/enel_ce.zip -d entrada
+
+      - name: Diagnosticar camadas e campos
+        run: |
+          python processar_ce.py --entrada entrada
+
+      - name: Salvar diagnostico
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnostico-enel-ce
+          path: diagnostico_ce.json
+          retention-days: 7
