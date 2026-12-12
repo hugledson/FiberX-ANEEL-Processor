@@ -1,6 +1,7 @@
 import json
 import gzip
 import traceback
+import os
 from pathlib import Path
 from collections import defaultdict
 
@@ -18,16 +19,14 @@ from scipy.spatial import cKDTree
 
 PROJETO = "FiberX Auditor Inteligente ANEEL"
 
-GDB = Path(
-    r"C:\Users\AraujoSat\Desktop\Enel_CE_39_2025-12-31_V11_20260826-0043.gdb"
-    r"\Enel_CE_39_2025-12-31_V11_20260826-0043.gdb"
-)
+# Caminhos configuráveis para execução local ou no GitHub Actions.
+# No GitHub, o workflow define GDB_PATH após extrair o ZIP do Google Drive.
+GDB = Path(os.environ.get("GDB_PATH", "entrada"))
+SAIDA_BASE = Path(os.environ.get("SAIDA_BASE", "saida/CE"))
 
-SAIDA_BASE = Path(r"C:\FiberX\Auditor_ANEEL\CE")
-
-# TESTE INICIAL: processa apenas Abaiara (IBGE 2300101).
-# Depois de validar o pacote, altere para None para processar os demais.
-SOMENTE_MUNICIPIO = "2300101"
+# Teste inicial: Abaiara (IBGE 2300101). Para liberar todos os municípios,
+# o workflow poderá definir SOMENTE_MUNICIPIO vazio após validar o pacote.
+SOMENTE_MUNICIPIO = os.environ.get("SOMENTE_MUNICIPIO", "2300101").strip() or None
 
 # Equipamentos e respectivas tabelas de dados tecnicos.
 CAMADAS_EQUIPAMENTOS = {
@@ -108,6 +107,17 @@ def carregar_nomes_municipios():
 
 
 def carregar_base():
+    global GDB
+    if not GDB.exists():
+        raise FileNotFoundError(f"Geodatabase não encontrada: {GDB}")
+    if GDB.is_dir() and GDB.suffix.lower() != ".gdb":
+        geodatabases = list(GDB.rglob("*.gdb"))
+        if len(geodatabases) != 1:
+            raise RuntimeError(
+                f"Esperada exatamente uma pasta .gdb dentro de {GDB}; encontradas: {len(geodatabases)}"
+            )
+        GDB = geodatabases[0]
+    print(f"\nGeodatabase: {GDB}")
     print("\n=== CARREGANDO POSTES DE TODOS OS MUNICIPIOS ===")
     postes = ler("PONNOT")
     if postes.empty:
