@@ -1,5 +1,5 @@
 
-name: FiberX Auditor ANEEL - Ceará (Todos os Municípios)
+name: FiberX Auditor ANEEL - Paraná (Todos os Municípios)
 
 on:
   workflow_dispatch:
@@ -26,13 +26,16 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y gdal-bin libgdal-dev unzip awscli
           python -m pip install --upgrade pip
-          pip install gdown geopandas pyogrio scipy numpy pandas
+          pip install geopandas pyogrio scipy numpy pandas
 
-      - name: Baixar base Ceará
+      - name: Baixar base COPEL-DIS
         run: |
           mkdir -p entrada
-          gdown "1iv0xvWapgQ_FXav8YBQV09Z4M3NS_AnV" -O /tmp/ceara.zip
-          unzip -q /tmp/ceara.zip -d entrada
+          curl -fL --retry 3 \
+            "https://www.arcgis.com/sharing/rest/content/items/5b9890585186452c8e78dfac89bf9519/data" \
+            -o /tmp/copel_pr.zip
+          unzip -q /tmp/copel_pr.zip -d entrada
+          rm /tmp/copel_pr.zip
 
       - name: Localizar Geodatabase
         run: |
@@ -46,51 +49,85 @@ jobs:
           export GDB_PATH="$GDB"
           python -c "import os, pyogrio; print(pyogrio.list_layers(os.environ['GDB_PATH']))"
 
-      - name: Baixar indice municipal existente
-        run: |
-          mkdir -p saida/CE
-          curl -fL \
-            "https://pub-745a4167ca1849578e737387bb675e41.r2.dev/AUDITOR/CE/municipios.json" \
-            -o saida/CE/municipios.json
-
-      - name: Preservar pacotes ja validados
-        run: |
-          mkdir -p saida/CE/2301307 saida/CE/2309201
-          curl -fL \
-            "https://pub-745a4167ca1849578e737387bb675e41.r2.dev/AUDITOR/CE/2301307/postes.json.gz" \
-            -o saida/CE/2301307/postes.json.gz
-          curl -fL \
-            "https://pub-745a4167ca1849578e737387bb675e41.r2.dev/AUDITOR/CE/2309201/postes.json.gz" \
-            -o saida/CE/2309201/postes.json.gz
-
-      - name: Processar todos os municipios do Ceara
+      - name: Configurar acesso ao Cloudflare R2
         env:
-          SAIDA_BASE: saida/CE
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+        run: |
+          mkdir -p saida/PR
+          aws s3 sync "s3://$R2_BUCKET/AUDITOR/PR/" saida/PR/ \
+            --endpoint-url "$R2_ENDPOINT" \
+            --region auto || true
+
+      - name: Criar indice municipal do Parana se necessario
+        run: |
+          mkdir -p saida/PR
+
+          if [ -s saida/PR/municipios.json ]; then
+            echo "Indice municipal existente preservado."
+          else
+            echo "Baixando lista oficial de municipios do IBGE..."
+            curl -fL \
+              "https://servicodados.ibge.gov.br/api/v1/localidades/estados/PR/municipios" \
+              -o /tmp/municipios_pr_ibge.json
+
+            python - <<'PY'
+          import json
+
+          with open("/tmp/municipios_pr_ibge.json", encoding="utf-8") as f:
+              municipios = json.load(f)
+
+          dados = {
+              "uf": "PR",
+              "arquivos": [
+                  {
+                      "municipio": str(item["id"]),
+                      "nome": item["nome"]
+                  }
+                  for item in municipios
+              ]
+          }
+
+          with open("saida/PR/municipios.json", "w", encoding="utf-8") as f:
+              json.dump(dados, f, ensure_ascii=False, indent=2)
+
+          print("Municipios cadastrados:", len(dados["arquivos"]))
+          PY
+          fi
+
+      - name: Processar todos os municipios do Parana
+        env:
+          SAIDA_BASE: saida/PR
           SOMENTE_MUNICIPIO: ""
         run: |
-          python processar_todos_municipios_CE_v3_otimizado.py
+          python processar_todos_municipios_PR_Copel_v1.py
 
       - name: Conferir resumo e pacotes
         if: always()
         run: |
           echo "Resumo do processamento:"
-          if [ -f saida/CE/resumo_processamento_CE.json ]; then
-            cat saida/CE/resumo_processamento_CE.json
+          if [ -f saida/PR/resumo_processamento_PR.json ]; then
+            cat saida/PR/resumo_processamento_PR.json
           else
             echo "ERRO: resumo nao foi gerado."
           fi
-          echo "Quantidade de pacotes gerados/preservados:"
-          find saida/CE -mindepth 2 -maxdepth 2 -type f -name "postes.json.gz" | wc -l
+
+          echo "Quantidade de pacotes:"
+          find saida/PR -mindepth 2 -maxdepth 2 \
+            -type f -name "postes.json.gz" | wc -l
 
       - name: Publicar pacotes como artefato
-        if: always() && hashFiles('saida/CE/*/postes.json.gz') != ''
+        if: always() && hashFiles('saida/PR/*/postes.json.gz') != ''
         uses: actions/upload-artifact@v4
         with:
-          name: fiberx-postes-ceara-completo
-          path: saida/CE/*/postes.json.gz
+          name: fiberx-postes-parana-completo
+          path: saida/PR/*/postes.json.gz
           retention-days: 30
 
-      - name: Enviar pacotes novos para Cloudflare R2
+      - name: Enviar indice e pacotes para Cloudflare R2
         if: success()
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
@@ -99,10 +136,9 @@ jobs:
           R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
           R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
         run: |
-          aws s3 sync saida/CE/ "s3://$R2_BUCKET/AUDITOR/CE/" \
+          aws s3 sync saida/PR/ "s3://$R2_BUCKET/AUDITOR/PR/" \
             --exclude "*" \
+            --include "municipios.json" \
             --include "*/postes.json.gz" \
-            --exclude "2301307/postes.json.gz" \
-            --exclude "2309201/postes.json.gz" \
             --endpoint-url "$R2_ENDPOINT" \
             --region auto
