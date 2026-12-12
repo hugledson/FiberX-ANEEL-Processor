@@ -1,5 +1,5 @@
 
-name: FiberX Auditor ANEEL - Ceará (Teste Abaiara)
+name: FiberX Auditor ANEEL - Ceará (Todos os Municípios)
 
 on:
   workflow_dispatch:
@@ -10,6 +10,7 @@ permissions:
 jobs:
   processar:
     runs-on: ubuntu-latest
+    timeout-minutes: 360
 
     steps:
       - name: Baixar repositorio
@@ -36,54 +37,61 @@ jobs:
       - name: Localizar Geodatabase
         run: |
           GDB=$(find entrada -type d -name "*.gdb" -print -quit)
-
           if [ -z "$GDB" ]; then
             echo "ERRO: Nenhuma Geodatabase foi encontrada."
             exit 1
           fi
-
           echo "Geodatabase encontrada: $GDB"
           echo "GDB_PATH=$GDB" >> "$GITHUB_ENV"
           export GDB_PATH="$GDB"
-
           python -c "import os, pyogrio; print(pyogrio.list_layers(os.environ['GDB_PATH']))"
 
-      - name: Baixar indice de municipios existente
+      - name: Baixar indice municipal existente
         run: |
           mkdir -p saida/CE
           curl -fL \
             "https://pub-745a4167ca1849578e737387bb675e41.r2.dev/AUDITOR/CE/municipios.json" \
             -o saida/CE/municipios.json
 
-      - name: Processar somente Abaiara
+      - name: Preservar pacotes ja validados
+        run: |
+          mkdir -p saida/CE/2301307 saida/CE/2309201
+          curl -fL \
+            "https://pub-745a4167ca1849578e737387bb675e41.r2.dev/AUDITOR/CE/2301307/postes.json.gz" \
+            -o saida/CE/2301307/postes.json.gz
+          curl -fL \
+            "https://pub-745a4167ca1849578e737387bb675e41.r2.dev/AUDITOR/CE/2309201/postes.json.gz" \
+            -o saida/CE/2309201/postes.json.gz
+
+      - name: Processar todos os municipios do Ceara
         env:
           SAIDA_BASE: saida/CE
-          SOMENTE_MUNICIPIO: "2300101"
+          SOMENTE_MUNICIPIO: ""
         run: |
           python processar_todos_municipios_CE_v3_otimizado.py
 
-      - name: Verificar arquivos gerados
+      - name: Conferir resumo e pacotes
         if: always()
         run: |
-          echo "Conteudo da pasta saida:"
-          find saida -maxdepth 5 -type f -print || true
-          echo "Verificando pacote de Abaiara:"
-          if [ -f saida/CE/2300101/postes.json.gz ]; then
-            ls -lh saida/CE/2300101/postes.json.gz
+          echo "Resumo do processamento:"
+          if [ -f saida/CE/resumo_processamento_CE.json ]; then
+            cat saida/CE/resumo_processamento_CE.json
           else
-            echo "PACOTE DE ABAIARA NAO ENCONTRADO."
+            echo "ERRO: resumo nao foi gerado."
           fi
+          echo "Quantidade de pacotes gerados/preservados:"
+          find saida/CE -mindepth 2 -maxdepth 2 -type f -name "postes.json.gz" | wc -l
 
-      - name: Publicar resultado como artefato
-        if: success() && hashFiles('saida/CE/2300101/postes.json.gz') != ''
+      - name: Publicar pacotes como artefato
+        if: always() && hashFiles('saida/CE/*/postes.json.gz') != ''
         uses: actions/upload-artifact@v4
         with:
-          name: fiberx-postes-abaiara-teste
-          path: saida/CE/2300101/
+          name: fiberx-postes-ceara-completo
+          path: saida/CE/*/postes.json.gz
           retention-days: 30
 
-      - name: Enviar pacote de Abaiara para Cloudflare R2
-        if: success() && hashFiles('saida/CE/2300101/postes.json.gz') != ''
+      - name: Enviar pacotes novos para Cloudflare R2
+        if: success()
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
@@ -91,8 +99,10 @@ jobs:
           R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
           R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
         run: |
-          aws s3 cp \
-            saida/CE/2300101/postes.json.gz \
-            "s3://$R2_BUCKET/AUDITOR/CE/2300101/postes.json.gz" \
+          aws s3 sync saida/CE/ "s3://$R2_BUCKET/AUDITOR/CE/" \
+            --exclude "*" \
+            --include "*/postes.json.gz" \
+            --exclude "2301307/postes.json.gz" \
+            --exclude "2309201/postes.json.gz" \
             --endpoint-url "$R2_ENDPOINT" \
             --region auto
