@@ -1,0 +1,19 @@
+
+{
+  "projeto": "FiberX Auditor ANEEL",
+  "versao_catalogo": 1,
+  "fonte": "ANEEL - BDGD",
+  "estados": {
+    "PR": {
+      "concessionarias": [
+        {
+          "nome": "COPEL-DIS",
+          "item_arcgis": "5b9890585186452c8e78dfac89bf9519",
+          "url_download": "https://www.arcgis.com/sharing/rest/content/items/5b9890585186452c8e78dfac89bf9519/data",
+          "formato": "gdb.zip",
+          "status": "validado"
+        }
+      ]
+    }
+  }
+}
