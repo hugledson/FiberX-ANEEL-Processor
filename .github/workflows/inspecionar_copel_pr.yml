@@ -1,0 +1,67 @@
+name: FiberX Auditor ANEEL - Inspecionar COPEL PR
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inspecionar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gdal-bin libgdal-dev unzip
+          python -m pip install --upgrade pip
+          pip install pyogrio pandas
+
+      - name: Baixar base oficial COPEL diretamente do ArcGIS
+        run: |
+          mkdir -p entrada
+          curl -fL --retry 3 --retry-delay 5 \
+            "https://www.arcgis.com/sharing/rest/content/items/5b9890585186452c8e78dfac89bf9519/data" \
+            -o /tmp/copel_pr.zip
+          ls -lh /tmp/copel_pr.zip
+          unzip -q /tmp/copel_pr.zip -d entrada
+
+      - name: Identificar Geodatabase e listar camadas e campos
+        run: |
+          GDB=$(find entrada -type d -name "*.gdb" -print -quit)
+          if [ -z "$GDB" ]; then
+            echo "ERRO: nenhuma pasta .gdb foi encontrada no ZIP."
+            find entrada -maxdepth 3 -type f | head -100
+            exit 1
+          fi
+          echo "Geodatabase: $GDB"
+          export GDB_PATH="$GDB"
+          python - <<'PY'
+          import os
+          import pyogrio
+
+          gdb = os.environ["GDB_PATH"]
+          print("\n===== CAMADAS DISPONIVEIS =====")
+          camadas = pyogrio.list_layers(gdb)
+          for item in camadas:
+              nome = str(item[0])
+              geometria = str(item[1]) if len(item) > 1 else ""
+              print(f"\n--- {nome} | geometria: {geometria} ---")
+              try:
+                  info = pyogrio.read_info(gdb, layer=nome)
+                  print("Campos:", ", ".join(map(str, info.get("fields", []))))
+                  print("CRS:", info.get("crs"))
+                  print("Tipo:", info.get("geometry_type"))
+              except Exception as erro:
+                  print("ERRO AO LER METADADOS:", repr(erro))
+          PY
