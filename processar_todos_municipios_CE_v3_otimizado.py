@@ -321,11 +321,31 @@ def associar_equipamentos(fichas, postes, mt, bt, equipamentos, tecnicos, munici
             # Camada já foi limitada ao retângulo geográfico deste município.
             tabela = tabela_estado.copy()
 
+        # Algumas camadas podem não possuir equipamentos neste município.
+        # Nesses casos, não tentar acessar COD_ID em uma tabela sem essa coluna.
+        if tabela.empty:
+            print("    Nenhum equipamento nesta camada para o município.")
+            continue
+
+        if "COD_ID" not in tabela.columns:
+            print(
+                f"    AVISO: camada {tipo} sem campo COD_ID. "
+                f"Campos disponíveis: {list(tabela.columns)}. "
+                "Associação desta camada ignorada."
+            )
+            continue
+
         codigos = set(tabela["COD_ID"].dropna().astype(str))
         tecnicos_municipio = tecnicos[tipo]
-        tecnicos_municipio = tecnicos_municipio[
-            tecnicos_municipio["COD_ID"].astype(str).isin(codigos)
-        ]
+
+        if "COD_ID" in tecnicos_municipio.columns:
+            tecnicos_municipio = tecnicos_municipio[
+                tecnicos_municipio["COD_ID"].astype(str).isin(codigos)
+            ]
+        else:
+            # A tabela técnica pode estar vazia quando não há IDs para consultar.
+            print(f"    Sem dados técnicos disponíveis para {tipo}.")
+            tecnicos_municipio = pd.DataFrame(columns=["COD_ID"])
 
         tecnicos_por_codigo = defaultdict(list)
         for _, tecnico in tecnicos_municipio.iterrows():
