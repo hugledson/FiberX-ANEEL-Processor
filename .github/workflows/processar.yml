@@ -1,3 +1,4 @@
+
 name: FiberX Auditor ANEEL - Ceará (Teste Abaiara)
 
 on:
@@ -9,7 +10,6 @@ permissions:
 jobs:
   processar:
     runs-on: ubuntu-latest
-    timeout-minutes: 360
 
     steps:
       - name: Baixar repositorio
@@ -19,57 +19,58 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-          cache: 'pip'
 
-      - name: Instalar dependencias do sistema
+      - name: Instalar dependencias
         run: |
           sudo apt-get update
-          sudo apt-get install -y gdal-bin libgdal-dev unzip
-
-      - name: Instalar dependencias Python
-        run: |
+          sudo apt-get install -y gdal-bin libgdal-dev unzip awscli
           python -m pip install --upgrade pip
-          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
           pip install gdown geopandas pyogrio scipy numpy pandas
 
-      - name: Baixar Geodatabase do Ceara
+      - name: Baixar base Ceará
         run: |
           mkdir -p entrada
-          gdown --fuzzy "https://drive.google.com/file/d/1iv0xvWapgQ_FXav8YBQV09Z4M3NS_AnV/view" -O /tmp/aneel_ce.zip
-          unzip -q /tmp/aneel_ce.zip -d entrada
+          gdown "1iv0xvWapgQ_FXav8YBQV09Z4M3NS_AnV" -O /tmp/ceara.zip
+          unzip -q /tmp/ceara.zip -d entrada
+
+      - name: Localizar Geodatabase
+        run: |
           GDB=$(find entrada -type d -name "*.gdb" -print -quit)
+
           if [ -z "$GDB" ]; then
-            echo "ERRO: nenhuma pasta .gdb foi encontrada dentro do ZIP."
-            find entrada -maxdepth 3 -type d | head -80
+            echo "ERRO: Nenhuma Geodatabase foi encontrada."
             exit 1
           fi
+
           echo "Geodatabase encontrada: $GDB"
           echo "GDB_PATH=$GDB" >> "$GITHUB_ENV"
-          export GDB_PATH="$GDB"
-          python -c "import pyogrio, os; print(pyogrio.list_layers(os.environ['GDB_PATH']))"
 
-      - name: Preparar indice municipal do FiberX
+          export GDB_PATH="$GDB"
+
+          python -c "import os, pyogrio; print(pyogrio.list_layers(os.environ['GDB_PATH']))"
+
+      - name: Baixar indice de municipios existente
         run: |
           mkdir -p saida/CE
-          curl -fL "https://pub-745a4167ca1849578e737387bb675e41.r2.dev/AUDITOR/CE/municipios.json" -o saida/CE/municipios.json
-          python -c "import json; p='saida/CE/municipios.json'; d=json.load(open(p, encoding='utf-8')); print('Municipios no indice:', len(d.get('arquivos', [])))"
+          curl -fL \
+            "https://pub-745a4167ca1849578e737387bb675e41.r2.dev/AUDITOR/CE/municipios.json" \
+            -o saida/CE/municipios.json
 
-      - name: Processar Abaiara - teste inicial
+      - name: Processar somente Abaiara
         env:
           SAIDA_BASE: saida/CE
-          SOMENTE_MUNICIPIO: '2300101'
+          SOMENTE_MUNICIPIO: "2300101"
         run: |
           python processar_todos_municipios_CE_v3_otimizado.py
 
       - name: Publicar resultado como artefato
         uses: actions/upload-artifact@v4
         with:
-          name: fiberx-auditor-ce-abaiara-teste
-          path: saida/CE/
+          name: fiberx-postes-abaiara-teste
+          path: saida/CE/2300101/
           retention-days: 30
 
-      - name: Enviar pacote de teste para Cloudflare R2
-        if: success()
+      - name: Enviar pacote de Abaiara para Cloudflare R2
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
@@ -77,6 +78,8 @@ jobs:
           R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
           R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
         run: |
-          aws s3 cp "saida/CE/2300101/postes.json.gz" "s3://$R2_BUCKET/AUDITOR/CE/2300101/postes.json.gz" \
+          aws s3 cp \
+            saida/CE/2300101/postes.json.gz \
+            "s3://$R2_BUCKET/AUDITOR/CE/2300101/postes.json.gz" \
             --endpoint-url "$R2_ENDPOINT" \
             --region auto
