@@ -44,7 +44,6 @@ jobs:
 
           echo "Geodatabase encontrada: $GDB"
           echo "GDB_PATH=$GDB" >> "$GITHUB_ENV"
-
           export GDB_PATH="$GDB"
 
           python -c "import os, pyogrio; print(pyogrio.list_layers(os.environ['GDB_PATH']))"
@@ -63,7 +62,20 @@ jobs:
         run: |
           python processar_todos_municipios_CE_v3_otimizado.py
 
+      - name: Verificar arquivos gerados
+        if: always()
+        run: |
+          echo "Conteudo da pasta saida:"
+          find saida -maxdepth 5 -type f -print || true
+          echo "Verificando pacote de Abaiara:"
+          if [ -f saida/CE/2300101/postes.json.gz ]; then
+            ls -lh saida/CE/2300101/postes.json.gz
+          else
+            echo "PACOTE DE ABAIARA NAO ENCONTRADO."
+          fi
+
       - name: Publicar resultado como artefato
+        if: success() && hashFiles('saida/CE/2300101/postes.json.gz') != ''
         uses: actions/upload-artifact@v4
         with:
           name: fiberx-postes-abaiara-teste
@@ -71,6 +83,7 @@ jobs:
           retention-days: 30
 
       - name: Enviar pacote de Abaiara para Cloudflare R2
+        if: success() && hashFiles('saida/CE/2300101/postes.json.gz') != ''
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
