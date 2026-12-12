@@ -1,4 +1,4 @@
-name: Processar postes ANEEL - Ceara
+name: FiberX Auditor ANEEL - Ceará (Teste Abaiara)
 
 on:
   workflow_dispatch:
