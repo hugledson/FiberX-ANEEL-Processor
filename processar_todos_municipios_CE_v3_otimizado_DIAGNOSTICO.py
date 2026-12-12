@@ -1,7 +1,9 @@
+
 import json
 import gzip
 import traceback
 import os
+import gc
 from pathlib import Path
 from collections import defaultdict
 
@@ -12,23 +14,28 @@ from scipy.spatial import cKDTree
 
 
 # ============================================================
-# FIBERX AUDITOR ANEEL - PROCESSAMENTO DE TODOS OS MUNICIPIOS CE
-# Gera um pacote postes.json.gz por municipio.
-# Mantem o formato compativel com o FiberX V36.
+# FIBERX AUDITOR ANEEL - CEARA V4
+# Processamento municipal
+# Pacotes compativeis com FiberX V36
 # ============================================================
 
 PROJETO = "FiberX Auditor Inteligente ANEEL"
 
-# Caminhos configuráveis para execução local ou no GitHub Actions.
-# No GitHub, o workflow define GDB_PATH após extrair o ZIP do Google Drive.
 GDB = Path(os.environ.get("GDB_PATH", "entrada"))
 SAIDA_BASE = Path(os.environ.get("SAIDA_BASE", "saida/CE"))
 
-# Teste inicial: Abaiara (IBGE 2300101). Para liberar todos os municípios,
-# o workflow poderá definir SOMENTE_MUNICIPIO vazio após validar o pacote.
-SOMENTE_MUNICIPIO = os.environ.get("SOMENTE_MUNICIPIO", "2300101").strip() or None
+# Execução direta: teste inicial em Abaiara.
+# O motor geral define None para processar todos os municípios.
+SOMENTE_MUNICIPIO = (
+    os.environ.get("SOMENTE_MUNICIPIO", "2300101").strip() or None
+)
 
-# Equipamentos e respectivas tabelas de dados tecnicos.
+# 0 = preservar pacotes existentes.
+# 1 = autorizar reprocessamento.
+REPROCESSAR_EXISTENTES = (
+    os.environ.get("REPROCESSAR_EXISTENTES", "0").strip() == "1"
+)
+
 CAMADAS_EQUIPAMENTOS = {
     "transformador": ("UNTRMT", "EQTRMT"),
     "chave": ("UNSEMT", "EQSE"),
@@ -66,143 +73,251 @@ def ler(camada, **opcoes):
     return pyogrio.read_dataframe(str(GDB), layer=camada, **opcoes)
 
 
-
 def exigir_campos(tabela, camada, campos):
     ausentes = [campo for campo in campos if campo not in tabela.columns]
     if ausentes:
         raise RuntimeError(
-            f"A camada {camada} não contém os campos obrigatórios {ausentes}. "
-            f"Campos encontrados: {list(tabela.columns)}"
+            f"A camada {camada} não contém os campos obrigatórios "
+            f"{ausentes}. Campos encontrados: {list(tabela.columns)}"
         )
 
 
 def coordenada(geometria):
     if geometria is None or geometria.is_empty:
         return None
-    ponto = geometria if geometria.geom_type == "Point" else geometria.representative_point()
+    ponto = (
+        geometria if geometria.geom_type == "Point"
+        else geometria.representative_point()
+    )
     return [float(ponto.x), float(ponto.y)]
 
 
 def coordenadas_linha(geometria):
     if geometria is None or geometria.is_empty:
         return []
+
     if geometria.geom_type == "LineString":
         partes = [geometria]
     elif geometria.geom_type == "MultiLineString":
         partes = list(geometria.geoms)
     else:
         return []
+
     resultado = []
     for parte in partes:
-        pontos = [[float(x), float(y)] for x, y, *resto in parte.coords]
+        pontos = [
+            [float(x), float(y)]
+            for x, y, *resto in parte.coords
+        ]
         if pontos:
             resultado.append(pontos)
+
     return resultado
 
 
 def carregar_nomes_municipios():
     indice = SAIDA_BASE / "municipios.json"
     nomes = {}
+
     if indice.exists():
         try:
-            dados = json.loads(indice.read_text(encoding="utf-8"))
+            dados = json.loads(
+                indice.read_text(encoding="utf-8")
+            )
+
             for item in dados.get("arquivos", []):
                 codigo = str(item.get("municipio", ""))
                 nome = item.get("nome")
+
                 if codigo and nome:
                     nomes[codigo] = nome
+
         except Exception as erro:
-            print("Aviso: nao foi possivel ler nomes do municipios.json:", erro)
+            print(
+                "Aviso: não foi possível ler nomes do municipios.json:",
+                erro
+            )
+
     return nomes
 
 
 def localizar_gdb():
     global GDB
+
     if not GDB.exists():
-        raise FileNotFoundError(f"Geodatabase não encontrada: {GDB}")
+        raise FileNotFoundError(
+            f"Geodatabase não encontrada: {GDB}"
+        )
+
     if GDB.is_dir() and GDB.suffix.lower() != ".gdb":
         geodatabases = list(GDB.rglob("*.gdb"))
+
         if len(geodatabases) != 1:
             raise RuntimeError(
-                f"Esperada exatamente uma pasta .gdb dentro de {GDB}; encontradas: {len(geodatabases)}"
+                f"Esperada exatamente uma pasta .gdb dentro de {GDB}; "
+                f"encontradas: {len(geodatabases)}"
             )
+
         GDB = geodatabases[0]
+
     print(f"\nGeodatabase: {GDB}", flush=True)
 
 
 def normalizar_codigo(serie):
-    return serie.astype(str).str.replace(r"\.0$", "", regex=True)
+    return serie.astype(str).str.replace(
+        r"\.0$", "", regex=True
+    )
 
 
 def carregar_municipios_disponiveis():
-    # No teste, consulta diretamente apenas o município solicitado.
     if SOMENTE_MUNICIPIO:
         return [str(SOMENTE_MUNICIPIO)]
-    # Para processamento geral, lê somente a coluna MUN da camada de postes.
+
     codigos = pyogrio.read_dataframe(
-        str(GDB), layer="PONNOT", columns=["MUN"], read_geometry=False
+        str(GDB),
+        layer="PONNOT",
+        columns=["MUN"],
+        read_geometry=False
     )["MUN"]
-    return sorted(normalizar_codigo(codigos.dropna()).unique().tolist())
+
+    return sorted(
+        normalizar_codigo(codigos.dropna()).unique().tolist()
+    )
 
 
 def carregar_postes_municipio(municipio):
-    print(f"\nCarregando postes do município {municipio}...", flush=True)
-    postes = ler("PONNOT", where=f"MUN = '{municipio}'")
+    print(
+        f"\nCarregando postes do município {municipio}...",
+        flush=True
+    )
+
+    postes = ler(
+        "PONNOT",
+        where=f"MUN = '{municipio}'"
+    )
+
     if postes.empty:
         print("Nenhum poste encontrado para o município.")
         return postes
-    exigir_campos(postes, "PONNOT", ["COD_ID", "MUN"])
-    if "MUN" not in postes.columns:
-        raise RuntimeError("A camada PONNOT não possui o campo MUN.")
+
+    exigir_campos(
+        postes,
+        "PONNOT",
+        ["COD_ID", "MUN"]
+    )
+
     postes["MUN"] = normalizar_codigo(postes["MUN"])
-    postes = postes[postes["MUN"] == str(municipio)].copy()
+    postes = postes[
+        postes["MUN"] == str(municipio)
+    ].copy()
+
     print("Postes carregados:", len(postes), flush=True)
+
     return postes
 
 
 def carregar_equipamentos_tecnicos(postes, municipio):
     equipamentos = {}
     tecnicos = {}
+
     limites = postes.total_bounds
     margem = 0.02
-    bbox = (limites[0] - margem, limites[1] - margem,
-            limites[2] + margem, limites[3] + margem)
+
+    bbox = (
+        limites[0] - margem,
+        limites[1] - margem,
+        limites[2] + margem,
+        limites[3] + margem
+    )
 
     for tipo, (camada_un, camada_eq) in CAMADAS_EQUIPAMENTOS.items():
-        print(f"\nCarregando cadastro municipal: {camada_un}", flush=True)
-        info = pyogrio.read_info(str(GDB), layer=camada_un)
+        print(
+            f"\nCarregando cadastro municipal: {camada_un}",
+            flush=True
+        )
+
+        info = pyogrio.read_info(
+            str(GDB),
+            layer=camada_un
+        )
+
         campos = set(info.get("fields", []))
+
         if "MUN" in campos:
-            cadastro = ler(camada_un, where=f"MUN = '{municipio}'")
+            cadastro = ler(
+                camada_un,
+                where=f"MUN = '{municipio}'"
+            )
+
             if "MUN" in cadastro.columns:
-                cadastro["MUN"] = normalizar_codigo(cadastro["MUN"])
+                cadastro["MUN"] = normalizar_codigo(
+                    cadastro["MUN"]
+                )
         else:
-            cadastro = ler(camada_un, bbox=bbox)
+            cadastro = ler(
+                camada_un,
+                bbox=bbox
+            )
+
         equipamentos[tipo] = cadastro
 
-        ids = cadastro["COD_ID"].dropna().astype(str).unique().tolist() if "COD_ID" in cadastro.columns else []
-        print(f"  Equipamentos encontrados: {len(ids)}", flush=True)
+        ids = (
+            cadastro["COD_ID"]
+            .dropna()
+            .astype(str)
+            .unique()
+            .tolist()
+            if "COD_ID" in cadastro.columns
+            else []
+        )
+
+        print(
+            f"  Equipamentos encontrados: {len(ids)}",
+            flush=True
+        )
+
         partes = []
-        # Evita carregar a tabela técnica estadual inteira: consulta apenas os IDs
-        # dos equipamentos encontrados, em lotes pequenos.
+
         for inicio in range(0, len(ids), 400):
             lote = ids[inicio:inicio + 400]
-            valores = ",".join("'" + str(v).replace("'", "''") + "'" for v in lote)
-            consulta = ler(camada_eq, where=f"COD_ID IN ({valores})")
+
+            valores = ",".join(
+                "'" + str(v).replace("'", "''") + "'"
+                for v in lote
+            )
+
+            consulta = ler(
+                camada_eq,
+                where=f"COD_ID IN ({valores})"
+            )
+
             if not consulta.empty:
                 partes.append(consulta)
+
         if partes:
-            tecnicos[tipo] = pd.concat(partes, ignore_index=True)
+            tecnicos[tipo] = pd.concat(
+                partes,
+                ignore_index=True
+            )
         else:
             tecnicos[tipo] = pd.DataFrame()
-        print(f"  Registros técnicos encontrados: {len(tecnicos[tipo])}", flush=True)
+
+        print(
+            f"  Registros técnicos encontrados: {len(tecnicos[tipo])}",
+            flush=True
+        )
 
     return equipamentos, tecnicos
 
+
 def carregar_redes_municipio(postes):
-    codigos = set(postes["COD_ID"].dropna().astype(str))
+    codigos = set(
+        postes["COD_ID"].dropna().astype(str)
+    )
+
     limites = postes.total_bounds
     margem = 0.02
+
     bbox = (
         limites[0] - margem,
         limites[1] - margem,
@@ -211,8 +326,18 @@ def carregar_redes_municipio(postes):
     )
 
     print("  Carregando rede MT...")
-    mt = ler("SSDMT", bbox=bbox)
-    exigir_campos(mt, "SSDMT", ["COD_ID", "PN_CON_1", "PN_CON_2"])
+
+    mt = ler(
+        "SSDMT",
+        bbox=bbox
+    )
+
+    exigir_campos(
+        mt,
+        "SSDMT",
+        ["COD_ID", "PN_CON_1", "PN_CON_2"]
+    )
+
     mt = mt[
         mt["PN_CON_1"].astype(str).isin(codigos)
         | mt["PN_CON_2"].astype(str).isin(codigos)
@@ -221,30 +346,46 @@ def carregar_redes_municipio(postes):
     print("  Segmentos MT relacionados:", len(mt))
 
     print("  Carregando rede BT...")
-    bt = ler("SSDBT", bbox=bbox)
-    exigir_campos(bt, "SSDBT", ["COD_ID", "PN_CON_1", "PN_CON_2"])
+
+    bt = ler(
+        "SSDBT",
+        bbox=bbox
+    )
+
+    exigir_campos(
+        bt,
+        "SSDBT",
+        ["COD_ID", "PN_CON_1", "PN_CON_2"]
+    )
+
     bt = bt[
         bt["PN_CON_1"].astype(str).isin(codigos)
         | bt["PN_CON_2"].astype(str).isin(codigos)
     ].copy()
 
     print("  Segmentos BT relacionados:", len(bt))
+
     return mt, bt
 
 
 def montar_fichas(postes, mt, bt, municipio, nome_municipio):
     print("  Preparando fichas...")
+
     fichas = {}
 
     for _, poste in postes.iterrows():
         codigo = str(poste["COD_ID"])
+
         fichas[codigo] = {
             "projeto": PROJETO,
             "versao": 1,
             "municipio": nome_municipio,
             "poste": registro(poste),
             "coordenadas": coordenada(poste.geometry),
-            "rede": {"MT": [], "BT": []},
+            "rede": {
+                "MT": [],
+                "BT": []
+            },
             "equipamentos_relacionados": [],
         }
 
@@ -257,43 +398,72 @@ def montar_fichas(postes, mt, bt, municipio, nome_municipio):
     }
 
     print("  Relacionando segmentos MT e BT...")
+
     for nome_rede, tabela in [("MT", mt), ("BT", bt)]:
         for _, trecho in tabela.iterrows():
             codigo_trecho = str(trecho["COD_ID"])
+
             dados = registro(trecho)
-            dados["coordenadas"] = coordenadas_linha(trecho.geometry)
+            dados["coordenadas"] = coordenadas_linha(
+                trecho.geometry
+            )
 
             for campo in ("PN_CON_1", "PN_CON_2"):
                 poste_id = trecho.get(campo)
+
                 if pd.isna(poste_id):
                     continue
+
                 poste_id = str(poste_id)
+
                 if poste_id in fichas:
-                    fichas[poste_id]["rede"][nome_rede].append(dados)
+                    fichas[poste_id]["rede"][nome_rede].append(
+                        dados
+                    )
+
                     chave = f"postes_{nome_rede}"
                     indices[chave].setdefault(poste_id, [])
+
                     if codigo_trecho not in indices[chave][poste_id]:
-                        indices[chave][poste_id].append(codigo_trecho)
+                        indices[chave][poste_id].append(
+                            codigo_trecho
+                        )
 
             for campo in ("PAC_1", "PAC_2"):
                 pac = trecho.get(campo)
+
                 if pd.isna(pac):
                     continue
+
                 chave = f"PAC_{nome_rede}"
                 pac = str(pac)
+
                 indices[chave].setdefault(pac, [])
+
                 if codigo_trecho not in indices[chave][pac]:
-                    indices[chave][pac].append(codigo_trecho)
+                    indices[chave][pac].append(
+                        codigo_trecho
+                    )
 
     print("  Indices MT:", len(indices["postes_MT"]))
     print("  Indices BT:", len(indices["postes_BT"]))
     print("  Indices PAC MT:", len(indices["PAC_MT"]))
     print("  Indices PAC BT:", len(indices["PAC_BT"]))
+
     return fichas, indices
 
 
-def associar_equipamentos(fichas, postes, mt, bt, equipamentos, tecnicos, municipio):
+def associar_equipamentos(
+    fichas,
+    postes,
+    mt,
+    bt,
+    equipamentos,
+    tecnicos,
+    municipio
+):
     print("  Preparando associacao de equipamentos...")
+
     segmentos_por_pac = defaultdict(list)
 
     for rede, tabela in [("MT", mt), ("BT", bt)]:
@@ -301,8 +471,10 @@ def associar_equipamentos(fichas, postes, mt, bt, equipamentos, tecnicos, munici
             for numero in ("1", "2"):
                 pac = trecho.get(f"PAC_{numero}")
                 poste = trecho.get(f"PN_CON_{numero}")
+
                 if pd.isna(pac) or pd.isna(poste):
                     continue
+
                 segmentos_por_pac[str(pac)].append({
                     "segmento_id": str(trecho["COD_ID"]),
                     "rede": rede,
@@ -310,45 +482,54 @@ def associar_equipamentos(fichas, postes, mt, bt, equipamentos, tecnicos, munici
                     "poste": str(poste),
                 })
 
-    # Índice espacial em metros: criado uma única vez por município.
-    # cKDTree evita comparar cada equipamento com todos os postes.
+    # Projeção métrica utilizada no processamento original do Ceará.
     postes_m = postes.to_crs("EPSG:31984").reset_index(drop=True)
+
     postes_validos = postes_m[
-        postes_m.geometry.notna() & ~postes_m.geometry.is_empty
+        postes_m.geometry.notna()
+        & ~postes_m.geometry.is_empty
     ].copy().reset_index(drop=True)
+
     if postes_validos.empty:
-        print("  Nenhum poste com geometria válida para associação.")
+        print(
+            "  Nenhum poste com geometria válida para associação."
+        )
         return
 
     pontos_postes = np.column_stack((
         postes_validos.geometry.x.to_numpy(),
         postes_validos.geometry.y.to_numpy()
     ))
+
     arvore_postes = cKDTree(pontos_postes)
 
     for tipo, tabela_estado in equipamentos.items():
         print(f"  Associando {tipo}...")
+
         if "MUN" in tabela_estado.columns:
-            tabela = tabela_estado[tabela_estado["MUN"] == municipio].copy()
+            tabela = tabela_estado[
+                tabela_estado["MUN"] == municipio
+            ].copy()
         else:
-            # Camada já foi limitada ao retângulo geográfico deste município.
             tabela = tabela_estado.copy()
 
-        # Algumas camadas podem não possuir equipamentos neste município.
-        # Nesses casos, não tentar acessar COD_ID em uma tabela sem essa coluna.
         if tabela.empty:
-            print("    Nenhum equipamento nesta camada para o município.")
+            print(
+                "    Nenhum equipamento nesta camada para o município."
+            )
             continue
 
         if "COD_ID" not in tabela.columns:
             print(
                 f"    AVISO: camada {tipo} sem campo COD_ID. "
-                f"Campos disponíveis: {list(tabela.columns)}. "
                 "Associação desta camada ignorada."
             )
             continue
 
-        codigos = set(tabela["COD_ID"].dropna().astype(str))
+        codigos = set(
+            tabela["COD_ID"].dropna().astype(str)
+        )
+
         tecnicos_municipio = tecnicos[tipo]
 
         if "COD_ID" in tecnicos_municipio.columns:
@@ -356,69 +537,108 @@ def associar_equipamentos(fichas, postes, mt, bt, equipamentos, tecnicos, munici
                 tecnicos_municipio["COD_ID"].astype(str).isin(codigos)
             ]
         else:
-            # A tabela técnica pode estar vazia quando não há IDs para consultar.
-            print(f"    Sem dados técnicos disponíveis para {tipo}.")
-            tecnicos_municipio = pd.DataFrame(columns=["COD_ID"])
+            print(
+                f"    Sem dados técnicos disponíveis para {tipo}."
+            )
+            tecnicos_municipio = pd.DataFrame(
+                columns=["COD_ID"]
+            )
 
         tecnicos_por_codigo = defaultdict(list)
+
         for _, tecnico in tecnicos_municipio.iterrows():
-            tecnicos_por_codigo[str(tecnico["COD_ID"])].append(registro(tecnico))
+            tecnicos_por_codigo[
+                str(tecnico["COD_ID"])
+            ].append(registro(tecnico))
 
         tabela_m = tabela.to_crs("EPSG:31984")
+
         associados = 0
         sem_vinculo_pac = 0
         fora_limite = 0
 
         for _, equipamento in tabela_m.iterrows():
-            if equipamento.geometry is None:
+            if (
+                equipamento.geometry is None
+                or equipamento.geometry.is_empty
+            ):
                 continue
 
             cadastro = registro(equipamento)
             codigo_equip = str(cadastro["COD_ID"])
 
             geometria = equipamento.geometry
+
             if geometria.geom_type != "Point":
                 geometria = geometria.representative_point()
-            ponto_equipamento = [float(geometria.x), float(geometria.y)]
-            distancia, indice = arvore_postes.query(ponto_equipamento, k=1)
+
+            ponto_equipamento = [
+                float(geometria.x),
+                float(geometria.y)
+            ]
+
+            distancia, indice = arvore_postes.query(
+                ponto_equipamento,
+                k=1
+            )
+
             distancia = float(distancia)
             indice = int(indice)
+
             if distancia > 30:
                 fora_limite += 1
                 continue
 
-            codigo_poste = str(postes_validos.iloc[indice]["COD_ID"])
+            codigo_poste = str(
+                postes_validos.iloc[indice]["COD_ID"]
+            )
+
             if codigo_poste not in fichas:
                 continue
 
             candidatos = []
+
             for campo in ("PAC_1", "PAC_2"):
                 pac = cadastro.get(campo)
+
                 if pac is None or pd.isna(pac):
                     continue
-                for relacao in segmentos_por_pac.get(str(pac), []):
+
+                for relacao in segmentos_por_pac.get(
+                    str(pac), []
+                ):
                     if relacao["poste"] == codigo_poste:
                         candidatos.append(relacao)
 
             relacao = candidatos[0] if candidatos else None
+
             if relacao is None:
                 sem_vinculo_pac += 1
 
-            fichas[codigo_poste]["equipamentos_relacionados"].append({
+            fichas[codigo_poste][
+                "equipamentos_relacionados"
+            ].append({
                 "tipo": tipo,
                 "COD_ID": codigo_equip,
-                "segmento_id": relacao["segmento_id"] if relacao else None,
+                "segmento_id": (
+                    relacao["segmento_id"] if relacao else None
+                ),
                 "rede": relacao["rede"] if relacao else None,
                 "ponta": relacao["ponta"] if relacao else None,
                 "distancia_poste_m": round(distancia, 2),
                 "cadastro": cadastro,
-                "dados_tecnicos": tecnicos_por_codigo.get(codigo_equip, []),
+                "dados_tecnicos": tecnicos_por_codigo.get(
+                    codigo_equip, []
+                ),
             })
+
             associados += 1
 
-        print("    Associados:", associados,
-              "| Sem vinculo PAC:", sem_vinculo_pac,
-              "| Acima de 30 m:", fora_limite)
+        print(
+            "    Associados:", associados,
+            "| Sem vinculo PAC:", sem_vinculo_pac,
+            "| Acima de 30 m:", fora_limite
+        )
 
 
 def salvar_resultados(fichas, indices, municipio):
@@ -438,78 +658,221 @@ def salvar_resultados(fichas, indices, municipio):
     arquivo_saida = pasta / "postes.json.gz"
     arquivo_temporario = pasta / "postes.json.gz.tmp"
 
-    with gzip.open(arquivo_temporario, "wt", encoding="utf-8", compresslevel=6) as arquivo:
-        json.dump(pacote, arquivo, ensure_ascii=False, separators=(",", ":"))
+    with gzip.open(
+        arquivo_temporario,
+        "wt",
+        encoding="utf-8",
+        compresslevel=6
+    ) as arquivo:
+        json.dump(
+            pacote,
+            arquivo,
+            ensure_ascii=False,
+            separators=(",", ":")
+        )
 
+    # Substitui o pacote antigo somente após concluir a gravação.
     arquivo_temporario.replace(arquivo_saida)
+
     tamanho = arquivo_saida.stat().st_size / 1024 / 1024
+
     print(f"  PACOTE CONCLUIDO: {arquivo_saida}")
-    print(f"  Postes: {len(fichas)} | Tamanho: {tamanho:.2f} MB")
+    print(
+        f"  Postes: {len(fichas)} | Tamanho: {tamanho:.2f} MB"
+    )
 
 
 def main():
     print("=" * 65)
-    print("FIBERX - AUDITOR INTELIGENTE ANEEL")
+    print("FIBERX - AUDITOR INTELIGENTE ANEEL - CEARA V4")
     print("PROCESSAMENTO MUNICIPAL COM LEITURA SELETIVA DE CAMADAS")
+    print(
+        "REPROCESSAR EXISTENTES:",
+        REPROCESSAR_EXISTENTES
+    )
     print("=" * 65)
 
     try:
         localizar_gdb()
+
         municipios = carregar_municipios_disponiveis()
         nomes_municipios = carregar_nomes_municipios()
-        resumo = []
-        print("Municípios na fila:", len(municipios), flush=True)
 
-        for numero, municipio in enumerate(municipios, start=1):
+        resumo = []
+
+        print(
+            "Municípios na fila:",
+            len(municipios),
+            flush=True
+        )
+
+        for numero, municipio in enumerate(
+            municipios,
+            start=1
+        ):
             print("\n" + "=" * 60)
-            print(f"MUNICÍPIO {numero}/{len(municipios)}: {municipio}", flush=True)
+            print(
+                f"MUNICÍPIO {numero}/{len(municipios)}: {municipio}",
+                flush=True
+            )
+
             pasta_existente = SAIDA_BASE / municipio
             pacote_existente = pasta_existente / "postes.json.gz"
-            if municipio in {"2301307", "2309201"} and pacote_existente.exists():
-                print("Pacote já validado existe localmente. Preservando.")
-                resumo.append({"municipio": municipio, "status": "PRESERVADO"})
+
+            # Preserva todos os pacotes existentes por padrão.
+            # Inclui os municípios que já eram protegidos na versão anterior.
+            if (
+                pacote_existente.exists()
+                and not REPROCESSAR_EXISTENTES
+            ):
+                print("Pacote existente. Preservando.")
+
+                resumo.append({
+                    "municipio": municipio,
+                    "status": "PRESERVADO"
+                })
+
                 continue
+
+            if (
+                pacote_existente.exists()
+                and REPROCESSAR_EXISTENTES
+            ):
+                print(
+                    "Atualização autorizada. O pacote antigo só será "
+                    "substituído após a geração do novo."
+                )
 
             try:
                 postes = carregar_postes_municipio(municipio)
+
                 if postes.empty:
-                    resumo.append({"municipio": municipio, "postes": 0, "status": "SEM POSTES"})
+                    resumo.append({
+                        "municipio": municipio,
+                        "postes": 0,
+                        "status": "SEM POSTES"
+                    })
                     continue
 
-                equipamentos, tecnicos = carregar_equipamentos_tecnicos(postes, municipio)
-                mt, bt = carregar_redes_municipio(postes)
-                nome_municipio = nomes_municipios.get(municipio, municipio)
-                fichas, indices = montar_fichas(postes, mt, bt, municipio, nome_municipio)
-                associar_equipamentos(
-                    fichas, postes, mt, bt, equipamentos, tecnicos, municipio
+                equipamentos, tecnicos = (
+                    carregar_equipamentos_tecnicos(
+                        postes,
+                        municipio
+                    )
                 )
-                salvar_resultados(fichas, indices, municipio)
-                resumo.append({"municipio": municipio, "postes": len(fichas), "status": "OK"})
 
-                # Libera referências grandes antes de avançar ao próximo município.
-                del postes, equipamentos, tecnicos, mt, bt, fichas, indices
-                import gc
+                mt, bt = carregar_redes_municipio(postes)
+
+                nome_municipio = nomes_municipios.get(
+                    municipio,
+                    municipio
+                )
+
+                fichas, indices = montar_fichas(
+                    postes,
+                    mt,
+                    bt,
+                    municipio,
+                    nome_municipio
+                )
+
+                associar_equipamentos(
+                    fichas,
+                    postes,
+                    mt,
+                    bt,
+                    equipamentos,
+                    tecnicos,
+                    municipio
+                )
+
+                salvar_resultados(
+                    fichas,
+                    indices,
+                    municipio
+                )
+
+                resumo.append({
+                    "municipio": municipio,
+                    "postes": len(fichas),
+                    "status": "OK"
+                })
+
+                # Libera referências grandes antes do próximo município.
+                del postes
+                del equipamentos
+                del tecnicos
+                del mt
+                del bt
+                del fichas
+                del indices
+
                 gc.collect()
+
             except Exception as erro:
-                print(f"ERRO NO MUNICÍPIO {municipio}: {erro}", flush=True)
+                print(
+                    f"ERRO NO MUNICÍPIO {municipio}: {erro}",
+                    flush=True
+                )
+
                 traceback.print_exc()
-                resumo.append({"municipio": municipio, "status": f"ERRO: {erro}"})
 
-        SAIDA_BASE.mkdir(parents=True, exist_ok=True)
-        arquivo_resumo = SAIDA_BASE / "resumo_processamento_CE.json"
-        with open(arquivo_resumo, "w", encoding="utf-8") as arquivo:
-            json.dump(resumo, arquivo, ensure_ascii=False, indent=2)
+                resumo.append({
+                    "municipio": municipio,
+                    "status": f"ERRO: {erro}"
+                })
 
-        concluidos = sum(1 for item in resumo if item["status"] == "OK")
-        erros = [item for item in resumo if str(item.get("status", "")).startswith("ERRO")]
+        SAIDA_BASE.mkdir(
+            parents=True,
+            exist_ok=True
+        )
+
+        arquivo_resumo = (
+            SAIDA_BASE / "resumo_processamento_CE.json"
+        )
+
+        with open(
+            arquivo_resumo,
+            "w",
+            encoding="utf-8"
+        ) as arquivo:
+            json.dump(
+                resumo,
+                arquivo,
+                ensure_ascii=False,
+                indent=2
+            )
+
+        concluidos = sum(
+            1 for item in resumo
+            if item["status"] == "OK"
+        )
+
+        preservados = sum(
+            1 for item in resumo
+            if item["status"] == "PRESERVADO"
+        )
+
+        erros = [
+            item for item in resumo
+            if str(item.get("status", "")).startswith("ERRO")
+        ]
+
         print("\nPROCESSAMENTO ENCERRADO.")
-        print("Municípios processados com sucesso:", concluidos)
+        print(
+            "Municípios processados com sucesso:",
+            concluidos
+        )
+        print("Pacotes preservados:", preservados)
         print("Municípios com erro:", len(erros))
         print("Resumo:", arquivo_resumo)
+
         if erros:
             raise RuntimeError(
-                "Um ou mais municípios falharam. Consulte o resumo e o log acima."
+                "Um ou mais municípios falharam. "
+                "Consulte o resumo e o log acima."
             )
+
     except Exception:
         print("\nERRO GERAL NO PROCESSAMENTO:")
         traceback.print_exc()
