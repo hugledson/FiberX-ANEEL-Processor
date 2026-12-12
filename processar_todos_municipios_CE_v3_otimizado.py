@@ -66,6 +66,16 @@ def ler(camada, **opcoes):
     return pyogrio.read_dataframe(str(GDB), layer=camada, **opcoes)
 
 
+
+def exigir_campos(tabela, camada, campos):
+    ausentes = [campo for campo in campos if campo not in tabela.columns]
+    if ausentes:
+        raise RuntimeError(
+            f"A camada {camada} não contém os campos obrigatórios {ausentes}. "
+            f"Campos encontrados: {list(tabela.columns)}"
+        )
+
+
 def coordenada(geometria):
     if geometria is None or geometria.is_empty:
         return None
@@ -141,6 +151,7 @@ def carregar_postes_municipio(municipio):
     if postes.empty:
         print("Nenhum poste encontrado para o município.")
         return postes
+    exigir_campos(postes, "PONNOT", ["COD_ID", "MUN"])
     if "MUN" not in postes.columns:
         raise RuntimeError("A camada PONNOT não possui o campo MUN.")
     postes["MUN"] = normalizar_codigo(postes["MUN"])
@@ -201,6 +212,7 @@ def carregar_redes_municipio(postes):
 
     print("  Carregando rede MT...")
     mt = ler("SSDMT", bbox=bbox)
+    exigir_campos(mt, "SSDMT", ["COD_ID", "PN_CON_1", "PN_CON_2"])
     mt = mt[
         mt["PN_CON_1"].astype(str).isin(codigos)
         | mt["PN_CON_2"].astype(str).isin(codigos)
@@ -210,6 +222,7 @@ def carregar_redes_municipio(postes):
 
     print("  Carregando rede BT...")
     bt = ler("SSDBT", bbox=bbox)
+    exigir_campos(bt, "SSDBT", ["COD_ID", "PN_CON_1", "PN_CON_2"])
     bt = bt[
         bt["PN_CON_1"].astype(str).isin(codigos)
         | bt["PN_CON_2"].astype(str).isin(codigos)
@@ -488,9 +501,15 @@ def main():
             json.dump(resumo, arquivo, ensure_ascii=False, indent=2)
 
         concluidos = sum(1 for item in resumo if item["status"] == "OK")
+        erros = [item for item in resumo if str(item.get("status", "")).startswith("ERRO")]
         print("\nPROCESSAMENTO ENCERRADO.")
         print("Municípios processados com sucesso:", concluidos)
+        print("Municípios com erro:", len(erros))
         print("Resumo:", arquivo_resumo)
+        if erros:
+            raise RuntimeError(
+                "Um ou mais municípios falharam. Consulte o resumo e o log acima."
+            )
     except Exception:
         print("\nERRO GERAL NO PROCESSAMENTO:")
         traceback.print_exc()
