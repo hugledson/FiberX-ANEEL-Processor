@@ -8,7 +8,7 @@ on:
         default: "TODOS"
         required: true
       reprocessar:
-        description: "Reprocessar pacotes que ja existem no R2?"
+        description: "Forcar refazer TUDO, mesmo que a base nao tenha mudado? (normalmente deixe desmarcado: ele refaz sozinho o que ficou desatualizado)"
         type: boolean
         default: false
 
@@ -83,6 +83,22 @@ jobs:
           python -m pip install --upgrade pip
           pip install geopandas pyogrio scipy numpy pandas
 
+      - name: Consultar data da base no ArcGIS
+        run: |
+          curl -fsSL --retry 3 \
+            "https://www.arcgis.com/sharing/rest/content/items/${{ matrix.arcgis_item }}?f=json" \
+            -o /tmp/item.json
+          if [ "$(jq -r '.error // empty' /tmp/item.json)" != "" ]; then
+            echo "ERRO ao consultar o item no ArcGIS:"; cat /tmp/item.json; exit 1
+          fi
+          MOD_MS=$(jq -r '.modified // 0' /tmp/item.json)
+          EPOCH=$((MOD_MS / 1000))
+          ISO=$(date -u -d "@$EPOCH" +%Y-%m-%dT%H:%M:%SZ)
+          echo "Item: $(jq -r '.title' /tmp/item.json)"
+          echo "Base atualizada no ArcGIS em: $ISO"
+          echo "FONTE_MODIFICADA_EPOCH=$EPOCH" >> "$GITHUB_ENV"
+          echo "FONTE_ISO=$ISO" >> "$GITHUB_ENV"
+
       - name: Baixar base da distribuidora (ArcGIS)
         run: |
           mkdir -p entrada
@@ -110,22 +126,32 @@ jobs:
             -o /tmp/ibge_municipios.json
           echo "IBGE_ARQ=/tmp/ibge_municipios.json" >> "$GITHUB_ENV"
 
-      - name: Listar pacotes que ja existem no R2 (sem baixar)
+      - name: Listar pacotes do R2 que ja estao atualizados (sem baixar)
+        env:
+          TZ: UTC
+          REPROC: ${{ inputs.reprocessar }}
         run: |
           mkdir -p "$SAIDA_RAIZ"
+          # Pacote so conta como "atualizado" se foi gerado DEPOIS da
+          # ultima atualizacao da base no ArcGIS. Se a base mudou, o que
+          # for mais antigo e refeito automaticamente.
+          if [ "$REPROC" = "true" ]; then
+            export DESDE_EPOCH=0
+          else
+            export DESDE_EPOCH="$FONTE_MODIFICADA_EPOCH"
+          fi
           aws s3 ls "s3://$R2_BUCKET/$PREFIXO_R2/" --recursive \
             --endpoint-url "$R2_ENDPOINT" --region auto \
-            | awk '{print $4}' \
-            | sed -nE "s#^$PREFIXO_R2/([A-Z]{2})/([0-9]+)/postes\.json\.gz\$#\1/\2#p" \
-            > /tmp/existentes.txt || true
+            | python lista_existentes.py > /tmp/existentes.txt || true
           touch /tmp/existentes.txt
-          echo "Pacotes ja existentes no R2: $(wc -l < /tmp/existentes.txt)"
+          echo "Pacotes atualizados no R2: $(wc -l < /tmp/existentes.txt)"
           echo "EXISTENTES_ARQ=/tmp/existentes.txt" >> "$GITHUB_ENV"
 
       - name: Processar municipios
         env:
           SOMENTE_MUNICIPIO: ""
           REPROCESSAR_EXISTENTES: ${{ inputs.reprocessar && '1' || '0' }}
+          FONTE_ISO: ${{ env.FONTE_ISO }}
           MAX_MINUTOS: "320"
         run: |
           python processar_municipios.py
