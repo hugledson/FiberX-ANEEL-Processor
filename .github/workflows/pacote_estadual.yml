@@ -1,0 +1,98 @@
+name: FiberX - Auditoria e pacote unico por estado
+
+# Um único workflow serve a todas as UFs, em vez de repetir os mesmos
+# passos em cada publicar_<uf>_r2.yml (várias UFs nem têm um).
+on:
+  workflow_dispatch:
+    inputs:
+      ufs:
+        description: "UFs separadas por virgula (ex.: CE,PI) ou TODOS"
+        default: "TODOS"
+        required: true
+      destino:
+        description: "Onde gravar no R2: dados/UF/ ou UF/ (raiz)"
+        type: choice
+        options: [dados, raiz]
+        default: dados
+      forcar:
+        description: "Refazer mesmo sem mudanca nos arquivos?"
+        type: boolean
+        default: false
+  # Roda sozinho após uma publicação; UFs sem mudança são puladas.
+  workflow_run:
+    types: [completed]
+    workflows:
+      - "Publicar postes Alagoas no R2"
+      - "Publicar postes BA no R2"
+      - "Publicar postes CE no R2"
+      - "Publicar postes Paraiba no R2"
+      - "Publicar postes PE no R2"
+      - "Publicar postes Piaui no R2"
+      - "Publicar postes Rio Grande do Norte no R2"
+      - "Processar postes ANEEL - Santa Catarina CELESC"
+      - "Processar postes ANEEL - Acre"
+      - "Processar postes ANEEL - Amazonas"
+      - "Processar postes ANEEL - Amapa"
+      - "Processar e publicar postes ANEEL - Ceara"
+      - "Processar postes ANEEL - Rio Grande do Sul CEEE Equatorial"
+      - "Processar postes ANEEL - Distrito Federal"
+      - "Processar postes ANEEL - Enel SP"
+      - "Processar postes ANEEL - Espirito Santo"
+      - "Processar postes ANEEL - Goias"
+      - "Processar postes ANEEL - Maranhão"
+      - "Processar postes ANEEL - Minas Gerais"
+      - "Processar postes ANEEL - Mato Grosso do Sul"
+      - "Processar postes ANEEL - Mato Grosso"
+      - "Processar postes ANEEL - Para"
+      - "Processar postes ANEEL - Paraná COPEL"
+      - "Processar postes ANEEL - Rio Grande do Sul RGE"
+      - "Processar postes ANEEL - Rio de Janeiro"
+      - "Processar postes ANEEL - Rondonia"
+      - "Processar postes ANEEL - Roraima"
+      - "Processar postes ANEEL - Tocantins"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pacote-estadual
+
+jobs:
+  pacote:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - run: pip install "boto3>=1.36"
+
+      - name: Testar antes de publicar
+        run: python -m unittest tests/test_pacote_estadual.py
+
+      - name: Lista de municipios do IBGE
+        run: |
+          if curl -fsSL --compressed --retry 3 \
+              "https://servicodados.ibge.gov.br/api/v1/localidades/municipios" \
+              -o /tmp/ibge_municipios.json; then
+            echo "IBGE_ARQ=/tmp/ibge_municipios.json" >> "$GITHUB_ENV"
+          else
+            echo "::warning::IBGE indisponivel: nomes e municipios ausentes nao conferidos."
+          fi
+
+      - name: Auditar, empacotar e publicar no R2
+        env:
+          UFS: ${{ inputs.ufs || 'TODOS' }}
+          DESTINO: ${{ inputs.destino == 'raiz' && '/' || 'dados' }}
+          FORCAR: ${{ inputs.forcar && '1' || '0' }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+        run: python pacote_estadual.py

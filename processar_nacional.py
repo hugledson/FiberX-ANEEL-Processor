@@ -42,7 +42,7 @@ def localizar_geodatabases(pasta):
     )
 
 
-def processar_geodatabase(gdb, uf, destino, tamanho_bloco):
+def processar_geodatabase(gdb, uf, destino, tamanho_bloco, origem=None):
     print(f"\nProcessando: {gdb.name}")
 
     camadas = pyogrio.list_layers(str(gdb))
@@ -161,6 +161,13 @@ def processar_geodatabase(gdb, uf, destino, tamanho_bloco):
 
             del bloco
 
+        if origem is not None:
+            origem.append({
+                "geodatabase": gdb.name,
+                "registros_gdb": total,
+                "registros_lidos": inicio
+            })
+
         resultados = []
 
         for municipio, arquivo_temp in temporarios.items():
@@ -262,16 +269,38 @@ def main():
     print(f"Geodatabases encontradas: {len(geodatabases)}")
 
     todos_resultados = []
+    origem = []
 
     for gdb in geodatabases:
         resultado = processar_geodatabase(
             gdb,
             uf,
             destino,
-            args.bloco
+            args.bloco,
+            origem
         )
 
         todos_resultados.extend(resultado)
+
+    # Totais da GDB original, usados pela auditoria (pacote_estadual.py)
+    validos = sum(
+        r["postes"] for r in todos_resultados
+        if re.fullmatch(r"\d{7}", r["municipio"])
+    )
+    total_gdb = sum(o["registros_gdb"] for o in origem)
+    # Sem resultados a pasta não é criada: os workflows dependem disso
+    if todos_resultados:
+        (destino / uf).mkdir(parents=True, exist_ok=True)
+        (destino / uf / "origem_gdb.json").write_text(
+            json.dumps({
+                "uf": uf,
+                "total_registros_gdb": total_gdb,
+                "sem_municipio_valido":
+                    sum(o["registros_lidos"] for o in origem) - validos,
+                "geodatabases": origem
+            }, indent=2, ensure_ascii=False),
+            encoding="utf-8"
+        )
 
     indice = destino / "municipios.json"
 
