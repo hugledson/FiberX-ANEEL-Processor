@@ -127,6 +127,9 @@ def gerar(cliente, bucket, prefixo, nomes, simular=False, ufs=None):
         indice = montar_indice(
             uf, por_uf[uf], nomes_uf, prefixo, anterior,
             None if simular else contar)
+        if not indice["arquivos"] and atual is not None:
+            print(f"{chave}: nenhum pacote; índice atual mantido")
+            continue
         print(f"{chave}: {len(indice['arquivos'])} municípios"
               + (" (sem alteração)" if indice == anterior else ""))
 

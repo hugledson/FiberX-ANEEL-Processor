@@ -41,7 +41,7 @@ jobs:
           R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
           R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
         run: |
-          curl -fL --retry 3 \
+          curl -fL --compressed --retry 5 --retry-all-errors \
             "https://servicodados.ibge.gov.br/api/v1/localidades/municipios" \
             -o /tmp/ibge_municipios.json
           IBGE_ARQ=/tmp/ibge_municipios.json python gerar_indices.py

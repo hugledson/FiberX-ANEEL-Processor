@@ -48,6 +48,12 @@ class Testes(unittest.TestCase):
         gerar_indices.gerar(self.r2, "b", "AUDITOR", {})
         self.assertEqual(self.r2.objetos, depois)
 
+    def test_uf_sem_pacote_mantem_indice(self):
+        antigo = b'{"uf": "SP", "arquivos": [{"municipio": "3550308"}]}'
+        self.r2.objetos["AUDITOR/SP/municipios.json"] = antigo
+        gerar_indices.gerar(self.r2, "b", "AUDITOR", {})
+        self.assertEqual(self.r2.objetos["AUDITOR/SP/municipios.json"], antigo)
+
 
 if __name__ == "__main__":
     unittest.main()
