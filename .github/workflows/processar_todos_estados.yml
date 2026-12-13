@@ -3,8 +3,8 @@ name: FiberX Auditor ANEEL - Brasil (todas as distribuidoras)
 on:
   workflow_dispatch:
     inputs:
-      ufs:
-        description: "UFs (ex.: PR,SC,RS) ou TODOS para o pais inteiro"
+      distribuidoras:
+        description: "Codigos ANEEL separados por virgula (ex.: 2866,5697) ou TODOS"
         default: "TODOS"
         required: true
       reprocessar:
@@ -23,30 +23,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Montar matriz a partir do distribuidoras.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Achar a base MAIS RECENTE de cada distribuidora no ArcGIS
         id: montar
         env:
-          UFS: ${{ inputs.ufs }}
-        run: |
-          MATRIZ=$(jq -c --arg ufs "$UFS" '
-            [ .[]
-              | select(.ativo == true)
-              | . as $d
-              | select(
-                  ($ufs | ascii_upcase | gsub(" "; "")) == "TODOS"
-                  or (($ufs | split(",") | map(gsub(" "; "") | ascii_upcase)) as $pedidas
-                      | any($d.ufs[]; . as $u | $pedidas | index($u) != null))
-                )
-              | {id, distribuidora, arcgis_item}
-            ]' distribuidoras.json)
-          QTD=$(echo "$MATRIZ" | jq 'length')
-          echo "Distribuidoras selecionadas: $QTD"
-          echo "$MATRIZ" | jq -r '.[].id'
-          if [ "$QTD" = "0" ]; then
-            echo "ERRO: nenhuma distribuidora ativa para as UFs informadas."
-            exit 1
-          fi
-          echo "matriz=$MATRIZ" >> "$GITHUB_OUTPUT"
+          FILTRO: ${{ inputs.distribuidoras }}
+        run: python resolver_bases.py
 
   processar:
     needs: preparar
