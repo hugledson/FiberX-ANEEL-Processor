@@ -20,7 +20,7 @@ inicio, linhas = 1, []
 while inicio > 0:
     params = urllib.parse.urlencode({
         "q": q, "num": 100, "start": inicio, "f": "json",
-        "sortField": "title",
+        "sortField": "modified", "sortOrder": "desc",
     })
     url = f"https://www.arcgis.com/sharing/rest/search?{params}"
     with urllib.request.urlopen(url, timeout=60) as r:
@@ -32,7 +32,7 @@ while inicio > 0:
             "tipo": item.get("type"),
             "dono": item.get("owner"),
             "tamanho_mb": round((item.get("size") or 0) / 1024 / 1024, 1),
-            "atualizado": item.get("modified"),
+            "atualizado": __import__("datetime").datetime.utcfromtimestamp((item.get("modified") or 0)/1000).strftime("%Y-%m-%d"),
         })
     inicio = dados.get("nextStart", -1)
 
@@ -43,4 +43,4 @@ with open("descobertas_arcgis.csv", "w", newline="", encoding="utf-8") as f:
 
 print(f"{len(linhas)} itens encontrados para a busca: {q}")
 for l in linhas[:60]:
-    print(l["id"], "|", l["tipo"], "|", l["dono"], "|", l["titulo"], "|", l["tamanho_mb"], "MB")
+    print(l["id"], "|", l["tipo"], "|", l["dono"], "|", l["titulo"], "|", l["tamanho_mb"], "MB |", l["atualizado"])

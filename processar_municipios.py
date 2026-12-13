@@ -692,6 +692,7 @@ def salvar_resultados(fichas, indices, municipio):
         "versao": 1,
         "uf": uf_do_municipio(municipio),
         "distribuidora": DISTRIBUIDORA,
+        "base_atualizada_em": os.environ.get("FONTE_ISO", ""),
         "municipio": municipio,
         "total_postes": len(fichas),
         "postes": fichas,
