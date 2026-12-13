@@ -1,0 +1,32 @@
+name: Descobrir bases da BDGD no ArcGIS
+
+on:
+  workflow_dispatch:
+    inputs:
+      busca:
+        description: "Texto da busca no ArcGIS"
+        default: "BDGD"
+      dono:
+        description: "Conta dona dos itens (opcional)"
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  descobrir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Buscar
+        env:
+          QUERY: ${{ inputs.busca }}
+          OWNER: ${{ inputs.dono }}
+        run: python descobrir_distribuidoras.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: descobertas-arcgis
+          path: descobertas_arcgis.csv

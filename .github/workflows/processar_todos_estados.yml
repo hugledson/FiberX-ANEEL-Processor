@@ -1,0 +1,154 @@
+name: FiberX Auditor ANEEL - Brasil (todas as distribuidoras)
+
+on:
+  workflow_dispatch:
+    inputs:
+      ufs:
+        description: "UFs (ex.: PR,SC,RS) ou TODOS para o pais inteiro"
+        default: "TODOS"
+        required: true
+      reprocessar:
+        description: "Reprocessar pacotes que ja existem no R2?"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    outputs:
+      matriz: ${{ steps.montar.outputs.matriz }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Montar matriz a partir do distribuidoras.json
+        id: montar
+        env:
+          UFS: ${{ inputs.ufs }}
+        run: |
+          MATRIZ=$(jq -c --arg ufs "$UFS" '
+            [ .[]
+              | select(.ativo == true)
+              | . as $d
+              | select(
+                  ($ufs | ascii_upcase | gsub(" "; "")) == "TODOS"
+                  or (($ufs | split(",") | map(gsub(" "; "") | ascii_upcase)) as $pedidas
+                      | any($d.ufs[]; . as $u | $pedidas | index($u) != null))
+                )
+              | {id, distribuidora, arcgis_item}
+            ]' distribuidoras.json)
+          QTD=$(echo "$MATRIZ" | jq 'length')
+          echo "Distribuidoras selecionadas: $QTD"
+          echo "$MATRIZ" | jq -r '.[].id'
+          if [ "$QTD" = "0" ]; then
+            echo "ERRO: nenhuma distribuidora ativa para as UFs informadas."
+            exit 1
+          fi
+          echo "matriz=$MATRIZ" >> "$GITHUB_OUTPUT"
+
+  processar:
+    needs: preparar
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    name: ${{ matrix.id }}
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        include: ${{ fromJson(needs.preparar.outputs.matriz) }}
+
+    env:
+      DISTRIBUIDORA: ${{ matrix.distribuidora }}
+      SAIDA_RAIZ: saida
+      PREFIXO_R2: AUDITOR
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          pip install geopandas pyogrio scipy numpy pandas
+
+      - name: Baixar base da distribuidora (ArcGIS)
+        run: |
+          mkdir -p entrada
+          curl -fL --retry 3 \
+            "https://www.arcgis.com/sharing/rest/content/items/${{ matrix.arcgis_item }}/data" \
+            -o /tmp/base.zip
+          unzip -q /tmp/base.zip -d entrada
+          rm /tmp/base.zip
+
+      - name: Localizar Geodatabase
+        run: |
+          GDB=$(find entrada -type d -name "*.gdb" -print -quit)
+          if [ -z "$GDB" ]; then
+            echo "ERRO: Nenhuma Geodatabase foi encontrada."
+            exit 1
+          fi
+          echo "Geodatabase encontrada: $GDB"
+          echo "GDB_PATH=$GDB" >> "$GITHUB_ENV"
+          GDB_PATH="$GDB" python -c "import os, pyogrio; print(pyogrio.list_layers(os.environ['GDB_PATH']))"
+
+      - name: Lista de municipios do IBGE (pais inteiro)
+        run: |
+          curl -fL --retry 3 \
+            "https://servicodados.ibge.gov.br/api/v1/localidades/municipios" \
+            -o /tmp/ibge_municipios.json
+          echo "IBGE_ARQ=/tmp/ibge_municipios.json" >> "$GITHUB_ENV"
+
+      - name: Listar pacotes que ja existem no R2 (sem baixar)
+        run: |
+          mkdir -p "$SAIDA_RAIZ"
+          aws s3 ls "s3://$R2_BUCKET/$PREFIXO_R2/" --recursive \
+            --endpoint-url "$R2_ENDPOINT" --region auto \
+            | awk '{print $4}' \
+            | sed -nE "s#^$PREFIXO_R2/([A-Z]{2})/([0-9]+)/postes\.json\.gz\$#\1/\2#p" \
+            > /tmp/existentes.txt || true
+          touch /tmp/existentes.txt
+          echo "Pacotes ja existentes no R2: $(wc -l < /tmp/existentes.txt)"
+          echo "EXISTENTES_ARQ=/tmp/existentes.txt" >> "$GITHUB_ENV"
+
+      - name: Processar municipios
+        env:
+          SOMENTE_MUNICIPIO: ""
+          REPROCESSAR_EXISTENTES: ${{ inputs.reprocessar && '1' || '0' }}
+          MAX_MINUTOS: "320"
+        run: |
+          python processar_municipios.py
+
+      - name: Enviar pacotes e indices para o R2
+        if: always()
+        run: |
+          aws s3 sync "$SAIDA_RAIZ/" "s3://$R2_BUCKET/$PREFIXO_R2/" \
+            --exclude "*" \
+            --include "*/municipios.json" \
+            --include "*/*/postes.json.gz" \
+            --endpoint-url "$R2_ENDPOINT" --region auto
+
+      - name: Conferir resumo
+        if: always()
+        run: |
+          echo "Pacotes gerados nesta execucao: $(find "$SAIDA_RAIZ" -mindepth 3 -maxdepth 3 -name postes.json.gz | wc -l)"
+          cat "$SAIDA_RAIZ"/_resumos/*.json 2>/dev/null | head -c 4000 || echo "Resumo nao gerado."
+
+      - name: Guardar resumo como artefato
+        if: always() && hashFiles('saida/_resumos/*.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: resumo-${{ matrix.id }}
+          path: saida/_resumos/*.json
+          retention-days: 30
