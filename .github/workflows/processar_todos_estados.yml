@@ -12,9 +12,22 @@ on:
         description: "Forcar refazer TUDO, mesmo que a base nao tenha mudado?"
         type: boolean
         default: false
+      municipio:
+        description: "Opcional: so este codigo IBGE (para teste)"
+        default: ""
+        required: false
+      permitir_reducao:
+        description: "Aceitar base nova com menos da metade dos postes?"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
+
+# "bash" explicito liga o pipefail: falha no meio de um pipe para o job
+defaults:
+  run:
+    shell: bash
 
 jobs:
   preparar:
@@ -67,7 +80,7 @@ jobs:
       - name: Instalar dependencias
         run: |
           python -m pip install --upgrade pip
-          pip install geopandas pyogrio scipy numpy pandas
+          pip install geopandas pyogrio scipy numpy pandas "boto3>=1.36"
 
       - name: Consultar data da base no ArcGIS
         run: |
@@ -114,52 +127,24 @@ jobs:
             -o /tmp/ibge_municipios.json
           echo "IBGE_ARQ=/tmp/ibge_municipios.json" >> "$GITHUB_ENV"
 
-      - name: Listar pacotes existentes no R2
-        env:
-          TZ: UTC
-          REPROC: ${{ inputs.reprocessar }}
+      - name: Ver o que ja esta atualizado no R2
         run: |
-          mkdir -p "$SAIDA_RAIZ"
-          touch /tmp/pacotes.txt
-
-          if [ "$REPROC" = "true" ]; then
-            export DESDE_EPOCH=0
-          else
-            export DESDE_EPOCH="$FONTE_MODIFICADA_EPOCH"
-          fi
-
-          export PACOTES_ARQ=/tmp/pacotes.txt
-
-          aws s3 ls "s3://$R2_BUCKET/$PREFIXO_R2/" --recursive \
-            --endpoint-url "$R2_ENDPOINT" --region auto \
-            | python lista_existentes.py > /tmp/existentes.txt || true
-
-          touch /tmp/existentes.txt
-          touch /tmp/pacotes.txt
-
-          echo "Pacotes atualizados: $(wc -l < /tmp/existentes.txt)"
-          echo "Pacotes encontrados no R2: $(wc -l < /tmp/pacotes.txt)"
-
           echo "EXISTENTES_ARQ=/tmp/existentes.txt" >> "$GITHUB_ENV"
-          echo "PACOTES_ARQ=/tmp/pacotes.txt" >> "$GITHUB_ENV"
+          EXISTENTES_ARQ=/tmp/existentes.txt python lista_existentes.py
 
       - name: Processar municipios
         env:
-          SOMENTE_MUNICIPIO: ""
+          SOMENTE_MUNICIPIO: ${{ inputs.municipio }}
           REPROCESSAR_EXISTENTES: ${{ inputs.reprocessar && '1' || '0' }}
-          FONTE_ISO: ${{ env.FONTE_ISO }}
           MAX_MINUTOS: "320"
         run: |
           python processar_municipios.py
 
-      - name: Enviar pacotes e indices para o R2
-        if: always()
-        run: |
-          aws s3 sync "$SAIDA_RAIZ/" "s3://$R2_BUCKET/$PREFIXO_R2/" \
-            --exclude "*" \
-            --include "*/municipios.json" \
-            --include "*/*/postes.json.gz" \
-            --endpoint-url "$R2_ENDPOINT" --region auto
+      - name: Validar e publicar os pacotes no R2
+        if: ${{ !cancelled() }}
+        env:
+          PERMITIR_REDUCAO: ${{ inputs.permitir_reducao && '1' || '0' }}
+        run: python publicar_pacotes.py
 
       - name: Conferir resumo
         if: always()
@@ -174,3 +159,34 @@ jobs:
           name: resumo-${{ matrix.id }}
           path: saida/_resumos/*.json
           retention-days: 30
+
+  # Um unico job escreve os indices, depois de todas as distribuidoras
+  indices:
+    needs: processar
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    concurrency:
+      group: auditor-indices
+    env:
+      PREFIXO_R2: AUDITOR
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - run: pip install "boto3>=1.36"
+
+      - name: Gerar AUDITOR/UF/municipios.json
+        run: |
+          curl -fL --retry 3 \
+            "https://servicodados.ibge.gov.br/api/v1/localidades/municipios" \
+            -o /tmp/ibge_municipios.json
+          IBGE_ARQ=/tmp/ibge_municipios.json python gerar_indices.py

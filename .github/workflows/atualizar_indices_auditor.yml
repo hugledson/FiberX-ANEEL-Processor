@@ -1,0 +1,42 @@
+name: FiberX Auditor ANEEL - Atualizar indices (sem processar)
+
+on:
+  workflow_dispatch:
+    inputs:
+      simular:
+        description: "Somente mostrar o resultado, sem gravar"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  indices:
+    runs-on: ubuntu-latest
+    concurrency:
+      group: auditor-indices
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - run: pip install "boto3>=1.36"
+
+      - name: Gerar AUDITOR/UF/municipios.json
+        env:
+          SIMULAR: ${{ inputs.simular && '1' || '0' }}
+          PREFIXO_R2: AUDITOR
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+        run: |
+          curl -fL --retry 3 \
+            "https://servicodados.ibge.gov.br/api/v1/localidades/municipios" \
+            -o /tmp/ibge_municipios.json
+          IBGE_ARQ=/tmp/ibge_municipios.json python gerar_indices.py
