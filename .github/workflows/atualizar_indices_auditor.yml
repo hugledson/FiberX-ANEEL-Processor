@@ -3,6 +3,10 @@ name: FiberX Auditor ANEEL - Atualizar indices (sem processar)
 on:
   workflow_dispatch:
     inputs:
+      ufs:
+        description: "UFs separadas por virgula (ex.: SC) ou TODOS"
+        default: "TODOS"
+        required: true
       simular:
         description: "Somente mostrar o resultado, sem gravar"
         type: boolean
@@ -28,6 +32,7 @@ jobs:
 
       - name: Gerar AUDITOR/UF/municipios.json
         env:
+          UFS: ${{ inputs.ufs }}
           SIMULAR: ${{ inputs.simular && '1' || '0' }}
           PREFIXO_R2: AUDITOR
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
