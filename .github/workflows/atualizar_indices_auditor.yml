@@ -3,6 +3,10 @@ name: FiberX Auditor ANEEL - Atualizar indices (sem processar)
 on:
   workflow_dispatch:
     inputs:
+      ufs:
+        description: "UFs separadas por virgula (ex.: SC) ou TODOS"
+        default: "TODOS"
+        required: true
       simular:
         description: "Somente mostrar o resultado, sem gravar"
         type: boolean
@@ -28,6 +32,7 @@ jobs:
 
       - name: Gerar AUDITOR/UF/municipios.json
         env:
+          UFS: ${{ inputs.ufs }}
           SIMULAR: ${{ inputs.simular && '1' || '0' }}
           PREFIXO_R2: AUDITOR
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
@@ -36,7 +41,7 @@ jobs:
           R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
           R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
         run: |
-          curl -fL --retry 3 \
+          curl -fL --compressed --retry 5 --retry-all-errors \
             "https://servicodados.ibge.gov.br/api/v1/localidades/municipios" \
             -o /tmp/ibge_municipios.json
           IBGE_ARQ=/tmp/ibge_municipios.json python gerar_indices.py
