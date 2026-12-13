@@ -64,7 +64,13 @@ def montar_indice(uf, pacotes, nomes, prefixo, anterior=None, contar=None):
             "hash": marca,
         }
 
-    arquivos = [itens[codigo] for codigo in sorted(itens)]
+    # Mantém a ordem do índice atual (o do CE é por nome); novos vão ao fim
+    ordem = [
+        i.get("municipio") for i in anterior.get("arquivos", [])
+        if antigos and isinstance(i, dict) and i.get("municipio") in itens
+    ]
+    ordem += sorted(set(itens) - set(ordem))
+    arquivos = [itens[codigo] for codigo in dict.fromkeys(ordem)]
     if arquivos == anterior.get("arquivos"):
         return anterior
     return {
