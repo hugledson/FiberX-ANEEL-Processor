@@ -126,14 +126,14 @@ def main():
 
     solicitados = os.environ.get(
         "ESTADOS",
-        "PR"
+        "CE,PR"
     ).upper()
 
-    estados = [
+    estados = list(dict.fromkeys(
         uf.strip()
         for uf in solicitados.split(",")
         if uf.strip()
-    ]
+    ))
 
     if not estados:
         raise RuntimeError(
