@@ -1,59 +1,83 @@
-
 """
-Identifica todos os pacotes de municípios existentes no R2.
+Grava em EXISTENTES_ARQ ('UF/IBGE' por linha) os municípios cujo pacote no R2
+já contém a DISTRIBUIDORA atual na base FONTE_ISO ou mais nova. Só esses são
+pulados pelo processador.
 
-PACOTES_ARQ: recebe a lista completa de pacotes encontrados.
-Saída padrão: recebe apenas pacotes atualizados, para evitar reprocessamento.
+Se o R2 não puder ser consultado, o script falha em vez de assumir que não
+há nada publicado.
 """
-import calendar
+import json
 import os
 import re
-import sys
-import time
+import zlib
+from concurrent.futures import ThreadPoolExecutor
 
-desde = int(float(os.environ.get("DESDE_EPOCH", "0") or 0))
-prefixo = os.environ.get("PREFIXO_R2", "AUDITOR")
+import r2
 
-padrao = re.compile(
-    rf"^{re.escape(prefixo)}/([A-Z]{{2}})/(\d+)/postes\.json\.gz$"
-)
 
-arquivo_pacotes = os.environ.get("PACOTES_ARQ")
-pacotes = set()
-atualizados = set()
+def fontes_publicadas(cliente, bucket, chave):
+    metadados = cliente.head_object(Bucket=bucket, Key=chave).get(
+        "Metadata", {}
+    )
+    if "fontes" in metadados:
+        return json.loads(metadados["fontes"])
 
-for linha in sys.stdin:
-    partes = linha.split()
+    # Pacote publicado antes desta versão: lê só o começo do GZIP
+    inicio = cliente.get_object(
+        Bucket=bucket, Key=chave, Range="bytes=0-8191"
+    )["Body"].read()
+    return fontes_do_cabecalho(inicio)
 
-    if len(partes) < 4:
-        continue
 
-    data, hora, _, chave = partes[0], partes[1], partes[2], partes[3]
-    achou = padrao.match(chave)
-
-    if not achou:
-        continue
-
-    uf = achou.group(1)
-    municipio = achou.group(2)
-    codigo = f"{uf}/{municipio}"
-
-    pacotes.add(codigo)
-
+def fontes_do_cabecalho(inicio):
     try:
-        quando = calendar.timegm(
-            time.strptime(f"{data} {hora}", "%Y-%m-%d %H:%M:%S")
-        )
-    except ValueError:
-        quando = 0
+        texto = zlib.decompressobj(wbits=31).decompress(inicio)
+    except zlib.error:
+        return {}
+    cabecalho = texto.decode("utf-8", "ignore").split('"postes":', 1)[0]
 
-    if quando >= desde:
-        atualizados.add(codigo)
+    def campo(nome):
+        achou = re.search(rf'"{nome}":\s*("(?:[^"\\]|\\.)*")', cabecalho)
+        return json.loads(achou.group(1)) if achou else ""
 
-if arquivo_pacotes:
-    with open(arquivo_pacotes, "w", encoding="utf-8") as arquivo:
-        for codigo in sorted(pacotes):
-            arquivo.write(codigo + "\n")
+    nome = campo("distribuidora")
+    return {nome: campo("base_atualizada_em")} if nome else {}
 
-for codigo in sorted(atualizados):
-    print(codigo)
+
+def esta_atualizado(fontes, distribuidora, fonte_iso):
+    base = fontes.get(distribuidora, "")
+    # datas ISO no mesmo formato podem ser comparadas como texto
+    return bool(base) and base >= fonte_iso
+
+
+def main():
+    distribuidora = os.environ["DISTRIBUIDORA"].strip()
+    fonte_iso = os.environ["FONTE_ISO"]
+    prefixo = os.environ.get("PREFIXO_R2", "AUDITOR")
+    destino = os.environ["EXISTENTES_ARQ"]
+    cliente, bucket = r2.cliente_e_bucket()
+
+    pacotes = [
+        (f"{uf}/{municipio}", objeto["Key"])
+        for uf, municipio, objeto in r2.listar_pacotes(cliente, bucket, prefixo)
+    ]
+
+    with ThreadPoolExecutor(max_workers=8) as executor:
+        fontes = list(executor.map(
+            lambda item: fontes_publicadas(cliente, bucket, item[1]), pacotes
+        ))
+
+    atualizados = sorted(
+        codigo for (codigo, _), publicadas in zip(pacotes, fontes)
+        if esta_atualizado(publicadas, distribuidora, fonte_iso)
+    )
+
+    with open(destino, "w", encoding="utf-8") as arquivo:
+        arquivo.writelines(codigo + "\n" for codigo in atualizados)
+
+    print(f"Pacotes no R2: {len(pacotes)}")
+    print(f"Já atualizados para {distribuidora}: {len(atualizados)}")
+
+
+if __name__ == "__main__":
+    main()
