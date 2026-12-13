@@ -180,31 +180,6 @@ def carregar_nomes_municipios():
     return nomes
 
 
-def gravar_indices_por_uf(nomes, municipios_processados):
-    """Cria <UF>/municipios.json (lista completa da UF, formato antigo)."""
-    ufs = {uf_do_municipio(m) for m in municipios_processados}
-    for uf in sorted(ufs):
-        if uf == "XX":
-            continue
-        arquivos = [
-            {"municipio": codigo, "nome": nome}
-            for codigo, nome in sorted(nomes.items())
-            if UF_POR_CODIGO.get(codigo[:2]) == uf
-        ]
-        if not arquivos:
-            continue
-        pasta = SAIDA_RAIZ / uf
-        pasta.mkdir(parents=True, exist_ok=True)
-        (pasta / "municipios.json").write_text(
-            json.dumps(
-                {"uf": uf, "arquivos": arquivos},
-                ensure_ascii=False,
-                indent=2
-            ),
-            encoding="utf-8"
-        )
-
-
 def localizar_gdb():
     global GDB
 
@@ -889,14 +864,6 @@ def main():
                     "municipio": municipio,
                     "status": f"ERRO: {erro}"
                 })
-
-        gravar_indices_por_uf(
-            nomes_municipios,
-            [
-                item["municipio"] for item in resumo
-                if item.get("status") == "OK"
-            ]
-        )
 
         pasta_resumo = SAIDA_RAIZ / "_resumos"
         pasta_resumo.mkdir(parents=True, exist_ok=True)
