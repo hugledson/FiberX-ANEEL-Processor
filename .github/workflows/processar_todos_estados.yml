@@ -1,3 +1,4 @@
+
 name: FiberX Auditor ANEEL - Brasil (todas as distribuidoras)
 
 on:
@@ -8,7 +9,7 @@ on:
         default: "TODOS"
         required: true
       reprocessar:
-        description: "Forcar refazer TUDO, mesmo que a base nao tenha mudado? (normalmente deixe desmarcado: ele refaz sozinho o que ficou desatualizado)"
+        description: "Forcar refazer TUDO, mesmo que a base nao tenha mudado?"
         type: boolean
         default: false
 
@@ -74,7 +75,9 @@ jobs:
             "https://www.arcgis.com/sharing/rest/content/items/${{ matrix.arcgis_item }}?f=json" \
             -o /tmp/item.json
           if [ "$(jq -r '.error // empty' /tmp/item.json)" != "" ]; then
-            echo "ERRO ao consultar o item no ArcGIS:"; cat /tmp/item.json; exit 1
+            echo "ERRO ao consultar o item no ArcGIS:"
+            cat /tmp/item.json
+            exit 1
           fi
           MOD_MS=$(jq -r '.modified // 0' /tmp/item.json)
           EPOCH=$((MOD_MS / 1000))
@@ -104,33 +107,41 @@ jobs:
           echo "GDB_PATH=$GDB" >> "$GITHUB_ENV"
           GDB_PATH="$GDB" python -c "import os, pyogrio; print(pyogrio.list_layers(os.environ['GDB_PATH']))"
 
-      - name: Lista de municipios do IBGE (pais inteiro)
+      - name: Lista de municipios do IBGE
         run: |
           curl -fL --retry 3 \
             "https://servicodados.ibge.gov.br/api/v1/localidades/municipios" \
             -o /tmp/ibge_municipios.json
           echo "IBGE_ARQ=/tmp/ibge_municipios.json" >> "$GITHUB_ENV"
 
-      - name: Listar pacotes do R2 que ja estao atualizados (sem baixar)
+      - name: Listar pacotes existentes no R2
         env:
           TZ: UTC
           REPROC: ${{ inputs.reprocessar }}
         run: |
           mkdir -p "$SAIDA_RAIZ"
-          # Pacote so conta como "atualizado" se foi gerado DEPOIS da
-          # ultima atualizacao da base no ArcGIS. Se a base mudou, o que
-          # for mais antigo e refeito automaticamente.
+          touch /tmp/pacotes.txt
+
           if [ "$REPROC" = "true" ]; then
             export DESDE_EPOCH=0
           else
             export DESDE_EPOCH="$FONTE_MODIFICADA_EPOCH"
           fi
+
+          export PACOTES_ARQ=/tmp/pacotes.txt
+
           aws s3 ls "s3://$R2_BUCKET/$PREFIXO_R2/" --recursive \
             --endpoint-url "$R2_ENDPOINT" --region auto \
             | python lista_existentes.py > /tmp/existentes.txt || true
+
           touch /tmp/existentes.txt
-          echo "Pacotes atualizados no R2: $(wc -l < /tmp/existentes.txt)"
+          touch /tmp/pacotes.txt
+
+          echo "Pacotes atualizados: $(wc -l < /tmp/existentes.txt)"
+          echo "Pacotes encontrados no R2: $(wc -l < /tmp/pacotes.txt)"
+
           echo "EXISTENTES_ARQ=/tmp/existentes.txt" >> "$GITHUB_ENV"
+          echo "PACOTES_ARQ=/tmp/pacotes.txt" >> "$GITHUB_ENV"
 
       - name: Processar municipios
         env:
