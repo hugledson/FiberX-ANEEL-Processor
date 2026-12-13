@@ -1,23 +1,587 @@
 [
   {
-    "id": "COPEL_DIS",
-    "distribuidora": "COPEL-DIS",
-    "ufs": ["PR"],
-    "arcgis_item": "5b9890585186452c8e78dfac89bf9519",
+    "codigo": 7019,
+    "nome": "Amazonas_Energia",
     "ativo": true
   },
   {
-    "id": "EXEMPLO_1",
-    "distribuidora": "PREENCHER (ex.: CELESC-DIS)",
-    "ufs": ["SC"],
-    "arcgis_item": "PREENCHER_ID_DO_ITEM_NO_ARCGIS",
-    "ativo": false
+    "codigo": 11825,
+    "nome": "Castro-Dis",
+    "ativo": true
   },
   {
-    "id": "EXEMPLO_2",
-    "distribuidora": "PREENCHER (distribuidora que atende mais de um estado)",
-    "ufs": ["MT", "MS"],
-    "arcgis_item": "PREENCHER_ID_DO_ITEM_NO_ARCGIS",
-    "ativo": false
+    "codigo": 31,
+    "nome": "CEA_Equatorial",
+    "ativo": true
+  },
+  {
+    "codigo": 5381,
+    "nome": "Cedrap",
+    "ativo": true
+  },
+  {
+    "codigo": 5366,
+    "nome": "Cedri",
+    "ativo": true
+  },
+  {
+    "codigo": 5707,
+    "nome": "CEEE_Equatorial",
+    "ativo": true
+  },
+  {
+    "codigo": 5356,
+    "nome": "Cegero",
+    "ativo": true
+  },
+  {
+    "codigo": 5372,
+    "nome": "Cejama",
+    "ativo": true
+  },
+  {
+    "codigo": 6896,
+    "nome": "Cejama",
+    "ativo": false,
+    "obs": "desativada: a base mais recente publicada e de 2017-12-31"
+  },
+  {
+    "codigo": 5697,
+    "nome": "Celesc-Dis",
+    "ativo": true
+  },
+  {
+    "codigo": 5343,
+    "nome": "Celetro",
+    "ativo": true
+  },
+  {
+    "codigo": 4950,
+    "nome": "Cemig-D",
+    "ativo": true
+  },
+  {
+    "codigo": 7467,
+    "nome": "Cemirim",
+    "ativo": true
+  },
+  {
+    "codigo": 5367,
+    "nome": "Ceprag",
+    "ativo": true
+  },
+  {
+    "codigo": 6897,
+    "nome": "Ceraca",
+    "ativo": true
+  },
+  {
+    "codigo": 4248,
+    "nome": "Ceral-Dis",
+    "ativo": true
+  },
+  {
+    "codigo": 5351,
+    "nome": "Ceral_Anitapolis",
+    "ativo": true
+  },
+  {
+    "codigo": 6603,
+    "nome": "Ceral_Araruama",
+    "ativo": true
+  },
+  {
+    "codigo": 6898,
+    "nome": "Cerbranorte",
+    "ativo": true
+  },
+  {
+    "codigo": 5279,
+    "nome": "Cerci",
+    "ativo": false,
+    "obs": "desativada: a base mais recente publicada e de 2023-12-31"
+  },
+  {
+    "codigo": 5377,
+    "nome": "Cercos",
+    "ativo": true
+  },
+  {
+    "codigo": 5352,
+    "nome": "Cerej",
+    "ativo": true
+  },
+  {
+    "codigo": 5274,
+    "nome": "Ceres",
+    "ativo": false,
+    "obs": "desativada: a base mais recente publicada e de 2023-12-31"
+  },
+  {
+    "codigo": 504,
+    "nome": "Cerfox",
+    "ativo": true
+  },
+  {
+    "codigo": 5353,
+    "nome": "Cergal",
+    "ativo": true
+  },
+  {
+    "codigo": 5355,
+    "nome": "Cergapa",
+    "ativo": true
+  },
+  {
+    "codigo": 5363,
+    "nome": "Cergral",
+    "ativo": true
+  },
+  {
+    "codigo": 2763,
+    "nome": "Ceriluz",
+    "ativo": true
+  },
+  {
+    "codigo": 5386,
+    "nome": "Cerim",
+    "ativo": true
+  },
+  {
+    "codigo": 5378,
+    "nome": "Ceripa",
+    "ativo": true
+  },
+  {
+    "codigo": 5382,
+    "nome": "Ceris",
+    "ativo": true
+  },
+  {
+    "codigo": 6610,
+    "nome": "Cermc",
+    "ativo": true
+  },
+  {
+    "codigo": 2381,
+    "nome": "Cermissoes",
+    "ativo": true
+  },
+  {
+    "codigo": 5364,
+    "nome": "Cermoful",
+    "ativo": true
+  },
+  {
+    "codigo": 6609,
+    "nome": "Cernhe",
+    "ativo": true
+  },
+  {
+    "codigo": 5365,
+    "nome": "Cerpalo",
+    "ativo": true
+  },
+  {
+    "codigo": 5384,
+    "nome": "Cerpro",
+    "ativo": true
+  },
+  {
+    "codigo": 5385,
+    "nome": "Cerrp",
+    "ativo": true
+  },
+  {
+    "codigo": 7883,
+    "nome": "Cersad",
+    "ativo": true
+  },
+  {
+    "codigo": 5368,
+    "nome": "Cersul",
+    "ativo": true
+  },
+  {
+    "codigo": 3223,
+    "nome": "Certaja_Energia",
+    "ativo": true
+  },
+  {
+    "codigo": 7371,
+    "nome": "Certel_Energia",
+    "ativo": true
+  },
+  {
+    "codigo": 527,
+    "nome": "Certhil",
+    "ativo": true
+  },
+  {
+    "codigo": 5369,
+    "nome": "Certrel",
+    "ativo": true
+  },
+  {
+    "codigo": 5375,
+    "nome": "Cervam",
+    "ativo": true
+  },
+  {
+    "codigo": 5379,
+    "nome": "Cetril",
+    "ativo": true
+  },
+  {
+    "codigo": 84,
+    "nome": "CFLO",
+    "ativo": false,
+    "obs": "desativada: a base mais recente publicada e de 2016-12-31"
+  },
+  {
+    "codigo": 103,
+    "nome": "Chesp",
+    "ativo": true
+  },
+  {
+    "codigo": 75,
+    "nome": "CNEE",
+    "ativo": false,
+    "obs": "desativada: a base mais recente publicada e de 2016-12-31"
+  },
+  {
+    "codigo": 82,
+    "nome": "Cocel",
+    "ativo": true
+  },
+  {
+    "codigo": 5370,
+    "nome": "Coopera",
+    "ativo": true
+  },
+  {
+    "codigo": 2904,
+    "nome": "Cooperalianca",
+    "ativo": false,
+    "obs": "desativada: a base mais recente publicada e de 2023-12-31"
+  },
+  {
+    "codigo": 5371,
+    "nome": "Coopercocal",
+    "ativo": true
+  },
+  {
+    "codigo": 3627,
+    "nome": "Cooperluz",
+    "ativo": true
+  },
+  {
+    "codigo": 5373,
+    "nome": "Coopermila",
+    "ativo": true
+  },
+  {
+    "codigo": 5345,
+    "nome": "Coopernorte",
+    "ativo": true
+  },
+  {
+    "codigo": 5346,
+    "nome": "Coopersul",
+    "ativo": true
+  },
+  {
+    "codigo": 5374,
+    "nome": "Cooperzem",
+    "ativo": true
+  },
+  {
+    "codigo": 7016,
+    "nome": "Coorsel",
+    "ativo": true
+  },
+  {
+    "codigo": 2866,
+    "nome": "Copel-Dis",
+    "ativo": true
+  },
+  {
+    "codigo": 2351,
+    "nome": "Coprel",
+    "ativo": true
+  },
+  {
+    "codigo": 71,
+    "nome": "CPFL_Leste_Paulista",
+    "ativo": false,
+    "obs": "desativada: a base mais recente publicada e de 2017-12-31"
+  },
+  {
+    "codigo": 70,
+    "nome": "CPFL_Mococa",
+    "ativo": false,
+    "obs": "desativada: a base mais recente publicada e de 2017-12-31"
+  },
+  {
+    "codigo": 63,
+    "nome": "CPFL_Paulista",
+    "ativo": true
+  },
+  {
+    "codigo": 2937,
+    "nome": "CPFL_Piratininga",
+    "ativo": true
+  },
+  {
+    "codigo": 69,
+    "nome": "CPFL_Santa_Cruz",
+    "ativo": true
+  },
+  {
+    "codigo": 72,
+    "nome": "CPFL_Santa_Cruz",
+    "ativo": false,
+    "obs": "desativada: a base mais recente publicada e de 2017-12-31"
+  },
+  {
+    "codigo": 73,
+    "nome": "CPFL_Sul_Paulista",
+    "ativo": false,
+    "obs": "desativada: a base mais recente publicada e de 2017-12-31"
+  },
+  {
+    "codigo": 598,
+    "nome": "Creluz-D",
+    "ativo": true
+  },
+  {
+    "codigo": 2783,
+    "nome": "Creral",
+    "ativo": true
+  },
+  {
+    "codigo": 87,
+    "nome": "Dcelt",
+    "ativo": true
+  },
+  {
+    "codigo": 95,
+    "nome": "Demei",
+    "ativo": true
+  },
+  {
+    "codigo": 51,
+    "nome": "Dmed",
+    "ativo": true
+  },
+  {
+    "codigo": 5217,
+    "nome": "EDEVP",
+    "ativo": false,
+    "obs": "desativada: a base mais recente publicada e de 2016-12-31"
+  },
+  {
+    "codigo": 380,
+    "nome": "EDP_ES",
+    "ativo": true
+  },
+  {
+    "codigo": 391,
+    "nome": "EDP_SP",
+    "ativo": true
+  },
+  {
+    "codigo": 386,
+    "nome": "EEB",
+    "ativo": false,
+    "obs": "desativada: a base mais recente publicada e de 2016-12-31"
+  },
+  {
+    "codigo": 86,
+    "nome": "Eflul",
+    "ativo": true
+  },
+  {
+    "codigo": 398,
+    "nome": "Eletrocar",
+    "ativo": true
+  },
+  {
+    "codigo": 39,
+    "nome": "Enel_CE",
+    "ativo": true
+  },
+  {
+    "codigo": 383,
+    "nome": "Enel_RJ",
+    "ativo": true
+  },
+  {
+    "codigo": 390,
+    "nome": "Enel_SP",
+    "ativo": true
+  },
+  {
+    "codigo": 26,
+    "nome": "Energisa_AC",
+    "ativo": true
+  },
+  {
+    "codigo": 6611,
+    "nome": "Energisa_Borborema",
+    "ativo": false,
+    "obs": "desativada: a base mais recente publicada e de 2022-12-31"
+  },
+  {
+    "codigo": 6585,
+    "nome": "Energisa_Minas_Rio",
+    "ativo": true
+  },
+  {
+    "codigo": 404,
+    "nome": "Energisa_MS",
+    "ativo": true
+  },
+  {
+    "codigo": 405,
+    "nome": "Energisa_MT",
+    "ativo": true
+  },
+  {
+    "codigo": 6612,
+    "nome": "Energisa_Nova_Friburgo",
+    "ativo": false,
+    "obs": "desativada: a base mais recente publicada e de 2022-12-31"
+  },
+  {
+    "codigo": 6600,
+    "nome": "Energisa_PB",
+    "ativo": true
+  },
+  {
+    "codigo": 369,
+    "nome": "Energisa_RO",
+    "ativo": true
+  },
+  {
+    "codigo": 6587,
+    "nome": "Energisa_SE",
+    "ativo": true
+  },
+  {
+    "codigo": 5216,
+    "nome": "Energisa_Sul-Sudeste",
+    "ativo": true
+  },
+  {
+    "codigo": 32,
+    "nome": "Energisa_TO",
+    "ativo": true
+  },
+  {
+    "codigo": 44,
+    "nome": "Equatorial_AL",
+    "ativo": true
+  },
+  {
+    "codigo": 6072,
+    "nome": "Equatorial_GO",
+    "ativo": true
+  },
+  {
+    "codigo": 37,
+    "nome": "Equatorial_MA",
+    "ativo": true
+  },
+  {
+    "codigo": 371,
+    "nome": "Equatorial_PA",
+    "ativo": true
+  },
+  {
+    "codigo": 38,
+    "nome": "Equatorial_PI",
+    "ativo": true
+  },
+  {
+    "codigo": 83,
+    "nome": "Forcel",
+    "ativo": true
+  },
+  {
+    "codigo": 399,
+    "nome": "Hidropan",
+    "ativo": true
+  },
+  {
+    "codigo": 88,
+    "nome": "Joao_Cesa",
+    "ativo": true
+  },
+  {
+    "codigo": 382,
+    "nome": "Light",
+    "ativo": true
+  },
+  {
+    "codigo": 401,
+    "nome": "Mux_Energia",
+    "ativo": true
+  },
+  {
+    "codigo": 5160,
+    "nome": "Neoenergia_Brasilia",
+    "ativo": true
+  },
+  {
+    "codigo": 47,
+    "nome": "Neoenergia_Coelba",
+    "ativo": true
+  },
+  {
+    "codigo": 40,
+    "nome": "Neoenergia_Cosern",
+    "ativo": true
+  },
+  {
+    "codigo": 385,
+    "nome": "Neoenergia_Elektro",
+    "ativo": true
+  },
+  {
+    "codigo": 43,
+    "nome": "Neoenergia_Pernambuco",
+    "ativo": true
+  },
+  {
+    "codigo": 400,
+    "nome": "Nova_Palma",
+    "ativo": true
+  },
+  {
+    "codigo": 396,
+    "nome": "RGE",
+    "ativo": true
+  },
+  {
+    "codigo": 397,
+    "nome": "RGE",
+    "ativo": false,
+    "obs": "desativada: a base mais recente publicada e de 2018-12-31"
+  },
+  {
+    "codigo": 370,
+    "nome": "Roraima_Energia",
+    "ativo": true
+  },
+  {
+    "codigo": 381,
+    "nome": "Santa_Maria",
+    "ativo": true
+  },
+  {
+    "codigo": 46,
+    "nome": "Sulgipe",
+    "ativo": true
   }
 ]
