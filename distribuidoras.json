@@ -1,0 +1,23 @@
+[
+  {
+    "id": "COPEL_DIS",
+    "distribuidora": "COPEL-DIS",
+    "ufs": ["PR"],
+    "arcgis_item": "5b9890585186452c8e78dfac89bf9519",
+    "ativo": true
+  },
+  {
+    "id": "EXEMPLO_1",
+    "distribuidora": "PREENCHER (ex.: CELESC-DIS)",
+    "ufs": ["SC"],
+    "arcgis_item": "PREENCHER_ID_DO_ITEM_NO_ARCGIS",
+    "ativo": false
+  },
+  {
+    "id": "EXEMPLO_2",
+    "distribuidora": "PREENCHER (distribuidora que atende mais de um estado)",
+    "ufs": ["MT", "MS"],
+    "arcgis_item": "PREENCHER_ID_DO_ITEM_NO_ARCGIS",
+    "ativo": false
+  }
+]
