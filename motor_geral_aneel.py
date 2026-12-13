@@ -6,17 +6,23 @@ import traceback
 import importlib.util
 from pathlib import Path
 
+
 # ============================================================
-# FIBERX AUDITOR ANEEL
-# MOTOR GERAL NACIONAL - V1
+# FIBERX AUDITOR INTELIGENTE ANEEL
+# MOTOR GERAL DE PROCESSAMENTO
 # ============================================================
 
 RAIZ = Path(__file__).resolve().parent
 PASTA_SAIDA = RAIZ / "saida"
 
+
+# ============================================================
+# ADAPTADORES POR ESTADO
+# ============================================================
+
 ADAPTADORES = {
     "CE": {
-        "arquivo": "processar_todos_municipios_CE_v3_otimizado.py",
+        "arquivo": "processar_todos_municipios_CE_v4.py",
         "gdb_env": "GDB_CE",
     },
 
@@ -27,12 +33,17 @@ ADAPTADORES = {
 }
 
 
+# ============================================================
+# CARREGAR ADAPTADOR
+# ============================================================
+
 def carregar_adaptador(uf, configuracao):
+
     arquivo = RAIZ / configuracao["arquivo"]
 
     if not arquivo.is_file():
         raise FileNotFoundError(
-            f"Adaptador {uf} não encontrado: {arquivo}"
+            f"Adaptador não encontrado: {arquivo}"
         )
 
     nome_modulo = f"adaptador_aneel_{uf.lower()}"
@@ -44,31 +55,36 @@ def carregar_adaptador(uf, configuracao):
 
     if spec is None or spec.loader is None:
         raise RuntimeError(
-            f"Não foi possível carregar o adaptador {uf}."
+            f"Não foi possível carregar o adaptador {uf}"
         )
 
     modulo = importlib.util.module_from_spec(spec)
+
     sys.modules[nome_modulo] = modulo
+
     spec.loader.exec_module(modulo)
 
     return modulo
 
 
+# ============================================================
+# PROCESSAR ESTADO
+# ============================================================
+
 def processar_estado(uf):
+
     configuracao = ADAPTADORES[uf]
 
-    print("\n" + "=" * 65)
-    print(f"INICIANDO PROCESSAMENTO DO ESTADO: {uf}")
-    print("=" * 65)
+    variavel_gdb = configuracao["gdb_env"]
 
     caminho_gdb = os.environ.get(
-        configuracao["gdb_env"],
+        variavel_gdb,
         ""
     ).strip()
 
     if not caminho_gdb:
         raise RuntimeError(
-            f"Variável {configuracao['gdb_env']} não configurada."
+            f"Variável {variavel_gdb} não configurada."
         )
 
     gdb = Path(caminho_gdb)
@@ -78,29 +94,36 @@ def processar_estado(uf):
             f"Geodatabase não encontrada: {gdb}"
         )
 
+    print("\n" + "=" * 65)
+    print(f"FIBERX ANEEL - PROCESSANDO ESTADO {uf}")
+    print("=" * 65)
+
     modulo = carregar_adaptador(
         uf,
         configuracao
     )
 
-    # Configuração da geodatabase
+    # Configura o adaptador sem alterar seu código interno.
     modulo.GDB = gdb
 
-    # Pasta de saída independente por estado
     modulo.SAIDA_BASE = PASTA_SAIDA / uf
 
-    # Processar todos os municípios
+    # O motor geral processa todos os municípios.
     modulo.SOMENTE_MUNICIPIO = None
 
-    # Por segurança, preservar pacotes existentes.
-    # Só ativaremos a atualização após implementar
-    # a verificação da versão da base ANEEL.
+    # Preserva pacotes existentes por padrão.
     modulo.REPROCESSAR_EXISTENTES = False
 
+    # Executa o adaptador.
     modulo.main()
 
 
+# ============================================================
+# EXECUÇÃO GERAL
+# ============================================================
+
 def main():
+
     solicitados = os.environ.get(
         "ESTADOS",
         "PR"
@@ -112,25 +135,36 @@ def main():
         if uf.strip()
     ]
 
+    if not estados:
+        raise RuntimeError(
+            "Nenhum estado informado na variável ESTADOS."
+        )
+
     desconhecidos = [
-        uf for uf in estados
+        uf
+        for uf in estados
         if uf not in ADAPTADORES
     ]
 
     if desconhecidos:
         raise RuntimeError(
-            f"Estados sem adaptador cadastrado: {desconhecidos}"
+            "Estados sem adaptador cadastrado: "
+            + ", ".join(desconhecidos)
         )
 
     resultados = []
 
-    print("=" * 65)
-    print("FIBERX AUDITOR ANEEL - MOTOR GERAL NACIONAL")
-    print("Estados solicitados:", estados)
-    print("=" * 65)
+    print("\nFIBERX AUDITOR INTELIGENTE ANEEL")
+    print("Estados solicitados:", ", ".join(estados))
 
     for uf in estados:
+
+        print("\n" + "#" * 65)
+        print(f"INICIANDO ESTADO: {uf}")
+        print("#" * 65)
+
         try:
+
             processar_estado(uf)
 
             resultados.append({
@@ -138,7 +172,12 @@ def main():
                 "status": "SUCESSO"
             })
 
+            print(
+                f"\nEstado {uf} concluído."
+            )
+
         except Exception as erro:
+
             traceback.print_exc()
 
             resultados.append({
@@ -151,22 +190,28 @@ def main():
                 f"\nFalha no estado {uf}. "
                 "Os próximos estados não serão executados."
             )
+
             break
+
+    # ========================================================
+    # SALVAR RELATÓRIO GERAL
+    # ========================================================
 
     PASTA_SAIDA.mkdir(
         parents=True,
         exist_ok=True
     )
 
-    arquivo_resumo = (
-        PASTA_SAIDA / "resumo_geral_aneel.json"
+    arquivo_resultado = (
+        PASTA_SAIDA / "resultado_motor_geral.json"
     )
 
     with open(
-        arquivo_resumo,
+        arquivo_resultado,
         "w",
         encoding="utf-8"
     ) as arquivo:
+
         json.dump(
             resultados,
             arquivo,
@@ -175,24 +220,37 @@ def main():
         )
 
     print("\n" + "=" * 65)
-    print("RESUMO GERAL")
+    print("RESUMO DO MOTOR GERAL")
     print("=" * 65)
 
-    for item in resultados:
-        print(item)
+    for resultado in resultados:
 
-    print("\nArquivo de resumo:", arquivo_resumo)
+        print(
+            resultado["uf"],
+            "=>",
+            resultado["status"]
+        )
+
+    print(
+        "\nRelatório salvo em:",
+        arquivo_resultado
+    )
 
     if any(
         item["status"] != "SUCESSO"
         for item in resultados
     ):
+
         raise RuntimeError(
-            "O processamento geral terminou com erro."
+            "O processamento geral terminou com falha."
         )
 
-    print("\nPROCESSAMENTO GERAL CONCLUÍDO.")
+    print("\nMOTOR GERAL FINALIZADO.")
 
+
+# ============================================================
+# INÍCIO
+# ============================================================
 
 if __name__ == "__main__":
     main()
