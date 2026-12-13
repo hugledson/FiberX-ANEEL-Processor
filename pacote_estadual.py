@@ -192,12 +192,24 @@ def auditar(uf, arquivos, indice, origem=None, nomes=None):
 
     original = origem.get("total_registros_gdb") if isinstance(origem, dict) else None
     exportados = totais.get("postes", 0)
+    # origem_gdb.json vale só para as bases do último processamento. Em UF com
+    # mais de uma distribuidora (ex.: RS), compara apenas os arquivos delas.
+    bases = {
+        re.sub(r"[^a-zA-Z0-9_-]", "_", Path(g["geodatabase"]).stem)
+        for g in (origem.get("geodatabases", []) if original is not None else [])
+    }
+    da_origem = [d["postes"] for n, d in detalhes.items()
+                 if not bases or n.rsplit("/", 1)[-1][:-len(SUFIXO)] in bases]
+    comparaveis = sum(da_origem)
+    if original is not None and len(da_origem) < len(detalhes):
+        avisos.append(f"{len(detalhes) - len(da_origem)} arquivo(s) de outra "
+                      "base, sem total de GDB para comparar")
     if original is None:
         avisos.append("total original da GDB não registrado: "
                       "comparação com a origem não realizada")
-    elif original != exportados + origem.get("sem_municipio_valido", 0):
+    elif original != comparaveis + origem.get("sem_municipio_valido", 0):
         erros.append(
-            f"GDB tem {original} registros; exportados {exportados} + "
+            f"GDB tem {original} registros; exportados {comparaveis} + "
             f"{origem.get('sem_municipio_valido', 0)} sem município válido"
         )
 

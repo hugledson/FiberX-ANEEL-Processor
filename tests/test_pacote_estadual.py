@@ -136,6 +136,21 @@ class Testes(unittest.TestCase):
             self.r2.o["CE/origem_gdb.json"] = json.dumps(
                 {"total_registros_gdb": 4, "sem_municipio_valido": 0}).encode()
 
+    def test_duas_distribuidoras(self):
+        origem = {"total_registros_gdb": 2, "sem_municipio_valido": 0,
+                  "geodatabases": [{"geodatabase": "rge.gdb"}]}
+        with tempfile.TemporaryDirectory() as t:
+            a, b = Path(t, "a"), Path(t, "b")
+            a.write_bytes(geo("1", "2"))
+            b.write_bytes(geo("3"))
+            arquivos = {"4300034/rge.geojson.gz": a,
+                        "4300059/ceee.geojson.gz": b}
+            r, _ = pe.auditar("RS", arquivos, None, origem)
+            self.assertEqual(r["resultado_auditoria"], "APROVADO_COM_AVISOS")
+            origem["total_registros_gdb"] = 5
+            r, _ = pe.auditar("RS", arquivos, None, origem)
+            self.assertEqual(r["resultado_auditoria"], "REPROVADO")
+
     def test_avisos(self):
         with tempfile.TemporaryDirectory() as t:
             a = Path(t, "a")
