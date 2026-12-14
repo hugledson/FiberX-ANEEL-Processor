@@ -30,6 +30,20 @@ jobs:
 
       - run: pip install "boto3>=1.36"
 
+      - name: Memoria extra (swap) para pacotes grandes
+        run: |
+          for tamanho in 16G 8G; do
+            if sudo fallocate -l "$tamanho" /mnt/swap-extra &&
+                sudo chmod 600 /mnt/swap-extra &&
+                sudo mkswap /mnt/swap-extra &&
+                sudo swapon /mnt/swap-extra; then
+              break
+            fi
+            sudo rm -f /mnt/swap-extra
+            echo "::warning::Nao foi possivel criar swap de $tamanho."
+          done
+          free -h
+
       - name: Gerar AUDITOR/UF/municipios.json
         env:
           UFS: ${{ inputs.ufs }}
