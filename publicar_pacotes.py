@@ -101,7 +101,12 @@ def main():
     raiz = Path(os.environ.get("SAIDA_RAIZ", "saida"))
     prefixo = os.environ.get("PREFIXO_R2", "AUDITOR")
     permitir = os.environ.get("PERMITIR_REDUCAO") == "1"
-    arquivos = sorted(raiz.glob("*/*/postes.json.gz"))
+    # Menores primeiro: se um pacote enorme derrubar o servidor, os demais
+    # já terão sido enviados
+    arquivos = sorted(
+        raiz.glob("*/*/postes.json.gz"),
+        key=lambda p: (p.stat().st_size, p.as_posix()),
+    )
 
     if not arquivos:
         print("Nenhum pacote novo para publicar.")
@@ -112,6 +117,8 @@ def main():
 
     for arquivo in arquivos:
         uf, municipio = arquivo.parts[-3], arquivo.parts[-2]
+        tamanho = arquivo.stat().st_size / 1024 / 1024
+        print(f"Enviando {uf}/{municipio} ({tamanho:.1f} MB)", flush=True)
         try:
             resultado = publicar(
                 cliente, bucket, prefixo, uf, municipio,
