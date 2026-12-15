@@ -1,0 +1,180 @@
+name: FiberX - Completar postes no mapa
+
+# Camada simples de postes (<UF>/<IBGE>/) dos estados incompletos.
+# Não mexe no Auditor.
+on:
+  workflow_dispatch:
+    inputs:
+      estado:
+        description: "Qual estado processar"
+        type: choice
+        options: [SE, SP, RJ, MG, RS, TODOS]
+        default: SE
+      distribuidoras:
+        description: "Opcional: codigos separados por virgula (vazio = padrao)"
+        default: ""
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: completar-postes
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    outputs:
+      matriz: ${{ steps.m.outputs.matriz }}
+      ufs: ${{ steps.m.outputs.ufs }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Testar antes de publicar
+        run: python -m unittest tests/test_indice_postes.py
+      - name: Montar lista de distribuidoras
+        id: m
+        env:
+          ESTADO: ${{ inputs.estado }}
+          CODIGOS: ${{ inputs.distribuidoras }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from resolver_bases import (buscar_itens, escolher_mais_recentes,
+                                      montar_matriz)
+
+          # Enel SP (390) fica fora do padrao porque SP ja tem os postes dela.
+          padrao = {
+              "SE": "6587,46,5377",
+              "SP": "63,2937,69,391,385,5216,5379,5381,5366,5378,5386,"
+                    "5382,6609,5375,6610,5385,5384,7467",
+              # So as distribuidoras que faltam; as grandes ja estao no R2
+              "RJ": "382",
+              "MG": "6585,51",
+              "RS": "95,398,399,400,401,2351,504,2763,2381,598,2783,527,"
+                    "3223,7371,3627,5345,5346,5343",
+          }
+          estados = [u for u in padrao
+                     if os.environ["ESTADO"] in (u, "TODOS")]
+          pedidos = {c.strip() for c in os.environ["CODIGOS"].split(",")
+                     if c.strip()}
+          if pedidos and len(estados) > 1:
+              raise SystemExit("Ao informar codigos, escolha um estado so.")
+
+          with open("distribuidoras.json", encoding="utf-8") as f:
+              config = json.load(f)
+          melhores = escolher_mais_recentes(buscar_itens())
+          matriz = []
+          for uf in estados:
+              filtro = ",".join(sorted(pedidos)) if pedidos else padrao[uf]
+              linhas, avisos = montar_matriz(config, melhores, filtro)
+              for aviso in avisos:
+                  print("AVISO:", aviso)
+              for linha in linhas:
+                  linha["uf"] = uf
+                  print(uf, linha["codigo"], linha["distribuidora"], linha["base"])
+                  matriz.append(linha)
+          if not matriz:
+              raise SystemExit("ERRO: nenhuma distribuidora encontrada.")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("matriz=" + json.dumps(matriz) + "\n")
+              f.write("ufs=" + ",".join(estados) + "\n")
+          PY
+
+  processar:
+    needs: preparar
+    name: ${{ matrix.uf }} - ${{ matrix.distribuidora }} ${{ matrix.codigo }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include: ${{ fromJSON(needs.preparar.outputs.matriz) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar dependencias
+        run: |
+          pip install -r requirements.txt
+          pip install pyogrio geopandas shapely pandas awscli
+
+      - name: Baixar base da distribuidora (ArcGIS)
+        run: |
+          mkdir -p entrada
+          curl -fL --retry 3 \
+            "https://www.arcgis.com/sharing/rest/content/items/${{ matrix.arcgis_item }}/data" \
+            -o /tmp/base.zip
+          unzip -q /tmp/base.zip -d entrada
+          rm /tmp/base.zip
+
+      - name: Processar postes
+        run: |
+          python processar_nacional.py --entrada entrada \
+            --uf "${{ matrix.uf }}" --saida saida --bloco 20000
+
+      - name: Enviar postes para o Cloudflare R2
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+        run: |
+          # Somente pastas com codigo IBGE; o indice e gravado no job final
+          aws s3 sync "saida/${{ matrix.uf }}/" "s3://$R2_BUCKET/${{ matrix.uf }}/" \
+            --endpoint-url "$R2_ENDPOINT" --only-show-errors \
+            --exclude "*" \
+            --include "[0-9][0-9][0-9][0-9][0-9][0-9][0-9]/*.geojson.gz"
+
+      - name: Guardar totais da base original
+        uses: actions/upload-artifact@v4
+        with:
+          name: origem-${{ matrix.uf }}-${{ matrix.codigo }}
+          path: saida/${{ matrix.uf }}/origem_gdb.json
+          retention-days: 7
+
+  indice:
+    needs: [preparar, processar]
+    # Mesmo se uma distribuidora falhar, indexa o que foi enviado
+    if: ${{ !cancelled() && needs.preparar.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "boto3>=1.36" ijson
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: origem-*
+          path: origens
+      - name: Lista de municipios do IBGE
+        run: |
+          curl -fsSL --compressed --retry 3 \
+            "https://servicodados.ibge.gov.br/api/v1/localidades/municipios" \
+            -o ibge.json || echo "IBGE indisponivel"
+      - name: Atualizar municipios.json
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+          UFS: ${{ needs.preparar.outputs.ufs }}
+          IBGE_ARQ: ibge.json
+          ORIGENS: origens
+        run: python scripts/indice_postes_uf.py
+      - name: Guardar o indice anterior
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: indice-anterior
+          path: indice_anterior_*.json
+          if-no-files-found: ignore
+          retention-days: 30
