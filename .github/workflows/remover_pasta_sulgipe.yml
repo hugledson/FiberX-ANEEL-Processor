@@ -1,0 +1,56 @@
+name: FiberX - Remover pasta Sulgipe antiga do R2
+
+# Só apaga Sulgipe/ depois de confirmar que SE/ já tem os arquivos da Sulgipe
+# no padrão SE/<IBGE>/. Antes de apagar, guarda uma cópia como artefato.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  remover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install awscli
+      - name: Conferir, copiar e apagar
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+        run: |
+          set -e
+          aws s3 cp "s3://$R2_BUCKET/SE/municipios.json" se.json --endpoint-url "$R2_ENDPOINT"
+          python3 - <<'PY'
+          import json
+          d = json.load(open("se.json"))
+          n = [a for a in d.get("arquivos", [])
+               if "sulgipe" in a.get("arquivo", "").lower()
+               and a.get("arquivo", "").count("/") == 2]
+          print("Arquivos da Sulgipe em SE/<IBGE>/:", len(n))
+          if not n:
+              raise SystemExit("ERRO: rode antes 'Completar postes no mapa' "
+                               "com SE. Nada foi apagado.")
+          PY
+          mkdir copia
+          aws s3 sync "s3://$R2_BUCKET/Sulgipe/" copia/ --endpoint-url "$R2_ENDPOINT" --only-show-errors
+          find copia -type f | wc -l
+          echo "COPIA_OK=1" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: copia-sulgipe
+          path: copia/
+          retention-days: 90
+      - name: Apagar Sulgipe/
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+        run: aws s3 rm "s3://$R2_BUCKET/Sulgipe/" --recursive --endpoint-url "$R2_ENDPOINT"
