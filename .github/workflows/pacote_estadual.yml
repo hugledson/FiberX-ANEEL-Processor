@@ -37,6 +37,7 @@ on:
       - "Processar postes ANEEL - Rio Grande do Sul CEEE Equatorial"
       - "Processar postes ANEEL - Distrito Federal"
       - "Processar postes ANEEL - Enel SP"
+      - "FiberX - Completar postes no mapa"
       - "Processar postes ANEEL - Espirito Santo"
       - "Processar postes ANEEL - Goias"
       - "Processar postes ANEEL - Maranhão"
