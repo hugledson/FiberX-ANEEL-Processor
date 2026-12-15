@@ -80,6 +80,24 @@ def montar_indice(uf, arquivos, anterior, nomes):
     return indice, substituidos
 
 
+def apagaveis(arquivos, substituidos):
+    """Antigos que podem ser apagados: o novo tem ao menos metade dos postes."""
+    por_chave = {a["chave"]: a for a in arquivos}
+    novo = {}
+    for a in sorted(arquivos, key=lambda a: (a["modificado"], a["chave"])):
+        if a["dist"] and a["chave"] not in substituidos:
+            novo[(a["municipio"], a["dist"])] = a
+    seguros = []
+    for chave in substituidos:
+        velho = por_chave[chave]
+        atual = novo.get((velho["municipio"], velho["dist"]))
+        if atual and atual["postes"] * 2 >= velho["postes"]:
+            seguros.append(chave)
+        else:
+            print(f"AVISO: {chave} mantido (versão nova bem menor).")
+    return seguros
+
+
 def juntar_origens(uf, atual, novas):
     """Soma os origem_gdb.json das distribuidoras (usado pela auditoria)."""
     bases = {}
@@ -149,6 +167,12 @@ def atualizar_uf(cliente, bucket, uf, nomes, origens):
         if junta:
             gravar(f"{uf}/origem_gdb.json", junta)
 
+    if os.environ.get("REMOVER_ANTIGOS") == "1":
+        for chave in apagaveis(arquivos, substituidos):
+            cliente.delete_object(Bucket=bucket, Key=chave)
+            print(f"Removido (substituído por versão mais nova): {chave}")
+        substituidos = [c for c in substituidos if c not in set(
+            apagaveis(arquivos, substituidos))]
     for chave in substituidos:
         print(f"Fora do índice (há versão mais nova, arquivo mantido): {chave}")
     print(f"{uf}: {indice['total_municipios']} municípios, "
