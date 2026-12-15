@@ -55,3 +55,14 @@ class Indice(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Apagar(unittest.TestCase):
+    def test_so_apaga_se_novo_nao_for_bem_menor(self):
+        from indice_postes_uf import apagaveis
+        a = [arquivo("1", "v1", "46", 100, "2026-01-01"),
+             arquivo("1", "v2", "46", 90, "2026-12-01"),
+             arquivo("2", "v1", "46", 100, "2026-01-01"),
+             arquivo("2", "v2", "46", 10, "2026-12-01")]
+        velhos = ["SE/1/v1.geojson.gz", "SE/2/v1.geojson.gz"]
+        self.assertEqual(apagaveis(a, velhos), ["SE/1/v1.geojson.gz"])

@@ -1,0 +1,232 @@
+name: FiberX - Atualizar dados (postes + Auditor)
+
+# Procura bases NOVAS no ArcGIS da ANEEL e, so das distribuidoras que mudaram,
+# refaz os postes do mapa (<UF>/<IBGE>/) e o Auditor (AUDITOR/<UF>/<IBGE>/),
+# substituindo os arquivos antigos. Municipios que a base nova nao traz NAO
+# sao apagados. O Auditor guarda copia em AUDITOR_BACKUP antes de substituir.
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "verificar = so mostra o que mudou | atualizar | registrar = marca a base atual como ja publicada"
+        type: choice
+        options: [verificar, atualizar, registrar]
+        default: verificar
+      distribuidoras:
+        description: "Codigos ANEEL separados por virgula, ou TODOS"
+        default: "TODOS"
+        required: true
+      permitir_reducao:
+        description: "Aceitar base nova com menos da metade dos postes (Auditor)?"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: atualizar-dados
+
+env:
+  AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+  AWS_DEFAULT_REGION: auto
+  R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+  R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+  AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+  AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    outputs:
+      matriz: ${{ steps.plano.outputs.matriz }}
+      total: ${{ steps.plano.outputs.total }}
+      registrar: ${{ steps.plano.outputs.registrar }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Testes
+        run: |
+          pip install "boto3>=1.36"
+          for t in test_atualizacao test_indice_postes; do
+            PYTHONPATH=tests python -m unittest tests/$t.py
+          done
+      - name: Registro das bases ja publicadas
+        run: aws s3 cp "s3://$R2_BUCKET/controle/bases.json" bases.json --endpoint-url "$R2_ENDPOINT" || echo "Sem registro ainda."
+      - name: Comparar com o ArcGIS
+        id: plano
+        env:
+          FILTRO: ${{ inputs.distribuidoras }}
+          MODO: ${{ inputs.modo }}
+          REGISTRO_ARQ: bases.json
+        run: python scripts/planejar_atualizacao.py
+
+  processar:
+    needs: preparar
+    if: ${{ needs.preparar.outputs.total != '0' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    name: ${{ matrix.distribuidora }} ${{ matrix.codigo }}
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include: ${{ fromJSON(needs.preparar.outputs.matriz) }}
+    env:
+      DISTRIBUIDORA: ${{ matrix.distribuidora }}
+      SAIDA_RAIZ: saida
+      PREFIXO_R2: AUDITOR
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar dependencias
+        run: pip install geopandas pyogrio scipy numpy pandas shapely "boto3>=1.36"
+
+      - name: Baixar base (ArcGIS)
+        run: |
+          mkdir -p entrada
+          curl -fL --retry 3 "https://www.arcgis.com/sharing/rest/content/items/${{ matrix.arcgis_item }}/data" -o /tmp/base.zip
+          unzip -q /tmp/base.zip -d entrada
+          rm /tmp/base.zip
+          GDB=$(find entrada -type d -name "*.gdb" -print -quit)
+          [ -n "$GDB" ] || { echo "ERRO: sem Geodatabase"; exit 1; }
+          echo "GDB_PATH=$GDB" >> "$GITHUB_ENV"
+          curl -fsSL --retry 3 "https://www.arcgis.com/sharing/rest/content/items/${{ matrix.arcgis_item }}?f=json" -o /tmp/item.json
+          EPOCH=$(( $(jq -r '.modified // 0' /tmp/item.json) / 1000 ))
+          echo "FONTE_ISO=$(date -u -d "@$EPOCH" +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
+          curl -fL --compressed --retry 5 --retry-all-errors "https://servicodados.ibge.gov.br/api/v1/localidades/municipios" -o /tmp/ibge.json \
+            && echo "IBGE_ARQ=/tmp/ibge.json" >> "$GITHUB_ENV" || echo "::warning::IBGE indisponivel"
+
+      # ---------- 1) postes do mapa ----------
+      - name: Postes do mapa - processar
+        run: |
+          python processar_nacional.py --entrada entrada --uf ZZ --saida bruta --bloco 20000
+          python scripts/organizar_por_uf.py bruta ZZ saida_uf
+          cat saida_uf/ufs.txt
+      - name: Postes do mapa - enviar ao R2
+        run: |
+          for UF in $(tr ',' ' ' < saida_uf/ufs.txt); do
+            aws s3 sync "saida_uf/$UF/" "s3://$R2_BUCKET/$UF/" --endpoint-url "$R2_ENDPOINT" --only-show-errors \
+              --exclude "*" --include "[0-9][0-9][0-9][0-9][0-9][0-9][0-9]/*.geojson.gz"
+          done
+          mkdir -p origens
+          for UF in $(tr ',' ' ' < saida_uf/ufs.txt); do
+            [ -f "saida_uf/$UF/origem_gdb.json" ] && cp "saida_uf/$UF/origem_gdb.json" origens/
+          done
+          cp saida_uf/ufs.txt "ufs-${{ matrix.codigo }}.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: postes-${{ matrix.codigo }}
+          path: |
+            ufs-${{ matrix.codigo }}.txt
+            origens/
+          retention-days: 7
+
+      # ---------- 2) Auditor ----------
+      - name: Auditor - processar municipios
+        env:
+          REPROCESSAR_EXISTENTES: "0"
+          MAX_MINUTOS: "300"
+        run: |
+          EXISTENTES_ARQ=/tmp/existentes.txt python lista_existentes.py
+          echo "EXISTENTES_ARQ=/tmp/existentes.txt" >> "$GITHUB_ENV"
+          EXISTENTES_ARQ=/tmp/existentes.txt python processar_municipios.py 2>&1 | tee auditor.log
+      - name: Memoria extra (swap)
+        run: |
+          for t in 16G 8G; do
+            sudo fallocate -l $t /mnt/swap-extra && sudo chmod 600 /mnt/swap-extra && sudo mkswap /mnt/swap-extra && sudo swapon /mnt/swap-extra && break
+            sudo rm -f /mnt/swap-extra
+          done
+      - name: Auditor - validar e publicar
+        env:
+          PERMITIR_REDUCAO: ${{ inputs.permitir_reducao && '1' || '0' }}
+        run: python publicar_pacotes.py
+
+      - name: Marcar como concluida
+        run: |
+          if grep -q "Tempo limite interno" auditor.log; then
+            echo "::warning::Auditor incompleto (tempo limite): rode de novo; a base NAO sera marcada como atualizada."
+            exit 0
+          fi
+          echo '{"codigo":"${{ matrix.codigo }}","arcgis_item":"${{ matrix.arcgis_item }}","base":"${{ matrix.base }}"}' > ok-${{ matrix.codigo }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ok-${{ matrix.codigo }}
+          path: ok-${{ matrix.codigo }}.json
+          if-no-files-found: ignore
+          retention-days: 7
+
+  finalizar:
+    needs: [preparar, processar]
+    if: ${{ !cancelled() && needs.preparar.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "boto3>=1.36" ijson
+      - uses: actions/download-artifact@v4
+        with:
+          path: artefatos
+        continue-on-error: true
+      - name: Memoria extra (swap)
+        run: |
+          for t in 16G 8G; do
+            sudo fallocate -l $t /mnt/swap-extra && sudo chmod 600 /mnt/swap-extra && sudo mkswap /mnt/swap-extra && sudo swapon /mnt/swap-extra && break
+            sudo rm -f /mnt/swap-extra
+          done
+      - name: Estados afetados
+        run: |
+          UFS=$(cat artefatos/postes-*/ufs-*.txt 2>/dev/null | tr ',' '\n' | sort -u | paste -sd, -)
+          echo "UFS=$UFS" >> "$GITHUB_ENV"
+          echo "Estados afetados: ${UFS:-nenhum}"
+          curl -fsSL --compressed --retry 5 --retry-all-errors "https://servicodados.ibge.gov.br/api/v1/localidades/municipios" -o ibge.json || true
+      - name: Indice dos postes do mapa (apaga so versoes antigas substituidas)
+        if: ${{ env.UFS != '' }}
+        env:
+          IBGE_ARQ: ibge.json
+          ORIGENS: artefatos
+          REMOVER_ANTIGOS: "1"
+        run: python scripts/indice_postes_uf.py
+      - name: Indice do Auditor
+        if: ${{ env.UFS != '' }}
+        env:
+          PREFIXO_R2: AUDITOR
+          IBGE_ARQ: ibge.json
+        run: python gerar_indices.py
+      - name: Atualizar registro das bases
+        env:
+          REGISTRAR: ${{ needs.preparar.outputs.registrar }}
+        run: |
+          aws s3 cp "s3://$R2_BUCKET/controle/bases.json" bases.json --endpoint-url "$R2_ENDPOINT" || echo '{"distribuidoras":{}}' > bases.json
+          python - <<'PY'
+          import glob, json, os, datetime
+          reg = json.load(open("bases.json"))
+          d = reg.setdefault("distribuidoras", {})
+          novos = [json.load(open(f)) for f in glob.glob("artefatos/ok-*/ok-*.json")]
+          novos += json.loads(os.environ.get("REGISTRAR") or "[]")
+          agora = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          for n in novos:
+              d[n["codigo"]] = {"arcgis_item": n["arcgis_item"], "base": n["base"], "atualizado_em": agora}
+              print("Registrado:", n["codigo"], n["base"])
+          json.dump(reg, open("bases.json", "w"), indent=2)
+          PY
+          aws s3 cp bases.json "s3://$R2_BUCKET/controle/bases.json" --endpoint-url "$R2_ENDPOINT" --content-type application/json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: indice-anterior
+          path: indice_anterior_*.json
+          if-no-files-found: ignore
+          retention-days: 30
